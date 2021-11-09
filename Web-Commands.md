@@ -5,8 +5,10 @@ These commands can be sent through custom applications or any Internet browsers 
 * Multiple commands can be executed in a single query. Separate them using a semicolon (;)
 * The maximum length allowed for a http request is 2KB.
 * The commands can be called through HTTP, PS3MAPI, FTP server (using SITE command), batch scripts or custom combos.
+* From the Internet browser execute http://&lt;ip-address>/&lt;web-commands>
 
-## General Commands
+# Syntax
+## General
 <b>/&lt;full-path></b> - browse path in file manager<br>
 
 <b>/&lt;short-path></b> - shortcut to path in file manager (e.g. /BLES80608 browse multiMAN)<br>
