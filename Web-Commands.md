@@ -1,11 +1,38 @@
 # About
-webMAN MOD allows to receive remote commands sent through HTTP protocol.
+webMAN MOD allows to navigate the file system and receive remote commands sent through HTTP protocol.
 These commands can be sent through custom applications or any Internet browsers on PS3, PC, tablet or smartphone.
  
 * Multiple commands can be executed in a single query. Separate them using a semicolon (;)
 * The maximum length allowed for a http request is 2KB.
 * The commands can be called through HTTP, PS3MAPI, FTP server (using SITE command), batch scripts or custom combos.
 * From the Internet browser execute http://&lt;ip-address>/&lt;web-commands>
+
+# Short Paths
+As a way to reduce considerably the time and effort needed to type the URLs and web commands in the browser, wMM implements a system of short paths and aliases. If only the folder name is entered, the path is searched in all mounted devices and in common directories (/dev_hdd0/game and /dev_hdd0/tmp)
+
+Additionally DeViL303 found that just entering 0 in the PS3 browser acts as alias for http://localhost
+
+Here are various examples of short paths:
+```
+0/res = http://localhost/dev_blind/vsh/resource
+0/mod = http://localhost/dev_blind/vsh/module
+0/xmb = http://localhost/dev_blind/vsh/resource/explore/xmb
+0/xml = http://localhost/dev_hdd0/xmlhost/game_plugin
+0/cov = http://localhost/dev_hdd0//game/BLES80608/USRDIR/covers
+0/cvr = http://localhost/dev_hdd0//game/BLES80608/USRDIR/covers_retro/psx
+0/pkg = http://localhost/dev_hdd0/packages
+0/tmp = http://localhost/dev_hdd0/tmp
+0/wmtmp = http://localhost/dev_hdd0/tmp/wmtmp
+0/home = http://localhost/dev_hdd0/home
+0/exdata = http://localhost/dev_hdd0/exdata (if not found, it will search usb0, usb1, etc.)
+0/GAMES = http://localhost/dev_hdd0/GAMES
+0/PS3ISO = http://localhost/dev_hdd0/PS3ISO
+0/PS2ISO = http://localhost/dev_hdd0/PS2ISO
+0/PSXISO = http://localhost/dev_hdd0/PSXISO
+0/BLES80608 = http://localhost/dev_hdd0/game/BLES80608
+```
+IMPORTANT: The short paths work in the file manager, several web commands and FTP. However, in operations that write/delete/rename files the full path is required.
+
 
 # List of Commands
 ## General
