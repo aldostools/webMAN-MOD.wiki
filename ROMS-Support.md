@@ -1,9 +1,12 @@
+# Configuration
 ROMS require [RetroArch](https://github.com/crystalct/RetroArch_PSX_CE/releases/download/v0.3-beta/RetroArch_Psx-Place_Community_Edition_beta03-20210104.pkg) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed.
 
 The ROMS setting must be check marked in the section "Scan for Content" of /setup.ps3
 
 ROMS are supported on internal hdd0, FAT32 USB devices, on ps3netsrv & using prepISO (ntfs/ext2/exFAT)
 Note: NOT all cores play well on the PS3 (large majority play at full speed)
+
+# ROMS Paths
 <table>
 <tr><th>PATH<th>EMULATOR (Libretro Core)</tr>
 <tr><td>/ROMS/SNES/<td>snes9x2010_libretro_ps3.SELF<br>
@@ -113,6 +116,7 @@ dosbox_svn_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/THEODORE/<td>theodore_libretro_ps3.SELF</tr>
 </table></tr>
 
+# Covers & Media Files
 Since version 1.47.27 the ROMS support the display of the following media files when mounted:
 ```
 The current covers of ROMS in PNG format will be used as ICON0.PNG (JPG will show the default icon)
@@ -123,9 +127,11 @@ The current covers of ROMS in PNG format will be used as ICON0.PNG (JPG will sho
 <rom-full-path-without-file-extension>.ICON1.PAM will be used animated icon
 ```
 
-• Multi Gameboot Mod
+# Multi Gameboot Mod
 webMAN MOD supports custom gameboot per system when a ROM is mounted.
-This feature uses the custom_render_plugin.rco from DeViL303's Multi Gameboot Mod.
+This feature uses the custom_render_plugin.rco from DeViL303's [Multi Gameboot Mod](https://www.psx-place.com/threads/ps3-xmb-mod-now-have-individual-gameboots-for-each-emulator-system-homebrew-launched.33240/)
+
+This Mod is included in [Ultimate Toolbox by DeViL303](https://store.brewology.com/ahomebrew.php?brewid=326).
 
 The RCO must be copied to /dev_blind/vsh/resource
 The patched game_ext_plugin.sprx, the sounds and media files should be copied to /dev_hdd0/tmp/gameboot.
