@@ -2,10 +2,10 @@
 webMAN MOD allows to navigate the file system and receive remote commands sent through HTTP protocol.
 These commands can be sent through custom applications or any Internet browsers on PS3, PC, tablet or smartphone.
  
+* From the Internet browser execute http://&lt;ip-address>/&lt;web-commands>
 * Multiple commands can be executed in a single query. Separate them using a semicolon (;)
 * The maximum length allowed for a http request is 2KB.
 * The commands can be called through HTTP, PS3MAPI, FTP server (using SITE command), batch scripts or custom combos.
-* From the Internet browser execute http://&lt;ip-address>/&lt;web-commands>
 
 # Short Paths
 As a way to reduce considerably the time and effort needed to type the URLs and web commands in the browser, wMM implements a system of short paths and aliases. If only the folder name is entered, the path is searched in all mounted devices and in common directories (/dev_hdd0/game and /dev_hdd0/tmp)
