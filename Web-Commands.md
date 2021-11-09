@@ -7,7 +7,7 @@ These commands can be sent through custom applications or any Internet browsers 
 * The commands can be called through HTTP, PS3MAPI, FTP server (using SITE command), batch scripts or custom combos.
 * From the Internet browser execute http://&lt;ip-address>/&lt;web-commands>
 
-# Syntax
+# List of Commands
 ## General
 <b>/&lt;full-path></b> - browse path in file manager<br>
 
