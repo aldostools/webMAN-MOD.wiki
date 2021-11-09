@@ -34,13 +34,14 @@ Other developers like Matsumot0 and [zar](https://github.com/zarh) developed a f
   See *[http://www.psdevwiki.com/ps3/SKU_Models](http://www.psdevwiki.com/ps3/SKU_Models)* for compatibility with CFW
 
 # How to build
-## Requirements for Windows:
+
+Requirements for Windows:
 - git, clone this repository with the following command: *git clone https://github.com/aldostools/webMAN-MOD.git*
 - Official PS3 SDK v3.40 or 4.00 complete leaked version (or later), google is your friend to find it
 - GCC (for Windows [MinGW](http://sourceforge.net/projects/mingw) with mingw32-base will be fine) or [Cygwin (x86/x64)](https://cygwin.com/install.html)
 - [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile prepISO and PKG Updater only
 
-## Requirements for GNU/Linux:
+Requirements for GNU/Linux:
 - An x86 linux distribution, Fedora 20 is tested working
 - git, clone this repository with the following command: *git clone https://github.com/aldostools/webMAN-MOD.git*
 - Official PS3 SDK v400.001 leaked version (or later)
