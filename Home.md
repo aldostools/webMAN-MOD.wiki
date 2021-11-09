@@ -32,3 +32,19 @@ Other developers like Matsumot0 and [zar](https://github.com/zarh) developed a f
 - All PS3 Models (including all fat, Slim 20xx, 21xx, 25xx, 3xxx & SuperSlims 4xxx) are supported via PS3HEN payload
 - All PS3 Models capable to downgrade to 3.56 or lower are supported via PS3Xploit Flash Writer (aka PS3Xploit 2.0)
   See *[http://www.psdevwiki.com/ps3/SKU_Models](http://www.psdevwiki.com/ps3/SKU_Models)* for compatibility with CFW
+
+# How to build
+## Requirements for Windows:
+- git, clone this repository with the following command: *git clone https://github.com/aldostools/webMAN-MOD.git*
+- Official PS3 SDK v3.40 or 4.00 complete leaked version (or later), google is your friend to find it
+- GCC (for Windows [MinGW](http://sourceforge.net/projects/mingw) with mingw32-base will be fine) or [Cygwin (x86/x64)](https://cygwin.com/install.html)
+- [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile prepISO and PKG Updater only
+
+## Requirements for GNU/Linux:
+- An x86 linux distribution, Fedora 20 is tested working
+- git, clone this repository with the following command: *git clone https://github.com/aldostools/webMAN-MOD.git*
+- Official PS3 SDK v400.001 leaked version (or later)
+- Official Cell OS Lv-2 leaked toolchain (a 4.1M patched GCC 4.1.1 version)
+- wine for the missing linux tools
+- A compiled Scetool binary, ps3 keys
+- [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile prepISO, PKG/ROM Launcher and PKG Updater
