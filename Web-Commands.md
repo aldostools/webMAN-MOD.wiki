@@ -34,7 +34,7 @@ Here are various examples of short paths:
 IMPORTANT: The short paths work in the file manager, several web commands and FTP. However, in operations that write/delete/rename files the full path is required.
 
 
-# List of Commands
+# List of Web Commands
 ## General
 <b>/&lt;full-path></b> - browse path in file manager<br>
 
@@ -605,3 +605,44 @@ up, down, left, right, cross, circle, square, triangle, r1, r2, l1, l2, psbtn, s
 analogL_up, analogL_down, analogL_left, analogL_right
 analogR_up, analogR_down, analogR_left, analogR_right
 ```
+
+
+# Batch Scripts
+
+The following commands are supported by webMAN's batch script files (text files with extension .bat) and the startup script commands: /dev_hdd0/boot_init.txt and /dev_hdd0/autoexec.bat (boot_init.txt run when the plugin loads, autoexec.bat run after ftp/http servers)
+
+Note: The batch script files can be launched manually or via combo with /play.ps3<path>.bat
+```
+if/elseif/else/end - block of commands for conditional execution
+  if exist <path>
+  if not exist <path>
+  if L1
+  if R1
+  abort if exist <path>
+  abort if not exist <path>
+map <path>=<path> or map <path>,<path>
+unmap <path>
+md <path>
+del <path>
+copy <path>=<path> or copy <path>,<path>
+move <path>=<path> or move <path>,<path>
+swap <path>=<path> or swap <path>,<path>
+list <path>=<output-file> or list <path>,<output-file>
+ren <path>=<path>
+wait <1-9 secs>
+wait <path> - wait for path. e.g. wait until file USB drive is mounted
+lwait <path> - long wait
+logfile <path> - Sets the file name for the log file
+log <text> - Writes a text to the log file
+popup <text>
+beep1 / beep2 / beep3
+mute coldboot - mutes the cold boot sound
+```
+
+All web commands can be used in the script:
+```
+e.g. /mount.ps3<path>
+```
+`copy`, `move`, `del`, `ren` now support wildcard like /dev_hdd0/folder/*.ext and recursive subfolders scan.
+
+The batch script should be smaller than 64KB and less than 1000 lines.
