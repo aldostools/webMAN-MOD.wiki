@@ -1,4 +1,12 @@
-## General
+# About
+webMAN MOD allows to receive remote commands sent through HTTP protocol.
+These commands can be sent through custom applications or any Internet browsers on PS3, PC, tablet or smartphone.
+ 
+* Multiple commands can be executed in a single query. Separate them using a semicolon (;)
+* The maximum length allowed for a http request is 2KB.
+* The commands can be called also through PS3MAPI server, FTP server (using SITE command), batch scripts or custom combos.
+
+## General Commands
 <b>/&lt;full-path></b> - browse path in file manager<br>
 
 <b>/&lt;short-path></b> - shortcut to path in file manager (e.g. /BLES80608 browse multiMAN)<br>
