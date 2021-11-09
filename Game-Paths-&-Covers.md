@@ -1,0 +1,202 @@
+# Game Paths
+
+The following are the standard paths for the different content types supported by webMAN MOD.
+
+The ISO folders support subdirectories, except NET folders that only support single letter subdirectories or directories that match with the file name of the ISO in the folder.
+
+/dev_ms, /dev_cf, /dev_sd are also supported on phat models where it says /dev_usb***
+
+prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/ext3 and exFAT devices.
+
+GAMES and GAMEZ folders are for BD games with extracted files (aka Jailbreak folders)
+
+GAMEI folder is for PSN games extracted files from PKG files. Name the folders as Title ID or Content ID.
+
+<table>
+<tr><td>Content Type<td>Path</tr>
+<tr><td>PS3<td>/dev_hdd0/GAMES<br>
+/dev_hdd0/GAMEZ<br>
+/dev_hdd0/PS3ISO<br>
+<br>
+/dev_usb***/GAMES<br>
+/dev_usb***/GAMEZ<br>
+/dev_usb***/PS3ISO<br>
+<br>
+/ntfs*/PS3ISO<br>
+<br>
+/net*/GAMES<br>
+/net*/GAMEZ<br>
+/net*/PS3ISO</tr>
+<tr><td>PS2<br>
+CFW: *.ISO, *.BIN.ENC<br>
+HEN: *..BIN.ENC only<td>
+/dev_hdd0/PS2ISO<br>
+<br>
+/dev_usb***/PS2ISO (this copy the content to hdd0)<br>
+/ntfs*/PS2ISO (this copy the content to hdd0)<br>
+/net*/PS2ISO (this copy the content to hdd0)</tr>
+<tr><td>PSX<br>
+CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
+/dev_hdd0/PSXISO<br>
+/dev_hdd0/PSXGAMES<br>
+<br>
+/dev_usb***/PSXISO<br>
+/dev_usb***/PSXGAMES<br>
+<br>
+/ntfs*/PSXISO<br>
+/ntfs*/PSXGAMES<br>
+<br>
+/net*/PSXISO<br>
+/net*/PSXGAMES</tr>
+<tr><td>PSP<br>
+*.ISO only<td>
+/dev_hdd0/PSPISO<br>
+/dev_usb***/PSPISO<br>
+<br>
+/dev_usb***/ISO (e.g. connect PSP to USB)<br>
+<br>
+/ntfs*/PSPISO (requires prepISO 1.26 or later)<br>
+<br>
+/net*/PSPISO (use latest ps3netsrv to mount it)</tr>
+<tr><td>DVD<br>
+*.ISO, *.IMG, *.MDF<td>
+/dev_hdd0/DVDISO<br>
+/dev_usb***/DVDISO<br>
+<br>
+/ntfs*/DVDISO<br>
+/net*/DVDISO</tr>
+<tr><td>BluRay<br>
+*.ISO, *.IMG, *.MDF<td>
+/dev_hdd0/BDISO<br>
+/dev_usb***/BDISO<br>
+<br>
+/ntfs*/BDISO<br>
+/net*/BDISO</tr>
+<tr><td>Package Files (*.pkg)<td>/dev_hdd0/packages<br>
+/dev_usb***/packages<br>
+<br>
+/ntfs*/packages<br>
+/ntfs*/Packages<br>
+/ntfs*/PKG<br>
+/net*/PKG</tr>
+<tr><td>Fake ISO (prepISO)<td>/ntfs*/VIDEO (*.mp4, *.avi)<br>
+/ntfs*/MOVIES (*.mp4, *.avi)<br>
+/ntfs*/MUSIC (*.mp3)<br>
+/ntfs*/THEME (*.p3t)<br>
+/ntfs*/UPDATE (*.PUP)<br>
+/ntfs*/BDFILE (*.*)</tr>
+<tr><td>PSN games<br>
+(app_home/PS3_GAME icon is required)<td>
+/dev_hdd0/game<br>
+/dev_usb***/GAMEI<br>
+<br>
+/net*/GAMEI</tr>
+<table>
+
+
+# Covers
+A huge covers pack for webMAN MOD is available [here](https://www.psx-place.com/threads/multiman-cover-pack-v7-30.23748/) thanks to @DeViL303:
+
+UPDATE:
+* [Covers pack for PS3 Games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg)
+* [Covers pack for PSX/PS2 Games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg)
+
+To create your own covers I highly recommend the [PScoverBOX](https://www.psx-place.com/threads/pscoverbox-1-0-coverbox-generator-for-webman.3186/) by @0_obeWAN
+
+There is [another cover tool](https://www.psx-place.com/threads/rudi-rastelli-releases-ps3-cover-tool-v1-1.3676/) by Rudi Rastelli that can be useful
+
+What sizes w/h in pixels they must have (for both, PSX and PS2 covers)?
+The images should be squares due the XML is generate with the icon_notation: WNT_XmbItemSavePS3
+If the image is too big, too small, too wide or too tall, it will be resized. PScoverBOX uses 268x268
+
+As the form factor of the covers varies depending on the game platform, I suggest to use PNG and fill the blank space with transparent pixels to create the square image. PScoverBOX already takes care of this.
+
+<img src="https://i.imgur.com/SQ0heBr.png">
+
+<b>Is there any size limitation?</b><br>
+Although images in big resolution look better, they also consume more VSH memory. So I suggest to make the images the smallest possible if you plan to list a large number of games. e.g. 160x160 or smaller
+
+The width & height must be multiple of 4.
+
+<b>Where to place them?</b><br>
+webMAN MOD uses several locations. I suggest to use multiMAN's location for covers, so they can be used by multiMAN, IRISMAN, sman, webMAN, webMAN MOD
+
+PS1 & PS2:<br>
+/dev_hdd0/game/BLES80608/USRDIR/covers_retro/psx/
+
+The file name format for PS1 and PS2 is SLUS_123.45_COV.JPG or .PNG (uppercase)
+
+PS3
+```
+/dev_hdd0/game/BLES80608/USRDIR/covers/
+```
+
+Other locations for covers can be:
+```
+/dev_hdd0//game/BLES80608/USRDIR/covers
+/dev_hdd0/tmp/game_repo/main/covers
+/dev_hdd0/game/NPEA00374/USRDIR/covers
+/dev_hdd0//game/MANAGUNZ0/USRDIR/covers
+/dev_hdd0/GAMES/covers
+/dev_hdd0/GAMEZ/covers
+```
+
+(The double // in the paths is used intentionally to search in hdd0 when the external gameDATA is enabled)
+
+For custom locations the user can define it in COVERS_PATH of the language file.
+
+The file name format is BLES12345.JPG or BLES12345.PNG (uppercase)
+
+webMAN MOD also can list the covers from an online server hosted FREE of cost to the community by @DeViL303. To use this feature select ONLINE COVERS in /setup.ps3
+
+It is highly recommended to install multiMAN's cover pack for faster response and reduce server traffic.
+
+<b>For ISOs</b> (PS1, PS2, PS3, PSP, DVD, BD, ROMS, NTFS) the cover must have the same file name of the ISO but with the file extension changed to .png or .jpg
+```
+<path>/<filename of ISO>.png
+<path>/<filename of ISO>.jpg
+<path>/<titleid of ISO>.JPG or PNG
+```
+Also include the game ID between square brackets in the file name for faster scanning.
+
+examples:
+```
+/dev_hdd0/PS3ISO/MyGame [BLES12345].jpg
+/dev_hdd0/PSXISO/MyGame [SLUS-12345].jpg
+/dev_hdd0/PS2ISO/MyGame [SLUS_123.45].jpg
+/net0/PSXISO/MyGame.iso.png (can be without .iso too)
+/ntfs1/PSXISO/MyGame.png
+/dev_usb000/PSXISO/MyGame.jpg
+/dev_usb000/PS3ISO/BLES12345.PNG
+```
+
+The covers of exFAT / NTFS games are cached automatically in:
+/dev_hdd0/tmp/wmtmp
+
+<b>For PS2 Classics (.BIN.ENC):</b>
+```
+/dev_hdd0/PS2ISO/<filename>.BIN.ENC
+/dev_hdd0/PS2ISO/<filename>.BIN.ENC.PNG <= Used as ICON0.PNG when the game is mounted
+/dev_hdd0/PS2ISO/<filename>.BIN.ENC.PIC0.PNG <= optional
+/dev_hdd0/PS2ISO/<filename>.BIN.ENC.PIC1.PNG <= optional
+/dev_hdd0/PS2ISO/<filename>.BIN.ENC.PIC2.PNG <= optional
+```
+
+Alternative file names for icons and background
+```
+/dev_hdd0/PS2ISO/<filename>.PNG <= Used as ICON0.PNG when the game is mounted
+/dev_hdd0/PS2ISO/<filename>.PIC0.PNG <= optional
+/dev_hdd0/PS2ISO/<filename>.PIC1.PNG <= optional
+/dev_hdd0/PS2ISO/<filename>.PIC2.PNG <= optional
+```
+
+<b>How they are recognized? If by filename, then how? By GameID (i.e "SLUS12345.png")?</b><br>
+Both methods are supported.
+
+If the TITLE ID is included in the file name of the ISO, the cover is searched in the same folder or in the centralized repositories.
+If the title id is not found, the cover is searched in the same path of the ISO as file name + .JPG or PNG (.iso extension is optional)
+
+<b>They are in anyway overlay like i.e in OPL overlayed by 3D disc case?</b><br>
+I don't know any 3D disc case overlay. ManaGunZ can display the cases in real 3D.
+
+[PScoverBOX](https://www.psx-place.com/threads/pscoverbox-1-0-coverbox-generator-for-webman.3186/) includes various nice 2D overlays.
