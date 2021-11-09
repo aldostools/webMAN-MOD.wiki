@@ -10,10 +10,25 @@ Our goal is to create an AIO plugin that includes many of the features available
 
 Following the PS3 jailbreak in 2010, an open source backup manager was released to the community allowing to copy and mount games directly on the PS3. Several forks were released to the public; most of them with minimal changes. Among them multiMAN and Iris Manager stood out among the rest because their new features, graphical interface, integrated ftp server and file manager.
 
-Many companies found this was a new niche and tried to monetize this emerging market. Cobra developed an USB dongle that added outstanding features like ISO support, backups from recordable media discs, play from network storage, etc. To complete their product they contacted DeanK to develop a custom version of multiMAN that take advange of their payload. In 2012, multiMAN Cobra Manager (aka mmCM) was released along with multiMAN 4.0. In this process, DeanK learned a lot of experience with the APIs to handle the Cobra payload; although the payload itself was a secret.
+Many companies found this was a new niche and tried to monetize this emerging market. Cobra Team developed an infamous USB dongle (and later ODE) that added outstanding features like ISO support, backups from recordable media discs, play from network storage, etc to OFW 3.55. To complete their product they contacted DeanK to develop a custom version of multiMAN that takes advantage of their payload. In 2012, multiMAN Cobra Manager (aka mmCM) was released along with multiMAN 4.0. In this process, DeanK learned a lot of experience with the APIs to handle the Cobra payload; although the payload itself was a secret.
 
-In 2014, 4.x keys were leaked and flat_z with other developers disclosed how to create custom PSP minis and PS2 Classics. Cobra-USB lost most of their competitive advanges and retired from the market. Months later STLcardsWS -from PSX-PLACE- contacted the Cobra Team for an interview and asked them why not release the source code now that the product is not profitable. Cobra Team accepted and released a raw version of the source code. Weeks later, the lead programmer released a cleaned version of the [source code of Cobra 7.x](https://www.psx-place.com/threads/about-cobra-v7-xx-cfw-the-dongle-less-cobrausb.2389/) along with the first 4.46 CFW Cobra *dongle-less* and as bonus included new features like NTFS ISO support using the NTFS library developed by Estwald -author of Iris Manager.
+In 2014, the 4.x keys were leaked and [flat_z](https://twitter.com/flat_z) with other developers disclosed how to create custom PSP minis and PS2 Classics. Cobra-USB lost most of their competitive advantages and retired from the market. Months later STLcardsWS -from [PSX-PLACE](https://www.psx-place.com/threads/about-cobra-v7-xx-cfw-the-dongle-less-cobrausb.2389/)- contacted the Cobra Team for an interview and asked them why not release the source code now that the product is not profitable. Cobra Team accepted and released a raw version of the [source code](https://github.com/Joonie86/CobraUSB/tree/master/USB). Weeks later, the lead programmer released a cleaned version of the [source code of Cobra 7.0](https://github.com/Joonie86/Cobra-7.00) along with the first 4.46 CFW Cobra *dongle-less* and as bonus included new features like NTFS ISO support using the [NTFS library](https://github.com/Estwald/libntfs_ext) developed by [Estwald](https://github.com/Estwald) -author of Iris Manager.
 
 With the new 4.46 Cobra available free and a lot of information included in the source code, a new revolution started in PS3, starting with the development of custom plugins like webMAN. Rebug Team released subsequents versions of Cobra payload merging the improvements from several developers.
 
-DeanK with his vast experience in the GUI of Cobra payload, initially developed 2 plugins: ftp server and a web server that allowed mount games from XMB. Later to reduce memory usage, merged both plugins in one and called it webftp_server -known best as webMAN.
+DeanK with his vast experience in the GUI of Cobra payload, initially developed 2 plugins: ftp server and a web server that allowed mount games from XMB. Later to reduce memory usage, merged both plugins in one open source plugin called "webftp_server" -or best known as [webMAN](https://www.deanbg.com/webMAN_1.4x).
+
+Other developers like Matsumot0 and [zar](https://github.com/zarh) developed a fork localized to 23 languages and with IDPS/PSID spoofing. It was named webMAN-MOD. [aldostools](https://github.com/aldostools) joined the team adding new features -some of them make use of the new features in Cobra payload- and merging the contributions from other developers until the software product that we have today.
+
+# Supported FW versions
+- Support on all custom firmwares with Cobra feature enabled (ver 4.46-4.88 CEX, DEX & DECR)
+- Support on REBUG firmware with Cobra feature disabled (ver 4.84.2-4.86.1 CEX, DEX & DECR) 
+- Support on REBUG firmware with Mamba loaded via boot_plugins_nocobra_kernel.txt (ver 4.86.1 CEX & 4.84.2 DEX) 
+- Support on PS3HEN on 4.82-4.84 OFW CEX & DEX and 4.84-4.88 HFW
+- Support on classic custom firmware with Mamba loaded via IRISMAN (ver 3.41-4.88 CEX, DEX & DECR)
+- Support on classic custom firmware with Mamba/PRXLoader (ver 3.41-4.88 CEX, DEX & DECR)
+- Support on classic custom firmware with PRXLoader (ver 3.41-4.88 CEX, DEX & DECR)
+
+- All PS3 Models (including all fat, Slim 20xx, 21xx, 25xx, 3xxx & SuperSlims 4xxx) are supported via PS3HEN payload
+- All PS3 Models capable to downgrade to 3.56 or lower are supported via PS3Xploit Flash Writer (aka PS3Xploit 2.0)
+  See *[http://www.psdevwiki.com/ps3/SKU_Models](http://www.psdevwiki.com/ps3/SKU_Models)* for compatibility with CFW
