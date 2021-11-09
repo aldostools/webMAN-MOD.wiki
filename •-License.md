@@ -1,4 +1,4 @@
-### webMAN MOD
+# webMAN MOD
 
 webMAN MOD is a FREE software and all its components (ps3netsrv included) are
 distributed and protected under GNU General Public License version 3 (GPL v3)
@@ -46,6 +46,7 @@ you must remove all software files from your storage devices and cease to use
 the software.
 
 
+# multiMAN / webMAN
 
 (C) 2010-2021 multiMAN / webMAN / sMAN / sLaunch / prepNTFS by DeanK
 
