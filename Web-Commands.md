@@ -79,7 +79,6 @@ Use ?cover=&lt;mode> as the last parameter if other parameters are used.<br>
 <b>/quit.ps3?0</b> - unload webMAN MOD and restore syscon fan control mode<br>
 <b>/quit.ps3?1</b> - unload webMAN MOD and sets fan control to ps2 mode (manual speed)<br>
 
-<br>
 ## Mount & play
 <b>/mount.ps3/&lt;path></b> - mount path or ISO as /dev_bdvd<br>
 
@@ -147,7 +146,6 @@ Hold :but x: to force auto-play the game mounted from XMB / Hold :but cir: to ca
 <b>/dev_hdd1</b> - mounts /dev_hdd1<br>
 <b>/dev_ntfs0</b> - mounts ntfs device<br>
 
-<br>
 ## Stealth & PSN
 <b>/setidps.ps3mapi</b> - change idps/psid using ps3mapi<br>
 
@@ -197,7 +195,6 @@ If PS3MAPI is disabled all CFW syscalls are fully disabled and PS3MAPI server is
 <b>/xmb.ps3$block_servers</b> - block online servers (requires LV1 poke)<br>
 <b>/xmb.ps3$restore_servers</b> - restore blocked servers<br>
 
-<br>
 ## Files
 <b>/stat.ps3/&lt;path></b> - Gets folder size and files/dirs count<br>
 
@@ -229,9 +226,9 @@ NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy
 <b>/delete.ps3/&lt;path></b> - delete file, folder and subfolders<br>
 <b>/delete_ps3/&lt;path>?restart.ps3</b> - delete files in path (non recursive), then restart the console<br>
 <b>/delete.ps3/&lt;path>?restart.ps3</b> - delete file, folder and subfolders, then restart the console<br>
-
+```
 Note: &lt;path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are not supported)<br>
-
+```
 <b>/delete.ps3?history</b> - delete history files<br>
 <b>/delete.ps3?wmconfig</b> - delete /dev_hdd0/tmp/wmconfig.bin<br>
 <b>/delete.ps3?wmtmp</b> - delete /dev_hdd0/tmp/wmtmp<br>
@@ -324,7 +321,7 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 <b>/xmb.ps3$video</b> - macro to start play video on XMB (All videos group must be selected)<br>
 <b>/xmb.ps3$home</b> - go to webMAN Games entry on XMB (same as L2+L3+R3)<br>
 
-<br>
+
 ## XMB
 <b>/install.ps3/&lt;pkg-path></b> - install a pkg stored in the path specified and delete the pkg after installation<br>
 <b>/install_ps3/&lt;pkg-path>  install & keep the pkg<br>
@@ -418,12 +415,12 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)<br>
 <b>/psn_icons.ps3</b> - show current setting or next random rco<br>
 <b>/psn_icons.ps3?next</b> - set next id<br>
 <b>/psn_icons.ps3?prev</b> - set previous id<br>
-
+```
 &lt;#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.<br>
 
 Use L2+L3+R3 to set these visualizers or any movie as XMB background / dynamic theme.<br>
+```
 
-<br>
 ## Debug
 <b>/home.ps3mapi</b> - ps3mapi home<br>
 <b>/led.ps3mapi</b> - manage leds<br>
@@ -448,9 +445,9 @@ TIP1: Use proc=1 for LV1 or proc=2 for LV2 memory address. If omitted it uses th
 TIP2: /patch.ps3 is an alias of /setmem.ps3 or /getmem.ps3<br>
 TIP3: Chain find= and val= to apply patches in variable memory locations. Wildcards are allowed in find.<br>
 Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in XMB File Explorer):<br>
-[code]<br>
+```
 <b>/patch.ps3?addr=19A8000&stop=19D0000&find=fs_path&rep=2&offset=16&val=2E4A5047000000002E706E67000000002E676966000000002E626D70000000002E67696D000000002E504E4700<br>
-[/code]<br>
+```
 
 <b>/vshplugin.ps3mapi</b> - list, load & unload vsh plugins from memory<br>
 <b>/vshplugin.ps3mapi?s=0</b> - save currently loaded vsh plugins to boot_plugins.txt<br>
@@ -482,9 +479,9 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&stop=&lt;stop-address><br>
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&rep=&lt;times><br>
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&align&stop=&lt;stop-address>&rep=&lt;times><br>
-
+```
 NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**_GAME or 0x11**33****66<br>
-
+```
 <b>/peek.lv1?&lt;address></b> - peek lv1 memory address<br>
 <b>/poke.lv1?&lt;address>=&lt;hex or text value></b> - poke value into lv1 memory address<br>
 
@@ -507,7 +504,6 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/nobd.ps3?enable</b> - Patch noBD<br>
 <b>/nobd.ps3?disable</b> - Restore normal BD<br>
 
-<br>
 ## Misc
 <b>/popup.ps3</b> - display systeminfo. ( same as :but select:+:but start: )<br>
 <b>/popup.ps3/&lt;text></b> - display popup message<br>
