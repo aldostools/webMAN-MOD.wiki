@@ -16,7 +16,7 @@
 
 ## webMAN MOD extended features
 
-#### Installer & GUIs
+### Installer & GUIs
 - Easy installer/updater with 4 editions: full, lite, standard (rebug) & nonCobra.
 - Built-in online updater from XMB menu
 - New icons created by Berion & Brunolee
@@ -32,12 +32,12 @@
 - Support for custom XML menu (wm_custom.xml) integrated into webMAN Games menu
 - Install packages from any folder using web command: /install.ps3<path>
 
-#### Localization & Regional settings
+### Localization & Regional settings
 - Translated into 23 languages
 - Support for change BD/DVD region
 - Game listing using localized title in PARAM.SFO
 
-#### Content organization & information display
+### Content organization & information display
 - Title ID can be displayed on XMB menu (next to the title or as "info" text) or press R2+O to show the info of the mounted game
 - Covers are shown using the Title ID found in the file name of the ISO or folder name (JB game).
 - Option for display original file name or title name from PARAM.SFO
@@ -52,7 +52,7 @@
 - Support for exclude games by file name & Title ID using wm_ignore.txt
 - Display notifications with custom icons & sound
 
-#### Extended mount of game
+### Extended mount of game
 - Automatic launch of game when mounted from XMB keeping pressed the X button
 - Automatic focus to category column & disc icon based on content type
 - Support for multiCD PSXISO games stored as ISO in HDD0 / USB FAT32. Eject/Insert a USB0 device to mount the next CD
@@ -73,13 +73,13 @@
 - Experimental support for mount ISOs compressed in zip & 7-zip archives.
 - Gameboot per system emulator. Requires Multi Gameboot MOD by DeViL303. Supports 20 Gameboots animations.
 
-#### Emulation features
+### Emulation features
 - ROMS support through PKG/ROM Launcher and RetroArch (support internal HDD/USB/NET storage with custom icons & background images)
 - Enable selection of emulator for PS1 and PS2 on B/C consoles (L2 = ps*_emu, R2 = ps*_netemu, R1 = toggle emulator during mount process)
 - PS2 Launcher / PSP Launchers can be integrated into webMAN Games menu for easy access
 - Auto install / auto select PSP emulator for PSP games using decrypted MINIS.EDAT / MINIS2.EDAT
 
-#### File management & navigation
+### File management & navigation
 - Improvements on File Manager (file & folder icons, links to navigate faster, mount ISO, mount net0/ or net1/, preview images, file truncation, copy/paste/delete files & folders)
 - Copy operations use shadow copy on hdd0 for faster copy operations
 - It can rip a game from disc to hdd0 or copy from hdd0 to usb000 or from usb00x to hdd0.
@@ -91,7 +91,7 @@
 - Experimental support for zip & unzip (rar, 7z, bz2, tgz, tar can be extracted). Requires PKGLAUNCH & app_home/PS3_GAME icon.
 - Unlock up to 8% more space on internal HDD using /unlockhdd.ps3 Thanks to 3141card (picard)
 
-#### Network features
+### Network features
 - Update to latest release from XMB
 - PS3 Manager API Support (PS3MAPI) compatible with RTM tools
 - FTP server includes new SITE commands to allow copy/paste files locally, unmount game, toggle external gamedata, turn on/off dev_blind, change file attributes
@@ -103,7 +103,7 @@
 - /dev_blind and /dev_hdd1 are auto-mounted when accessed via FTP or http or from XMB
 - Support for local web chat (source code only)
 
-#### Automation
+### Automation
 - Support for user defined combos (pad shortcuts)
 - Virtual pad allows send button events remotely via [http://pad.aldostools.org](http://pad.aldostools.org) on web browser or with webPAD software (Windows only)
 - Several shortcuts to toggle Cobra, swap Rebug files, mount net0/ or net1/, show IDPS/PSID, etc.
@@ -123,14 +123,14 @@
 - Support for auto-change of random or specific wallpaper and VSH resources like backgrounds, themes, impose, coldboot_*.ac3, lines.qrc, canyon.qrc, earth.qrc when system starts.
 - A comprehensive set of web commands and features for customization. Link in [Web Commands Documentation](https://www.psx-place.com/threads/webman-mod-web-commands.1508/)
 
-#### Stealth features
+### Stealth features
 - Automatic block of Sign In to PSN while CFW syscalls are enabled (thanks to DeViL303 for the modded screen).
 - Support for dumping and spoofing IDPS/PSID/act.dat
 - Support for automatic or manual removal of CFW syscalls and spoof console id (IDPS/PSID)
 - "Offline" mode (blocks some PSN/tracking servers) and automatic restore when CFW syscalls are removed. Game updates still work in this mode. (v1.33.03)
 - Scan for games on the stealth folder "/video"
 
-#### Safety & security features
+### Safety & security features
 - Improved temperature monitoring (max & min fan speed, auto#2 mode, improved algorithm for dynamic fan control)
 - Increased security: ADMIN mode blocks access to critical functions like /setup.ps3, /delete.ps3; Password for FTP server access; limit remote access to specific IP
 - dev_bdvd/PS3_UPDATE is redirected to prevent an accidental update if a game disc is inserted in the drive
@@ -138,7 +138,7 @@
 - Safe upload mode prevents a brick/semi-brick if power fails during ftp uploads to /dev_blind.
 - System update redirected to /dev_hdd0/ps3-updatelist.txt using internal proxy (allows to bypass FW version check on PSN login)
 
-#### Memory & debugging
+### Memory & debugging
 - All LV2 peek/pokes are done through syscalls 8/9 (CFW only) - syscalls 6/7 used only by PS3HEN
 - Web Debugger (remote peek/poke/find bytes, dump lv1 & lv2 memory)
 - PS3MAPI web GUI debuger (process view, memory browse/change, attach/unload plugins to the process, syscall managament)
@@ -151,7 +151,7 @@
 - Support for remote view & update XRegistry settings
 - Remote syscalls
 
-#### Screen & video capture
+### Screen & video capture
 - Capture XMB screen in BMP format
 - XMB screen control using /xmb.html (experimental feature)
 - Enable in-game screen capture on CFW that don't has the feature.
