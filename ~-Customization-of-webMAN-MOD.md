@@ -1,4 +1,4 @@
-## Custom Menu in webMAN Games menu
+## Custom Menu in webMAN Game
 In webMAN MOD's installer we include the following template file:
 ```
 /dev_hdd0/game/UPDWEBMOD/USRDIR/xmb/wm_custom.xml
