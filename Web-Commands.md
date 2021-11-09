@@ -1,0 +1,571 @@
+## General
+<b>/&lt;full-path></b> - browse path in file manager<br>
+
+<b>/&lt;short-path></b> - shortcut to path in file manager (e.g. /BLES80608 browse multiMAN)<br>
+
+<b>/&lt;full-path>?&lt;name></b> - browse path in file manager & list only files/folders having name<br>
+<b>/&lt;full-path>/*&lt;name></b> - find all files in path and subdirs that contain the text &lt;name> in the file name.<br>
+* A text file with the list of files found will be created in /dev_hdd0/tmp/wmtmp/filelist.txt<br>
+(until 2 wildcards can be used for file search)<br>
+
+<b>/&lt;folder-name></b> - Shortcut to /dev_hdd0/game/&lt;folder> or /dev_hdd0/&lt;folder><br>
+(first search in path of current page, "home url" found in /setup.ps3 and in /dev_hdd0/xmlhost/game_plugin)<br>
+
+Both ftp and web services and many web commands support short path aliases. e.g:<br>
+Use ftp://192.168.xx.xx/res to mount /dev_blind & access /dev_blind/vsh/resource<br>
+Use ftp://192.168.xx.xx/tmp to go to folder /dev_hdd0/tmp<br>
+Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /BLES80608, etc.<br>
+
+<b>/setup.ps3</b> - webMAN MOD settings<br>
+<b>/setup.ps3?</b> - reset settings<br>
+
+<b>/index.ps3</b> - list games in an HTML grid<br>
+<b>/index.ps3?&lt;text></b> - list games containing the text<br>
+<b>/index.ps3?&lt;path></b> - list games stored on the specified path (e.g. /dev_hdd0/GAMES)<br>
+<b>/index.ps3?&lt;path>?&lt;text>  search game by path and name<br>
+
+<b>/games.ps3</b> - list games in the slider (mobile GUI)<br>
+<b>/games.ps3?&lt;text></b> - list games containing the text<br>
+<b>/games.ps3?&lt;path></b> - list games stored on the path (e.g. /dev_hdd0/GAMES)<br>
+<b>/games.ps3?usr=&lt;n></b> - list games for extended content profile &lt;n> = 0, 1, 2, 3, 4<br>
+
+<b>/sman.ps3</b> - Show web interface using sMAN's GUI<br>
+
+<b>/refresh.ps3</b> - rescan the games and refresh XML (restart VSH, return to XMB or restart the console to see the changes)<br>
+<b>/index.ps3?html</b> - rescan the games and refresh list in the HTML grid<br>
+<b>/index.ps3?launchpad- rescan the games and refresh list in the LaunchPad list (XMB)<br>
+
+<b>/refresh.ps3?cover=&lt;mode></b> - same as /refresh.ps3 but specifying the cover type<br>
+<b>/index.ps3?cover=&lt;mode></b> - same as /index.ps3?html but specifying the cover type<br>
+<b>/games.ps3?cover=&lt;mode></b> - same as /games.ps3 but specifying the cover type<br>
+The cover modes are: icon0, online, mm, disc or none. The default is multiMAN mode.<br>
+Use ?cover=&lt;mode> as the last parameter if other parameters are used.<br>
+<b>/reloadxmb.ps3</b> - Reloads XMB when the app is installed & show /index.ps3<br>
+<b>/refresh.ps3?xmb</b> - Scan for content and reload XMB if the app is installed<br>
+(The app /dev_hdd0/game/RELOADXMB/USRDIR/EBOOT.BIN must exist / install Reload_XMB.pkg)<br>
+
+<b>/refresh.ps3?ntfs</b> - refresh NTFS volumes and show NTFS volumes<br>
+<b>/refresh.ps3?prepntfs</b> - refresh NTFS volumes & scan ntfs ISOs (clear cached files)<br>
+<b>/refresh.ps3?prepntfs(0)   refresh NTFS volumes & scan ntfs ISOs (keep cached files)<br>
+
+<b>/cpursx.ps3</b> - show system info (cpu/rsx temperature, free memory, idps, game title, etc.)<br>
+
+<b>/cpursx.ps3?fan=&lt;speed></b> - set the fan speed in % (0=SYSCON, 1=DYN/MANUAL, 2=AUTO)<br>
+<b>/cpursx.ps3?max=&lt;celcius></b> - set the target temperature for dynamic fan controller<br>
+<b>/cpursx.ps3?man</b> - set the fan controller to manual mode (fixed fan speed)<br>
+<b>/cpursx.ps3?dyn</b> - set the fan controller to dynamic fan mode (target temperature)<br>
+<b>/cpursx.ps3?auto</b> - set the fan controller to auto #2 mode<br>
+<b>/cpursx.ps3?sys</b> - set the fan controller to SYSCON mode<br>
+<b>/cpursx.ps3?mode</b> - switch the fan controller between manual mode and dynamic mode<br>
+<b>/cpursx.ps3?up</b> - increase fan speed (manual mode) or target temperature (auto mode)<br>
+<b>/cpursx.ps3?dn</b> - decrease fan speed (manual mode) or target temperature (auto mode)<br>
+
+<b>/dev_hdd0/xmlhost/game_plugin/cpursx.html chart with CPU / RSX / FAN statistics for the session<br>
+
+<b>/restart.ps3</b> - restart the PS3 console (content is not scanned on startup)<br>
+<b>/restart.ps3?0</b> - restart the PS3 console and allow scan content on startup<br>
+<b>/restart.ps3?&lt;mode>$  Sets the mode indicated as the default restart mode for /restart.ps3<br>
+<b>/restart.ps3?min</b> - restart the PS3 console and show the min version<br>
+
+<b>/reboot.ps3</b> - hard reboot<br>
+<b>/reboot.ps3?soft</b> - soft reboot<br>
+<b>/reboot.ps3?hard</b> - hard reboot<br>
+<b>/reboot.ps3?quick</b> - quick reboot (load LPAR id 1)<br>
+<b>/reboot.ps3?vsh</b> - reboot using VSH command (same as /restart.ps3)<br>
+
+<b>/shutdown.ps3</b> - shutdown the PS3 console<br>
+
+<b>/quit.ps3</b> - unload webMAN MOD and set ps2 fan control mode (fixed fan speed set in setup.ps3)<br>
+<b>/quit.ps3?0</b> - unload webMAN MOD and restore syscon fan control mode<br>
+<b>/quit.ps3?1</b> - unload webMAN MOD and sets fan control to ps2 mode (manual speed)<br>
+
+<br>
+## Mount & play
+<b>/mount.ps3/&lt;path></b> - mount path or ISO as /dev_bdvd<br>
+
+<b>/mount.ps3?&lt;uri></b> - open an url in the PS3 browser (e.g. used to open page in autoboot)<br>
+<b>/mount_ps3/&lt;path></b> - mount path or ISO as /dev_bdvd and close response page (mount from XMB)<br>
+*mount_ps3 also bypasses the check that prevents the mounting files in-game<br>
+
+Hold :but x: to force auto-play the game mounted from XMB / Hold :but cir: to cancel auto-play<br>
+
+<b>/mount.ps3?&lt;text></b> - search game by text & mount it if only 1 match is found<br>
+<b>/mount.ps3?&lt;path>?&lt;text> </b> - search game by path and name & mount it if only 1 match is found<br>
+<b>/mount.ps3/&lt;path>[?random=&lt;x>[&emu={ ps1_netemu.self / ps1_emu.self / ps2_netemu.self / ps2_emu.self }][offline={0/1}]<br>
+<table>
+<tr><td>File name<td>TAG</tr>
+<tr><td>[auto]<td>Auto-play</tr>
+<tr><td>[online]<td>Auto-disable syscalls</tr>
+<tr><td>[offline]<td>Auto-disable network</tr>
+<tr><td>[gd]<td>Auto-enable external gameDATA</tr>
+<tr><td>[raw]<td>Use internal rawseciso to mount the ISO (ntfs) instead of the external plugin</tr>
+<tr><td>[net]<td>Use internal netiso to mount the ISO (netiso) instead of the external plugin</tr>
+<tr><td>[PS2]<td>PS2 game extracted into a folder in /PS2DISC (needs a physical PS2 disc for disc swap)</tr>
+<tr><td>[netemu]<td>Mount ps2/psx game using ps1_netemu or ps2_netemu</tr>
+</table>
+<b>/mount.ps3/&lt;dev-name>&name=CELL_FS_&lt;device>&fs=CELL_FS_&lt;file_system></b> - mounts new device<br>
+
+<b>/mount.ps3/unmount</b> - unmount game from /dev_bdvd<br>
+<b>/mount.ps3/unmount/&lt;dev-name></b> - unmount device<br>
+
+<b>/mount.ps2/&lt;path></b> - mount extracted PS2 game folder as /dev_ps2disc (for SingStar</b> - req. real PS2 disc for disc swap)<br>
+<b>/mount.ps2/unmount</b> - unmount game from /dev_ps2disc<br>
+
+<b>/fixgame.ps3/&lt;path></b> - fix min system version in EBOOT and PARAM.SFO (fw 4.21+)<br>
+<b>/fixgame.ps3$abort</b> - abort a game fix in progress<br>
+
+<b>/play.ps3</b> - start the game mounted on the disc icon from XMB (Game column)<br>
+<b>/play.ps3/&lt;path></b> - mount a game and start its disc icon from XMB (Game column)<br>
+<b>/play.ps3/&lt;script-path></b> - execute script. path must be a .txt or .bat file<br>
+<b>/play.ps3?&lt;titleid></b> - mount npdrm game and start game from app_home icon (e.g NPUB12345, etc.)<br>
+<b>/play.ps3?&lt;search-name></b> - start a game found by name or path<br>
+<b>/play.ps3?&lt;appname></b> - play movian, multiman, retroArch, rebug toolbox or remoteplay<br>
+<b>/play.ps3?snd_&lt;name></b> - play the rco sound in system_plugin<br>
+
+<b>/eject.ps3</b> - eject physical disc from tray<br>
+<b>/insert.ps3</b> - insert physical disc into bd drive<br>
+
+<b>/xmb.ps3$eject</b> - ejects emulated disc image<br>
+<b>/xmb.ps3$insert</b> - re-insert emulated disc image<br>
+<b>/xmb.ps3$eject/dev_usb###</b> - fake eject of usb device<br>
+<b>/xmb.ps3$insert/dev_usb###</b> - fake re-insert of usb device<br>
+
+<b>/extgd.ps3</b> - toggle external game data (map /dev_hdd0/game to /dev_usbxxx/GAMEI)<br>
+<b>/extgd.ps3?status</b> - show gameDATA status<br>
+<b>/extgd.ps3?enable</b> - enable external game data (map /dev_hdd0/game to /dev_usbxxx/GAMEI)<br>
+<b>/extgd.ps3?disable</b> - disable external game data (restore /dev_hdd0/game)<br>
+
+<b>/remap.ps3</b> - clear all current mapped paths (except xmb proxy mapping)<br>
+<b>/remap.ps3/&lt;path>&to=&lt;destination></b> - remap a file/folder to another path (cobra only)<br>
+<b>/remap.ps3?src=&lt;path>&to=&lt;destination></b> - same as above (another syntax)<br>
+<b>/unmap.ps3/&lt;path></b> - unmap a remapped file/folder<br>
+<b>/unmap.ps3?src=/&lt;path></b> - unmap a remapped file/folder<br>
+
+<b>/app_home.ps3?&lt;path></b> - sets a path to ★ app_home/PS3_GAME or ★ PlayStation<br>
+
+<b>/net0</b> - remote shared folder of ps3netsrv (also /net1 to /net4)<br>
+<b>/dev_hdd1</b> - mounts /dev_hdd1<br>
+<b>/dev_ntfs0</b> - mounts ntfs device<br>
+
+<br>
+## Stealth & PSN
+<b>/setidps.ps3mapi</b> - change idps/psid using ps3mapi<br>
+
+<b>/idps.ps3</b> - dumps idps & act.dat of current user to root of /dev_usb000 or /dev_hdd0<br>
+<b>/idps.ps3/&lt;path></b> - dumps idps to the specified path & file name<br>
+<b>/psid.ps3</b> - dumps psid & act.dat of current user to root of /dev_usb000 or /dev_hdd0<br>
+<b>/psid.ps3/&lt;path></b> - dumps psid to the specified path & file name<br>
+<b>/consoleid.ps3</b> - dumps idps, psid & act.dat of current user to root of /dev_usb000 or /dev_hdd0<br>
+
+<b>/xmb.ps3$show_idps</b> - show idps/psid (same as R2+O)<br>
+
+<b>/syscall8.ps3mapi</b> - manage cobra & ps3mapi syscall modes<br>
+<b>/syscall.ps3mapi</b> - manage syscalls<br>
+
+<b>/syscall.ps3?&lt;syscall-number>|0x&lt;hex-value>|&lt;decimal-value>|&lt;string-value><br>
+```
+http://localhost/syscall.ps3?392|0x1004|0x07|0x036 </b> - example of beep<br>
+http://localhost/syscall.ps3?837|CELL_FS_UTILITY:HDD1|CELL_FS_FAT|/dev_hdd1|0|0|0|0<br>
+http://localhost/syscall.ps3?838|/dev_hdd1|0|1 </b> - example of unmount hdd1<br>
+```
+<b>/xmb.ps3$disable_syscalls</b> - disable CFW syscalls<br>
+<b>/xmb.ps3$disable_syscalls?ccapi</b> - disable CFW syscalls (keeping ccapi syscalls)<br>
+
+If PS3MAPI is enabled in XMB/In-Game PAD Shortcuts section, syscall 8 remains enabled (fake disabled) and games can be mounted.<br>
+If PS3MAPI is disabled all CFW syscalls are fully disabled and PS3MAPI server is not loaded.<br>
+
+<b>/netstatus.ps3</b> - toggle network access in registry<br>
+<b>/netstatus.ps3?</b> - show network status<br>
+<b>/netstatus.ps3?1</b> - enable network access in registry<br>
+<b>/netstatus.ps3?0</b> - disable network access in registry<br>
+
+<b>/netstatus.ps3?ftp</b> - ftp is running?<br>
+<b>/netstatus.ps3?netsrv</b> - netsrv is running?<br>
+<b>/netstatus.ps3?ps3mapi</b> - ps3mapi is running?<br>
+
+<b>/netstatus.ps3?stop-ftp</b> - stop ftp server<br>
+<b>/netstatus.ps3?stop-netsrv</b> - stop net server<br>
+<b>/netstatus.ps3?stop-ps3mapi</b> - stop ps3mapi server<br>
+<b>/netstatus.ps3?stop</b> - stop ps3mapi+net+ftp servers<br>
+
+<b>/netstatus.ps3?ip=&lt;ip-address></b> - set system ip address<br>
+<b>/netstatus.ps3?route=&lt;ip-address></b> - set router ip address<br>
+<b>/netstatus.ps3?mask=&lt;net-mask></b> - set network mask<br>
+<b>/netstatus.ps3?dns1=&lt;ip-address></b> - set primary dns<br>
+<b>/netstatus.ps3?dns1=&lt;ip-address></b> - set secondary dns<br>
+
+<b>/xmb.ps3$block_servers</b> - block online servers (requires LV1 poke)<br>
+<b>/xmb.ps3$restore_servers</b> - restore blocked servers<br>
+
+<br>
+## Files
+<b>/stat.ps3/&lt;path></b> - Gets folder size and files/dirs count<br>
+
+<b>/stat.ps3/dev_hdd0/GAMES/&lt;name>&id=&lt;title_id></b> - Compare files in /dev_hdd0/game and symlink the common files<br>
+
+<b>/copy.ps3/&lt;path></b> - copy bdvd to hdd, usb/bdvd file/folder to hdd or hdd file/folder to usb000<br>
+<b>/copy.ps3/&lt;path>&to=&lt;destination></b> - copy file or folder to destination path<br>
+<b>/copy.ps3/&lt;path>&to=&lt;destination>?restart.ps3</b> - copy file or folder to destination path, then restart the console<br>
+<b>/copy.ps3$abort</b> - abort a copy in progress (cancel ?restart.ps3 if the parameter was used)<br>
+
+<b>/copy_ps3/&lt;path></b> - copy bdvd to hdd, usb/bdvd file/folder to hdd or hdd file/folder to usb000<br>
+<b>/copy_ps3/&lt;path>&to=&lt;destination></b> - copy file or folder to destination path<br>
+<b>/copy_ps3/&lt;path>&to=&lt;destination>?restart.ps3</b> - copy file or folder to destination path, then restart the console<br>
+
+&lt;path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are not supported)<br>
+
+NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy_ps3 always overwrites.<br>
+
+<b>/copy.ps3/net0/***PS3***/&lt;anyfolder></b> - Create a Bluray ISO in hdd0 from a remote folder<br>
+<b>/copy.ps3/net0/***PS3***/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a Bluray ISO from a remote folder<br>
+<b>/copy.ps3/net0/***DVD***/&lt;anyfolder></b> - Create a DVD ISO in hdd0 from a remote folder<br>
+<b>/copy.ps3/net0/***DVD***/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a DVD ISO from a remote folder<br>
+
+<b>/cpy.ps3/&lt;path></b> - store path for copy operation using /paste.ps3<br>
+<b>/cut.ps3/&lt;path></b> - store path for move operation using /paste.ps3<br>
+<b>/paste.ps3/&lt;destination></b> - copy or move file/folder to destination path<br>
+
+<b>/delete_ps3/&lt;path></b> - delete files in path (non recursive)<br>
+<b>/delete.ps3/&lt;path></b> - delete file, folder and subfolders<br>
+<b>/delete_ps3/&lt;path>?restart.ps3</b> - delete files in path (non recursive), then restart the console<br>
+<b>/delete.ps3/&lt;path>?restart.ps3</b> - delete file, folder and subfolders, then restart the console<br>
+
+Note: &lt;path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are not supported)<br>
+
+<b>/delete.ps3?history</b> - delete history files<br>
+<b>/delete.ps3?wmconfig</b> - delete /dev_hdd0/tmp/wmconfig.bin<br>
+<b>/delete.ps3?wmtmp</b> - delete /dev_hdd0/tmp/wmtmp<br>
+<b>/delete.ps3?reset</b> - delete /dev_hdd0/tmp/wmtmp and /dev_hdd0/tmp/wmconfig.bin<br>
+<b>/delete.ps3?uninstall</b> - delete files & folders installed by webMAN MOD<br>
+
+<b>/trunc.ps3/&lt;file-path></b> - truncate the content of a file<br>
+<b>/trunc.ps3/&lt;directory-path></b> - truncate the content of all files in a directory and subdirectories<br>
+<b>/trunc.ps3/&lt;path>/&lt;wildcard-pattern></b> - truncate the content of a file that match the pattern<br>
+
+<b>/rename.ps3/&lt;path>|&lt;destination></b> - rename/move a file/folder to destination path<br>
+<b>/rename.ps3/&lt;path>&to=&lt;destination></b> - rename/move a file/folder to destination path<br>
+<b>/rename.ps3/&lt;path>|&lt;destination>?restart.ps3</b> - rename/move a file/folder to destination path, then restart the console<br>
+<b>/rename.ps3/&lt;path>&to=&lt;destination>?restart.ps3</b> - same as above<br>
+
+<b>/move.ps3/&lt;path1>|&lt;path2></b> - move path1 to path2<br>
+<b>/move.ps3/&lt;path1>&to=&lt;path2></b> - move path1 & path2<br>
+<b>/move.ps3/&lt;path1>|&lt;path2>?restart.ps3</b> - move path1 & path2, then restart the console<br>
+<b>/move.ps3/&lt;path1>&to=&lt;path2>?restart.ps3</b> - same as above<br>
+<b>/move.ps3/&lt;path1>/*&lt;text>&to=&lt;path2></b> - move all files in path1 containing text to path2<br>
+
+<b>/swap.ps3/&lt;file1>|&lt;file2></b> - swap files file1 & file2<br>
+<b>/swap.ps3/&lt;file1>&to=&lt;file2></b> - swap files file1 & file2<br>
+<b>/swap.ps3/&lt;file1>|&lt;file2>?restart.ps3</b> - swap files file1 & file2, then restart the console<br>
+<b>/swap.ps3/&lt;file1>&to=&lt;file2>?restart.ps3</b> - same as above<br>
+
+<b>/edit.ps3/&lt;path></b> - edit text file (limited up to 2000 bytes or less)<br>
+IMPORTANT: if the file contains too many special characters, the file could be truncated. A .bak file is created on save.<br>
+<b>/edit.ps3?f=&lt;path>&t=&lt;text></b> - create/save a file<br>
+
+<b>/hexview.ps3/&lt;file-path></b> - view file in binary format (hex viewer)<br>
+<b>/hexview.ps3/&lt;file-path>&offset=&lt;offset></b> - view file starting from offset<br>
+<b>/hexview.ps3/&lt;file-path>&offset=&lt;offset>&data=&lt;new-value></b> - write bytes & view file in hex format<br>
+<b>/hexview.ps3/&lt;file-path>&offset=&lt;offset>&find=&lt;value></b> - find value in file starting from offset<br>
+
+<b>/write.ps3/&lt;path>&t=&lt;text> creates a text file, use | (pipe character) for line break<br>
+<b>/write_ps3/&lt;path>&t=&lt;text> adds text to file or create a new one, use | (pipe character) for line break<br>
+<b>/write.ps3/&lt;path>&t=&lt;text>&line=&lt;num> overwrite specific line in a text file, use | (pipe character) for line break<br>
+<b>/write_ps3/&lt;path>&t=&lt;text>&line=&lt;num> insert line(s) to text file in a line position, use | (pipe character) for line break<br>
+<b>/write.ps3/&lt;path>&t=&lt;text>&find=&lt;code> insert &lt;text> before &lt;code> if &lt;text> is not found<br>
+<b>/write.ps3/&lt;path>&t=&lt;hex>&pos=&lt;offset> patch a file with binary data (you must know the offsets)<br>
+
+<b>/dozip.ps3/&lt;folder-path></b> - creates a zip file of a folder<br>
+<b>/dozip.ps3/&lt;folder-path>&to=&lt;folder-path></b> - creates a zip file of a folder in a specific path<br>
+<b>/unzip.ps3/&lt;archive-file></b> - decompress a zip, rar, 7z, bz2, tar or tgz in the same folder<br>
+<b>/unzip.ps3/&lt;archive-file>&to=&lt;folder-path></b> - decompress the archive in a specific path<br>
+NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and /app_home/PS3_GAME<br>
+
+<b>/mkdir.ps3</b> -  create default paths on /dev_hdd0<br>
+<b>/mkdir.ps3/&lt;path></b> - create a new folder<br>
+
+<b>/rmdir.ps3</b> - clean history & delete default paths (empty folders)<br>
+<b>/rmdir.ps3/&lt;path></b> - delete an empty folder<br>
+
+<b>/dev_blind</b> - auto mount dev_blind<br>
+<b>/dev_blind?</b> - show dev_blind status<br>
+<b>/dev_blind?1</b> - force mount dev_blind<br>
+<b>/dev_blind?0</b> - unmount dev_blind<br>
+
+<b>/dev_hdd1</b> - auto mount dev_hdd1<br>
+
+<b>/md5.ps3/&lt;path></b> - show MD5 of a file (useful to verify uploads)<br>
+
+<b>/unlockhdd.ps3</b> - toggle reserved free space in HDD between 8% and 1% (Thanks to [USER=21]@3141card[/USER])<br>
+<b>/unlockhdd.ps3?enable</b> - sets reserved HDD space to 1% (unlocks 7%)<br>
+<b>/unlockhdd.ps3?disable</b> - restore the reserved HDD space to 8%<br>
+<b>/unlockhdd.ps3?&lt;0-9>&opt=&lt;0/1></b> - sets % of minimum free space & HDD optimization status<br>
+
+## In-game
+<b>/videorec.ps3</b> - toggle video recording (in-game)<br>
+<b>/videorec.ps3?&lt;params></b> - set video & audio formats: {mp4, jpeg, psp, hd, avc, aac, pcm, 64, 128, 384, 512, 768, 1024, 1536, 2048}<br>
+<b>/videorec.ps3/&lt;path></b> - record the video to the specified file path on /dev_hdd0<br>
+<b>/videorec.ps3?&lt;path>&video=&lt;format>&audio=&lt;format><br>
+
+<b>/klic.ps3</b> - get klicensee of edats<br>
+<b>/klic.ps3?auto</b> - turn on auto log on /dev_hdd0/klic.log<br>
+<b>/klic.ps3?off</b> - turn off auto log<br>
+<b>/klic.ps3?log</b> - toggle auto log<br>
+
+<b>/secureid.ps3</b> - hook savedata_plugin to obtain secure id. Log to /dev_hdd0/secureid.log<br>
+
+<b>/sysbgm.ps3</b> - toggle in-game background music playback (must be turned off before quit game)<br>
+<b>/sysbgm.ps3?1</b> - enable in-game background music<br>
+<b>/sysbgm.ps3?0</b> - disable in-game background music<br>
+<b>/sysbgm.ps3?status</b> - show in-game background music status<br>
+
+<b>/xmb.ps3$ingame_screenshot</b> - enable ingame screenshot (same as R2+O)<br>
+
+<b>/xmb.ps3$music</b> - macro to start play music on XMB<br>
+<b>/xmb.ps3$video</b> - macro to start play video on XMB (All videos group must be selected)<br>
+<b>/xmb.ps3$home</b> - go to webMAN Games entry on XMB (same as L2+L3+R3)<br>
+
+<br>
+## XMB
+<b>/install.ps3/&lt;pkg-path></b> - install a pkg stored in the path specified and delete the pkg after installation<br>
+<b>/install_ps3/&lt;pkg-path>  install & keep the pkg<br>
+<b>/install_ps3/&lt;folder-path>  install & keep all the pkg in the folder<br>
+<b>/install.ps3/&lt;pkg-path>?</b> - Navigates to installation path if it already exists. Otherwise installs the pkg.<br>
+<b>/install.ps3?url=&lt;url>  download, auto-install pkg and delete the pkg after installation<br>
+<b>/install_ps3?url=&lt;url>  download, auto-install pkg and keep the pkg in /dev_hdd0/packages<br>
+
+<b>/install.ps3/&lt;p3t-path>  install & keep the p3t theme (a copy will be created in hdd0/theme)<br>
+
+<b>/install_ps3/&lt;pkg-path>?restart.ps3  install & keep the pkg, then restart the console<br>
+<b>/install.ps3?url=&lt;url>?restart.ps3  download, auto-install pkg, delete the pkg, then restart the console<br>
+
+<b>/install.ps3/&lt;folder-path></b> - Shows a GUI to select & install a pkg stored in the path specified<br>
+
+<b>/install.ps3</b> - Shows a GUI to select & install a pkg stored in /dev_hdd0/packages<br>
+<b>/install.ps3$</b> - Shows a GUI to select & install the addons stored in /dev_hdd0/tmp/wm_res<br>
+<b>/install_ps3$all</b> - Install all pkg files in /dev_hdd0/packages & delete the pkg file<br>
+
+<b>/install_ps3</b> - Shows a GUI & install all pkg files stored in /dev_hdd0/packages<br>
+<b>/install_ps3$</b> - Shows a GUI & install all webman addons<br>
+
+<b>/download.ps3?url=&lt;url></b> - download a file (e.g. a pkg) from the url to /dev_hdd0/packages<br>
+<b>/download.ps3?to=&lt;path>&url=&lt;url></b> - download any file from the url to the path specified<br>
+
+<b>/browser.ps3?&lt;url></b> - open url on PS3 web browser<br>
+<b>/browser.ps3/&lt;path></b> - open local path on ps3 web browser (e.g. /browser.ps3/dev_hdd0)<br>
+<b>/browser.ps3/&lt;cmd></b> - open web command on ps3 web browser (e.g. /browser.ps3/cpursx.ps3)<br>
+
+<b>/play.ps3&lt;script-file></b> - Execute script file. Must have .txt or .bat extension<br>
+<b>/play.ps3?col=&lt;col-name>&seg=&lt;xmb-item-id></b> - Go to an XMB item and open it.<br>
+col = game / video / friend / psn / network / music / photo / tv<br>
+
+NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)<br>
+
+<b>/xmb.ps3$&lt;cmd></b> - execute explore_plugin XMB command<br>
+<b>/xmb.ps3*&lt;cmd></b> - execute xmb_plugin command<br>
+
+<b>/xmb.ps3$vsh_menu</b> - Toggle VSH Menu<br>
+<b>/xmb.ps3$slaunch</b> - Toggle sLaunch Menu<br>
+
+<b>/xmb.ps3$screenshot/&lt;path+filename></b> - capture XMB screen and save it to the specified path<br>
+<b>/xmb.ps3$screenshot?show</b> - shows the captured XMB screen<br>
+<b>/xmb.ps3$screenshot?show?fast</b> - same as above, but image size is 25% smaller & lower quality<br>
+
+<b>/coldboot.ps3?&lt;#></b> - map /dev_hdd0/tmp/coldboot/&lt;#>.ac3 to coldboot sound in dev_flash<br>
+<b>/coldboot.ps3?random</b> - set to use random coldboot sound (ac3)<br>
+<b>/coldboot.ps3?disable</b> - disable remap & use coldboot_*.ac3 in /dev_flash<br>
+<b>/coldboot.ps3</b> - show current setting or next random coldboot sound (ac3)<br>
+<b>/coldboot.ps3?next</b> - set next id for coldboot sound (ac3)<br>
+<b>/coldboot.ps3?prev</b> - set previous id for coldboot sound (ac3)<br>
+
+<b>/lines.ps3?&lt;#></b> - map custom /dev_hdd0/tmp/lines/&lt;#>.qrc to lines.qrc in dev_flash<br>
+<b>/lines.ps3?random</b> - set to use random lines qrc<br>
+<b>/lines.ps3?disable</b> - disable remap & use default lines qrc in /dev_flash<br>
+<b>/lines.ps3</b> - show current setting or next random lines.qrc<br>
+<b>/lines.ps3?next</b> - set next id for lines.qrc<br>
+<b>/lines.ps3?prev</b> - set previous id for lines.qrc<br>
+
+<b>/theme.ps3?&lt;#></b> - install custom theme stored in /dev_hdd0/tmp/theme/&lt;#>.p3t<br>
+<b>/theme.ps3?random</b> - set to install random theme on startup<br>
+<b>/theme.ps3?disable</b> - disable installation of random theme on startup<br>
+<b>/theme.ps3</b> - shows current setting or next random theme<br>
+<b>/theme.ps3?next</b> - set next id for theme .p3t<br>
+<b>/theme.ps3?prev</b> - set previous id for theme .p3t<br>
+
+<b>/wallpaper.ps3?&lt;#></b> - sets a specific wallpaper stored in /dev_hdd0/tmp/wallpaper/&lt;#>.png<br>
+<b>/wallpaper.ps3?random</b> - sets a random wallpaper<br>
+<b>/wallpaper.ps3?disable</b> - disable remap & use wallpaper in /dev_hdd0/home/**/theme/wallpaper.png<br>
+<b>/wallpaper.ps3</b> - changes the current wallpaper, needs reload XMB or change XMB setting<br>
+<b>/wallpaper.ps3?next</b> - set next id for wallpaper<br>
+<b>/wallpaper.ps3?prev</b> - set previous id for wallpaper<br>
+
+<b>/earth.ps3?&lt;#></b> - map custom /dev_hdd0/tmp/earth/&lt;#>.qrc to earth.qrc in dev_flash<br>
+<b>/earth.ps3?random</b> - set to use random earth qrc<br>
+<b>/earth.ps3?disable</b> - disable remap & use default earth.qrc in /dev_flash<br>
+<b>/earth.ps3</b> - show current setting or next random earth qrc<br>
+<b>/earth.ps3?next</b> - set next id for earth.qrc<br>
+<b>/earth.ps3?prev</b> - set previous id for earth.qrc<br>
+
+<b>/canyon.ps3?&lt;#></b> - map custom /dev_hdd0/tmp/canyon/&lt;#>.qrc to canyon.qrc in dev_flash<br>
+<b>/canyon.ps3?random</b> - set to use map random canyon qrc<br>
+<b>/canyon.ps3?disable</b> - disable remap & use default canyon.qrc in /dev_flash<br>
+<b>/canyon.ps3</b> - show current setting or next random canyon qrc<br>
+<b>/canyon.ps3?next</b> - set next id for canyon.qrc<br>
+<b>/canyon.ps3?prev</b> - set previous id for canyon.qrc<br>
+
+<b>/psn_icons.ps3?&lt;#></b> - map /dev_hdd0/tmp/psn_icons/&lt;#>/xmb_plugin_normal.rco & xmb_ingame.rco to dev_flash<br>
+<b>/psn_icons.ps3?random</b> - set to use random rco<br>
+<b>/psn_icons.ps3?disable</b> - disable remap & use default rco in /dev_flash<br>
+<b>/psn_icons.ps3</b> - show current setting or next random rco<br>
+<b>/psn_icons.ps3?next</b> - set next id<br>
+<b>/psn_icons.ps3?prev</b> - set previous id<br>
+
+&lt;#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.<br>
+
+Use L2+L3+R3 to set these visualizers or any movie as XMB background / dynamic theme.<br>
+
+<br>
+## Debug
+<b>/home.ps3mapi</b> - ps3mapi home<br>
+<b>/led.ps3mapi</b> - manage leds<br>
+<b>/buzzer.ps3mapi</b> - ring the PS3 buzzer<br>
+<b>/beep.ps3?&lt;#></b> - ring the PS3 buzzer (0-9)<br>
+
+<b>/setmem.ps3mapi</b> - set value to process memory<br>
+<b>/getmem.ps3mapi</b> - get value to process memory<br>
+
+<b>/getmem.ps3mapi?proc=&lt;id></b> - view process<br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;address>&len=&lt;length><br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&len=&lt;length>&dump=&lt;size></b> - dump process<br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&find=&lt;text></b> - search process (hex-code is used if first character is a digit)<br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&find=&lt;mask></b> - use * as wildcard character<br>
+Include &exact if searching text containing asterisks or use hex-code<br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&find=&lt;hex-code><br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&step=&lt;n>&find=&lt;text><br>
+include &stop=&lt;address> if need to search a specific memory range. The default search step is 4.<br>
+
+<b>/setmem.ps3mapi?proc=&lt;id>&addr=&lt;patch-address>&val=&lt;hex-code></b> - patch process<br>
+TIP1: Use proc=1 for LV1 or proc=2 for LV2 memory address. If omitted it uses the current process id<br>
+TIP2: /patch.ps3 is an alias of /setmem.ps3 or /getmem.ps3<br>
+TIP3: Chain find= and val= to apply patches in variable memory locations. Wildcards are allowed in find.<br>
+Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in XMB File Explorer):<br>
+[code]<br>
+<b>/patch.ps3?addr=19A8000&stop=19D0000&find=fs_path&rep=2&offset=16&val=2E4A5047000000002E706E67000000002E676966000000002E626D70000000002E67696D000000002E504E4700<br>
+[/code]<br>
+
+<b>/vshplugin.ps3mapi</b> - list, load & unload vsh plugins from memory<br>
+<b>/vshplugin.ps3mapi?s=0</b> - save currently loaded vsh plugins to boot_plugins.txt<br>
+*0=boot_plugins.txt, 1=mamba_plugins.txt, 2=prx_plugins.txt, 3=plugins.txt<br>
+
+<b>/gameplugin.ps3mapi</b> - list, load & unload in-game plugins from memory<br>
+
+<b>/loadprx.ps3/&lt;path></b> - load prx in slot 6<br>
+<b>/loadprx.ps3?slot=&lt;n>&prx=&lt;path></b> - load sprx in the specifed slot (default slot 6)<br>
+
+<b>/unloadprx.ps3?slot=&lt;n></b> - unload prx from slot number<br>
+<b>/unloadprx.ps3?prx=&lt;name></b> - unload prx by process name<br>
+<b>/unloadprx.ps3/&lt;path></b> - unload prx by path<br>
+<b>/unloadprx.ps3?id=&lt;plugin-id></b> - unload a system xmb plugin by id number<br>
+
+<b>/xmb.ps3$rsx_pause</b> - pause rsx processor (pause system)<br>
+<b>/xmb.ps3$rsx_continue</b> - continue rsx processor<br>
+
+<b>/xmb.ps3$xregistry(&lt;id>) show</b> - value by id from xregistry.sys<br>
+<b>/xmb.ps3$xregistry(&lt;id>)=&lt;value></b> - update value by id in xregistry.sys<br>
+
+<b>/peek.lv2?&lt;address></b> - peek lv2 memory address<br>
+<b>/poke.lv2?&lt;address>=&lt;hex or text value></b> - poke value into lv2 memory address<br>
+
+<b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find></b> - find a value in lv2 memory starting from an address<br>
+<b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>#</b> - find a value in aligned lv2 memory starting from an address (4X faster)<br>
+
+<b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&align<br>
+<b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&stop=&lt;stop-address><br>
+<b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&rep=&lt;times><br>
+<b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&align&stop=&lt;stop-address>&rep=&lt;times><br>
+
+NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**_GAME or 0x11**33****66<br>
+
+<b>/peek.lv1?&lt;address></b> - peek lv1 memory address<br>
+<b>/poke.lv1?&lt;address>=&lt;hex or text value></b> - poke value into lv1 memory address<br>
+
+<b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find></b> - find a value in lv1 memory starting from an address<br>
+<b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>#</b> - find a value in aligned lv1 memory starting from an address (4X faster)<br>
+
+<b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&align<br>
+<b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&stop=&lt;stop-address><br>
+<b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&rep=&lt;times><br>
+<b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&align&stop=&lt;stop-address>&rep=&lt;times><br>
+
+<b>/dump.ps3?lv1</b> - dump lv1 memory (16MB)<br>
+<b>/dump.ps3?lv2</b> - dump lv2 memory (8MB)<br>
+<b>/dump.ps3?full</b> - dump full memory (256MB)<br>
+<b>/dump.ps3?rsx</b> - dump rsx memory (256MB)<br>
+<b>/dump.ps3?&lt;start-address>&size=&lt;n></b> - dump n megabytes from the specified memory address<br>
+
+<b>/nobd.ps3</b> - Toggle noBD<br>
+<b>/nobd.ps3?</b> - Show status noBD<br>
+<b>/nobd.ps3?enable</b> - Patch noBD<br>
+<b>/nobd.ps3?disable</b> - Restore normal BD<br>
+
+<br>
+## Misc
+<b>/popup.ps3</b> - display systeminfo. ( same as :but select:+:but start: )<br>
+<b>/popup.ps3/&lt;text></b> - display popup message<br>
+<b>/popup.ps3?&lt;msg>&snd=&lt;id></b> - show message with play sound alert (id=0-9)<br>
+<b>/popup.ps3?&lt;msg>&icon=&lt;id></b> - show message with RCO icon (id=0-50)<br>
+<b>/popup.ps3?&lt;msg>&icon=&lt;0-50>&snd=&lt;0-9></b> - show message with RCO icon & sound<br>
+<b>/popup.ps3?&lt;msg>&icon=&lt;rsc_icon> (e.g. /popup.ps3?Hello&icon=item_tex_cam_facebook)<br>
+<b>/popup.ps3?&lt;msg>&icon=&lt;rsc_icon>&rco=&lt;plugin_name> (e.g. /popup.ps3?Hello&icon=item_tex_NewAvc&rco=explore_plugin)<br>
+<b>/popup.ps3*&lt;text></b> - display popup message at the bottom of the screen<br>
+Button icons: ~0 = Circle, ~1 = Cross, ~2 = Square, ~3 = Triangle, ~> = Select, ~? = Start, ~: = L3, ~= = R3, ~B = PS<br>
+
+<b>/notify.ps3mapi</b> - show an on-screen notification<br>
+
+<b>/chat.ps3</b> - chat in local network (this feature is not longer available on distributed binaries)<br>
+
+<b>/admin.ps3?</b> - show 'admin mode' status<br>
+<b>/admin.ps3?disabled</b> - switches to 'user mode' (blocks ftp server and some functions are limited)<br>
+<b>/admin.ps3?enabled&pwd=&lt;password></b> - switches to 'admin mode' (if password is correct)<br>
+
+<b>/wait.ps3?&lt;secs></b> - wait n seconds. Can be used in a multi-commands request.<br>
+<b>/wait.ps3/&lt;path></b> - wait for a path or file. Maximum wait is 60 seconds.<br>
+
+<b>/cpursx_ps3</b> - show cpu/rsx temperature only<br>
+
+<b>/minver.ps3</b> - show minimum firmware version you can downgrade<br>
+
+<b>/rebuild.ps3</b> - rebuild database<br>
+<b>/recovery.ps3</b> - enter into pseudo recovery mode (only works on NOR-FLASH PS3 consoles)<br>
+
+<b>/xmb.ps3$toggle_rebug_mode</b> - select REBUG Mode Debug XMB<br>
+<b>/xmb.ps3$toggle_normal_mode</b> - select Normal Mode (CEX vsh.self)<br>
+<b>/xmb.ps3$toggle_debug_menu</b> - toggle between DEX Debug Menu and CEX QA Menu (sysconf_plugin.sprx)<br>
+
+<b>/xmb.ps3$toggle_cobra</b> - toggle cobra stage2 in dev_flash (webMAN is not loaded on startup)<br>
+<b>/xmb.ps3$toggle_ps2emu</b> - swap ps2emus in dev_flash<br>
+
+<b>/xmb.ps3$ps2_netemu</b> - sets ps2_netemu as default ps2 emulator in CECH-A,B,C,D consoles (phat)<br>
+<b>/xmb.ps3$ps2emu</b> - restores the default ps2 emulator in CECH-A,B,C,D consoles (phat)<br>
+
+<b>/xmb.ps3$enable_classic_ps2_mode</b> - enable ps2 classic flag (old Rebug only)<br>
+<b>/xmb.ps3$disable_classic_ps2_mode</b> - disable ps2 classic flag<br>
+
+<b>/pad.ps3?&lt;buttons></b> - press buttons on the virtual pad<br>
+<b>/pad.ps3?off</b> - turns off virtual pad<br>
+<b>/pad.ps3?hold&lt;buttons></b> - keeps the specified buttons pressed<br>
+<b>/pad.ps3?release</b> - release all the buttons<br>
+
+Example: /pad.ps3?down_l1_l2_r1_r2_l3_hold  &lt;= Use this QA combo on Network Setting<br>
+
+<b>/pad.ps3?cross=enter</b> - Sets X as enter, O as cancel  (PS3 is rebooted)<br>
+<b>/pad.ps3?cross=swap</b> - Swaps the behavior of X and O (PS3 is rebooted)<br>
+<b>/pad.ps3?circle=enter</b> - Sets O as enter, X as cancel  (PS3 is rebooted)<br>
+<b>/pad.ps3?circle=swap</b> - Swaps the behavior of X and O (PS3 is rebooted)<br>
+
+<b>/combo.ps3?&lt;button></b> - simulate press buttons without produce the pad event (used to call combos)<br>
+```<br>
+button names:<br>
+up, down, left, right, cross, circle, square, triangle, r1, r2, l1, l2, psbtn, select, start, hold, release<br>
+analogL_up, analogL_down, analogL_left, analogL_right<br>
+analogR_up, analogR_down, analogR_left, analogR_right<br>
+```<br>
