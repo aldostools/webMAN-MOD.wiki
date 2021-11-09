@@ -10,12 +10,12 @@
 
 <b>/&lt;folder-name></b> - Shortcut to /dev_hdd0/game/&lt;folder> or /dev_hdd0/&lt;folder><br>
 (first search in path of current page, "home url" found in /setup.ps3 and in /dev_hdd0/xmlhost/game_plugin)<br>
-
+```
 Both ftp and web services and many web commands support short path aliases. e.g:<br>
 Use ftp://192.168.xx.xx/res to mount /dev_blind & access /dev_blind/vsh/resource<br>
 Use ftp://192.168.xx.xx/tmp to go to folder /dev_hdd0/tmp<br>
 Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /BLES80608, etc.<br>
-
+```
 <b>/setup.ps3</b> - webMAN MOD settings<br>
 <b>/setup.ps3?</b> - reset settings<br>
 
@@ -38,8 +38,10 @@ Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /
 <b>/refresh.ps3?cover=&lt;mode></b> - same as /refresh.ps3 but specifying the cover type<br>
 <b>/index.ps3?cover=&lt;mode></b> - same as /index.ps3?html but specifying the cover type<br>
 <b>/games.ps3?cover=&lt;mode></b> - same as /games.ps3 but specifying the cover type<br>
-The cover modes are: icon0, online, mm, disc or none. The default is multiMAN mode.<br>
-Use ?cover=&lt;mode> as the last parameter if other parameters are used.<br>
+```
+The cover modes are: icon0, online, mm, disc or none. The default is multiMAN mode.
+Use ?cover=&lt;mode> as the last parameter if other parameters are used.
+```
 <b>/reloadxmb.ps3</b> - Reloads XMB when the app is installed & show /index.ps3<br>
 <b>/refresh.ps3?xmb</b> - Scan for content and reload XMB if the app is installed<br>
 (The app /dev_hdd0/game/RELOADXMB/USRDIR/EBOOT.BIN must exist / install Reload_XMB.pkg)<br>
@@ -86,7 +88,7 @@ Use ?cover=&lt;mode> as the last parameter if other parameters are used.<br>
 <b>/mount_ps3/&lt;path></b> - mount path or ISO as /dev_bdvd and close response page (mount from XMB)<br>
 *mount_ps3 also bypasses the check that prevents the mounting files in-game<br>
 
-Hold :but x: to force auto-play the game mounted from XMB / Hold :but cir: to cancel auto-play<br>
+Hold (X) to force auto-play the game mounted from XMB / Hold CIRCLE to cancel auto-play<br>
 
 <b>/mount.ps3?&lt;text></b> - search game by text & mount it if only 1 match is found<br>
 <b>/mount.ps3?&lt;path>?&lt;text> </b> - search game by path and name & mount it if only 1 match is found<br>
@@ -162,9 +164,9 @@ Hold :but x: to force auto-play the game mounted from XMB / Hold :but cir: to ca
 
 <b>/syscall.ps3?&lt;syscall-number>|0x&lt;hex-value>|&lt;decimal-value>|&lt;string-value><br>
 ```
-http://localhost/syscall.ps3?392|0x1004|0x07|0x036 </b> - example of beep<br>
-http://localhost/syscall.ps3?837|CELL_FS_UTILITY:HDD1|CELL_FS_FAT|/dev_hdd1|0|0|0|0<br>
-http://localhost/syscall.ps3?838|/dev_hdd1|0|1 </b> - example of unmount hdd1<br>
+http://localhost/syscall.ps3?392|0x1004|0x07|0x036 </b> - example of beep
+http://localhost/syscall.ps3?837|CELL_FS_UTILITY:HDD1|CELL_FS_FAT|/dev_hdd1|0|0|0|0
+http://localhost/syscall.ps3?838|/dev_hdd1|0|1 </b> - example of unmount hdd1
 ```
 <b>/xmb.ps3$disable_syscalls</b> - disable CFW syscalls<br>
 <b>/xmb.ps3$disable_syscalls?ccapi</b> - disable CFW syscalls (keeping ccapi syscalls)<br>
@@ -208,11 +210,11 @@ If PS3MAPI is disabled all CFW syscalls are fully disabled and PS3MAPI server is
 <b>/copy_ps3/&lt;path></b> - copy bdvd to hdd, usb/bdvd file/folder to hdd or hdd file/folder to usb000<br>
 <b>/copy_ps3/&lt;path>&to=&lt;destination></b> - copy file or folder to destination path<br>
 <b>/copy_ps3/&lt;path>&to=&lt;destination>?restart.ps3</b> - copy file or folder to destination path, then restart the console<br>
+```
+<path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are not supported)
 
-&lt;path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are not supported)<br>
-
-NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy_ps3 always overwrites.<br>
-
+NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy_ps3 always overwrites.
+```
 <b>/copy.ps3/net0/***PS3***/&lt;anyfolder></b> - Create a Bluray ISO in hdd0 from a remote folder<br>
 <b>/copy.ps3/net0/***PS3***/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a Bluray ISO from a remote folder<br>
 <b>/copy.ps3/net0/***DVD***/&lt;anyfolder></b> - Create a DVD ISO in hdd0 from a remote folder<br>
@@ -227,7 +229,7 @@ NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy
 <b>/delete_ps3/&lt;path>?restart.ps3</b> - delete files in path (non recursive), then restart the console<br>
 <b>/delete.ps3/&lt;path>?restart.ps3</b> - delete file, folder and subfolders, then restart the console<br>
 ```
-Note: &lt;path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are not supported)<br>
+Note: <path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are not supported)
 ```
 <b>/delete.ps3?history</b> - delete history files<br>
 <b>/delete.ps3?wmconfig</b> - delete /dev_hdd0/tmp/wmconfig.bin<br>
@@ -256,8 +258,8 @@ Note: &lt;path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * ar
 <b>/swap.ps3/&lt;file1>&to=&lt;file2>?restart.ps3</b> - same as above<br>
 
 <b>/edit.ps3/&lt;path></b> - edit text file (limited up to 2000 bytes or less)<br>
-IMPORTANT: if the file contains too many special characters, the file could be truncated. A .bak file is created on save.<br>
 <b>/edit.ps3?f=&lt;path>&t=&lt;text></b> - create/save a file<br>
+IMPORTANT: if the file contains too many special characters, the file could be truncated. A .bak file is created on save.<br>
 
 <b>/hexview.ps3/&lt;file-path></b> - view file in binary format (hex viewer)<br>
 <b>/hexview.ps3/&lt;file-path>&offset=&lt;offset></b> - view file starting from offset<br>
@@ -353,10 +355,11 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 
 <b>/play.ps3&lt;script-file></b> - Execute script file. Must have .txt or .bat extension<br>
 <b>/play.ps3?col=&lt;col-name>&seg=&lt;xmb-item-id></b> - Go to an XMB item and open it.<br>
-col = game / video / friend / psn / network / music / photo / tv<br>
+```
+col = game / video / friend / psn / network / music / photo / tv
 
-NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)<br>
-
+NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
+```
 <b>/xmb.ps3$&lt;cmd></b> - execute explore_plugin XMB command<br>
 <b>/xmb.ps3*&lt;cmd></b> - execute xmb_plugin command<br>
 
@@ -416,9 +419,9 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)<br>
 <b>/psn_icons.ps3?next</b> - set next id<br>
 <b>/psn_icons.ps3?prev</b> - set previous id<br>
 ```
-&lt;#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.<br>
+<#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.
 
-Use L2+L3+R3 to set these visualizers or any movie as XMB background / dynamic theme.<br>
+Use L2+L3+R3 to set these visualizers or any movie as XMB background / dynamic theme.
 ```
 
 ## Debug
@@ -446,7 +449,7 @@ TIP2: /patch.ps3 is an alias of /setmem.ps3 or /getmem.ps3<br>
 TIP3: Chain find= and val= to apply patches in variable memory locations. Wildcards are allowed in find.<br>
 Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in XMB File Explorer):<br>
 ```
-<b>/patch.ps3?addr=19A8000&stop=19D0000&find=fs_path&rep=2&offset=16&val=2E4A5047000000002E706E67000000002E676966000000002E626D70000000002E67696D000000002E504E4700<br>
+/patch.ps3?addr=19A8000&stop=19D0000&find=fs_path&rep=2&offset=16&val=2E4A5047000000002E706E67000000002E676966000000002E626D70000000002E67696D000000002E504E4700
 ```
 
 <b>/vshplugin.ps3mapi</b> - list, load & unload vsh plugins from memory<br>
@@ -480,7 +483,7 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&rep=&lt;times><br>
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&align&stop=&lt;stop-address>&rep=&lt;times><br>
 ```
-NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**_GAME or 0x11**33****66<br>
+NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**_GAME or 0x11**33****66
 ```
 <b>/peek.lv1?&lt;address></b> - peek lv1 memory address<br>
 <b>/poke.lv1?&lt;address>=&lt;hex or text value></b> - poke value into lv1 memory address<br>
@@ -505,7 +508,7 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/nobd.ps3?disable</b> - Restore normal BD<br>
 
 ## Misc
-<b>/popup.ps3</b> - display systeminfo. ( same as :but select:+:but start: )<br>
+<b>/popup.ps3</b> - display systeminfo. ( same as SELECT + START )<br>
 <b>/popup.ps3/&lt;text></b> - display popup message<br>
 <b>/popup.ps3?&lt;msg>&snd=&lt;id></b> - show message with play sound alert (id=0-9)<br>
 <b>/popup.ps3?&lt;msg>&icon=&lt;id></b> - show message with RCO icon (id=0-50)<br>
@@ -559,9 +562,9 @@ Example: /pad.ps3?down_l1_l2_r1_r2_l3_hold  &lt;= Use this QA combo on Network S
 <b>/pad.ps3?circle=swap</b> - Swaps the behavior of X and O (PS3 is rebooted)<br>
 
 <b>/combo.ps3?&lt;button></b> - simulate press buttons without produce the pad event (used to call combos)<br>
-```<br>
-button names:<br>
-up, down, left, right, cross, circle, square, triangle, r1, r2, l1, l2, psbtn, select, start, hold, release<br>
-analogL_up, analogL_down, analogL_left, analogL_right<br>
-analogR_up, analogR_down, analogR_left, analogR_right<br>
-```<br>
+```
+button names:
+up, down, left, right, cross, circle, square, triangle, r1, r2, l1, l2, psbtn, select, start, hold, release
+analogL_up, analogL_down, analogL_left, analogL_right
+analogR_up, analogR_down, analogR_left, analogR_right
+```
