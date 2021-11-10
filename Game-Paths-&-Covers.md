@@ -14,7 +14,11 @@ GAMEI folder is for PSN games extracted files from PKG files. Name the folders a
 
 <table>
 <tr><td>Content Type<td>Path</tr>
-<tr><td>PS3<td>/dev_hdd0/GAMES<br>
+<tr><td>PS3<br>
+JB folders<br>
+*.ISO<br>
+*.ISO.# (split-ISO)<br>
+<td>/dev_hdd0/GAMES<br>
 /dev_hdd0/GAMEZ<br>
 /dev_hdd0/PS3ISO<br>
 <br>
