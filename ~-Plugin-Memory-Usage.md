@@ -1,0 +1,32 @@
+Plugin Memory Usage allocated during scanning of XML (grouped content):
+
+<table>
+<tr><td>Mem. Profile<td>PS3<td>PSX<td>PSP*<td>PS2<td>BLU**<td>Total Alloc<td>FTP</tr>
+<tr><td>MIN<td>128K<td>32K<td>32K<td>64K<td>64K<td>256K<td>128K</tr>
+<tr><td>MIN in Lite Edition<td>192K<td>32K<td>32k<td>64K<td>64K<td>320K<td>128K</tr>
+<tr><td>MIN+<td>320K<td>32K<td>32k<td>64K<td>64K<td>512K<td>128K</tr>
+<tr><td>Standard<td>448K<td>160K<td>32k<td>64K<td>192K<td>896K<td>128K</tr>
+<tr><td>MAX<td>640K<td>256K<td>64K<td>128K<td>192K<td>1280K<td>256K</tr>
+<tr><td>Max PS3+<td>1088K<td>32K<td>32K<td>64K<td>64K<td>1280K<td>128K</tr>
+<tr><td>Max PSX+<td>368K<td>720K<td>64K<td>64K<td>64K<td>1280K<td>128K</tr>
+<tr><td>Max BLU+<td>368K<td>64K<td>64K<td>64K<td>720K<td>1280K<td>128K</tr>
+<tr><td>Max PSP+<td>368K<td>64K<td>720K<td>64K<td>64K<td>1280K<td>128K</tr>
+</table>
+* If ROMS group is enabled, the memory allocated for PSP is shared with the ROMS group (50%).
+** The Bluray group lists content for DVDISO, BDISO and BDFILE (this include pkg & videos stored in ntfs)
+
+Each 64K allows the listing of *approximately* 100 games.
+
+<b>IMPORTANT:</b> Use ``[MC]`` option to extend the memory up to 3MB using memory from a VSH memory container
+TIP: The container ``4 - bg`` is recommended.
+
+=> This is the memory allocated to each group when [MC] is selected:
+* <b>PSX = 384KB</b> or 768KB if MAX PSX+ is selected
+* <b>PSP = 128KB</b> or 768KB if MAX PSP+ is selected
+* <b>PS2 = 256KB</b> or 768KB if MAX PS2+ is selected
+* <b>BLU = 512KB</b> or 768KB if MAX BLU+ is selected;
+* <b>PS3 = 1792KB</b> or the remaining memory to complete 3072KB (3MB)
+
+<b>ROMS</b> group allocates the same memory allocated for PS3 for each emulator directory.
+
+The extended memory is used during ftp file transfers, scanning of content & listing of files.
