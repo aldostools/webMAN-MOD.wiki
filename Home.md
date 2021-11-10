@@ -18,7 +18,7 @@ With the new 4.46 Cobra available free and a lot of information included in the 
 
 DeanK with his vast experience in the GUI of Cobra payload, initially developed 2 plugins: ftp server and a web server that allowed mount games from XMB. Later to reduce memory usage, merged both plugins in one open source plugin called "webftp_server" -or best known as [webMAN](https://www.deanbg.com/webMAN_1.4x).
 
-Other developers like Matsumot0 and [zar](https://github.com/zarh) developed a fork localized to 23 languages and with IDPS/PSID spoofing. It was named webMAN-MOD. [aldostools](https://github.com/aldostools) joined the team adding new features -some of them make use of the new features in Cobra payload- and merging the contributions from other developers until the software product that we have today.
+Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https://github.com/zarh) developed a fork localized to 23 languages and with IDPS/PSID spoofing. It was named webMAN-MOD. [aldostools](https://github.com/aldostools) joined the team adding new features -some of them make use of the new features in Cobra payload- and merging the contributions from other developers until the software product that we have today.
 
 # Supported FW versions
 - Support on all custom firmwares with Cobra feature enabled (ver 4.46-4.88 CEX, DEX & DECR)
@@ -39,7 +39,7 @@ Requirements for Windows:
 - git, clone this repository with the following command: *git clone https://github.com/aldostools/webMAN-MOD.git*
 - Official PS3 SDK v3.40 or 4.00 complete leaked version (or later), google is your friend to find it
 - GCC (for Windows [MinGW](http://sourceforge.net/projects/mingw) with mingw32-base will be fine) or [Cygwin (x86/x64)](https://cygwin.com/install.html)
-- [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile prepISO and PKG Updater only
+- [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile prepISO and the PKG Installer only
 
 Requirements for GNU/Linux:
 - An x86 linux distribution, Fedora 20 is tested working
