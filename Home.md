@@ -49,3 +49,8 @@ Requirements for GNU/Linux:
 - wine for the missing linux tools
 - A compiled Scetool binary, ps3 keys
 - [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile prepISO, PKG/ROM Launcher and PKG Updater
+
+# Donations
+
+💡 If you like webMAN MOD, then feel free to contribute with a *small donation*, I'd really appreciate it!
+   [https://www.paypal.me/aldostools](https://www.paypal.me/aldostools) (Funds are mainly to cover the high server costs)
