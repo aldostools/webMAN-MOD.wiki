@@ -14,7 +14,7 @@ GAMEI folder is for PSN games extracted files from PKG files. Name the folders a
 
 <table>
 <tr><td>Content Type<td>Path</tr>
-<tr><td>PS3<br>
+<tr><td><b>PS3</b><br>
 JB folders<br>
 *.ISO<br>
 *.ISO.# (split-ISO)<br>
@@ -31,7 +31,7 @@ JB folders<br>
 /net*/GAMES<br>
 /net*/GAMEZ<br>
 /net*/PS3ISO</tr>
-<tr><td>PS2<br>
+<tr><td><b>PS2</b><br>
 CFW: *.ISO, *.BIN.ENC<br>
 HEN: *..BIN.ENC only<td>
 /dev_hdd0/PS2ISO<br>
@@ -39,7 +39,7 @@ HEN: *..BIN.ENC only<td>
 /dev_usb***/PS2ISO (this copy the content to hdd0)<br>
 /ntfs*/PS2ISO (this copy the content to hdd0)<br>
 /net*/PS2ISO (this copy the content to hdd0)</tr>
-<tr><td>PSX<br>
+<tr><td><b>PSX</b><br>
 CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 /dev_hdd0/PSXISO<br>
 /dev_hdd0/PSXGAMES<br>
@@ -52,7 +52,7 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 <br>
 /net*/PSXISO<br>
 /net*/PSXGAMES</tr>
-<tr><td>PSP<br>
+<tr><td><b>PSP</b><br>
 *.ISO only<td>
 /dev_hdd0/PSPISO<br>
 /dev_usb***/PSPISO<br>
@@ -62,21 +62,21 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 /ntfs*/PSPISO (requires prepISO 1.26 or later)<br>
 <br>
 /net*/PSPISO (use latest ps3netsrv to mount it)</tr>
-<tr><td>DVD<br>
+<tr><td><b>DVD</b><br>
 *.ISO, *.IMG, *.MDF<td>
 /dev_hdd0/DVDISO<br>
 /dev_usb***/DVDISO<br>
 <br>
 /ntfs*/DVDISO<br>
 /net*/DVDISO</tr>
-<tr><td>BluRay<br>
+<tr><td><b>BluRay</b><br>
 *.ISO, *.IMG, *.MDF<td>
 /dev_hdd0/BDISO<br>
 /dev_usb***/BDISO<br>
 <br>
 /ntfs*/BDISO<br>
 /net*/BDISO</tr>
-<tr><td>Package Files (*.pkg)<td>/dev_hdd0/packages<br>
+<tr><td><b>Package Files</b> (*.pkg)<td>/dev_hdd0/packages<br>
 /dev_usb***/packages<br>
 <br>
 /ntfs*/packages<br>
@@ -110,12 +110,12 @@ To create your own covers I highly recommend the [PScoverBOX](https://www.psx-pl
 There is [another cover tool](https://www.psx-place.com/threads/rudi-rastelli-releases-ps3-cover-tool-v1-1.3676/) by Rudi Rastelli that can be useful
 
 What sizes w/h in pixels they must have (for both, PSX and PS2 covers)?
-The images should be squares due the XML is generate with the icon_notation: WNT_XmbItemSavePS3
-If the image is too big, too small, too wide or too tall, it will be resized. PScoverBOX uses 268x268
+The images should be squares due the XML is generate with the icon_notation: `WNT_XmbItemSavePS3`
+If the image is too big, too small, too wide or too tall, it will be resized. [PScoverBOX](https://www.psx-place.com/threads/pscoverbox-1-0-coverbox-generator-for-webman.3186/) uses 268x268
 
 As the form factor of the covers varies depending on the game platform, I suggest to use PNG and fill the blank space with transparent pixels to create the square image. PScoverBOX already takes care of this.
 
-<img src="https://i.imgur.com/SQ0heBr.png">
+<img src="https://i.imgur.com/SQ0heBr.png"><p>
 
 <b>Is there any size limitation?</b><br>
 Although images in big resolution look better, they also consume more VSH memory. So I suggest to make the images the smallest possible if you plan to list a large number of games. e.g. 160x160 or smaller
@@ -126,8 +126,9 @@ The width & height must be multiple of 4.
 webMAN MOD uses several locations. I suggest to use multiMAN's location for covers, so they can be used by multiMAN, IRISMAN, sman, webMAN, webMAN MOD
 
 PS1 & PS2:<br>
+```
 /dev_hdd0/game/BLES80608/USRDIR/covers_retro/psx/
-
+```
 The file name format for PS1 and PS2 is SLUS_123.45_COV.JPG or .PNG (uppercase)
 
 PS3
@@ -151,7 +152,7 @@ For custom locations the user can define it in COVERS_PATH of the language file.
 
 The file name format is BLES12345.JPG or BLES12345.PNG (uppercase)
 
-webMAN MOD also can list the covers from an online server hosted FREE of cost to the community by @DeViL303. To use this feature select ONLINE COVERS in /setup.ps3
+webMAN MOD also can list the covers from an online server hosted FREE of cost to the community by @DeViL303. To use this feature select ONLINE COVERS in `/setup.ps3`
 
 It is highly recommended to install multiMAN's cover pack for faster response and reduce server traffic.
 
@@ -175,7 +176,7 @@ examples:
 ```
 
 The covers of exFAT / NTFS games are cached automatically in:
-/dev_hdd0/tmp/wmtmp
+`/dev_hdd0/tmp/wmtmp`
 
 <b>For PS2 Classics (.BIN.ENC):</b>
 ```
@@ -201,6 +202,6 @@ If the TITLE ID is included in the file name of the ISO, the cover is searched i
 If the title id is not found, the cover is searched in the same path of the ISO as file name + .JPG or PNG (.iso extension is optional)
 
 <b>They are in anyway overlay like i.e in OPL overlayed by 3D disc case?</b><br>
-I don't know any 3D disc case overlay. ManaGunZ can display the cases in real 3D.
+I don't know any 3D disc case overlay. <a href="https://github.com/Zarh/ManaGunZ/releases">ManaGunZ</a> can display the cases in real 3D.
 
 [PScoverBOX](https://www.psx-place.com/threads/pscoverbox-1-0-coverbox-generator-for-webman.3186/) includes various nice 2D overlays.
