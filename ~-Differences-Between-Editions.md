@@ -1,0 +1,140 @@
+
+Differences Between Editions
+
+<table>
+<tr><td valign="top">Full<td valign="top">Lite<td valign="top">Rebug/Cobra/PS3MAPI<td valign="top">nonCobra/CCAPI</tr>
+<tr><td valign="top">
+
+* ISO SUPPORT
+* REX_SUPPORT
+
+* MULTI23
+* NETHOST SUPPORT
+
+* PS3MAPI
+
+* DEX_SUPPORT
+* DECR_SUPPORT
+<td valign="top">
+
+* ISO SUPPORT
+
+
+* ENGLISH_ONLY
+* NO NETHOST
+
+
+
+* DEX_SUPPORT
+<td valign="top">
+
+* ISO SUPPORT
+* REX_SUPPORT**
+
+* MULTI23
+* NET SUPPORT
+* PS3MAPI*
+* DEX_SUPPORT
+<td valign="top">
+
+
+* NO ISO SUPPORT
+* MULTI23
+* NO NETHOST
+* DEX_SUPPORT
+* DECR_SUPPORT</tr>
+<tr><td valign="top">
+
+* FIX_GAME
+* EXT_GDATA
+* COPY_PS3
+* DEBUG_MEM
+* VIDEO_REC
+* LOAD_PRX
+* FAKEISO
+* BDVD_REGION
+* REMOVE_SYSCALLS
+* SPOOF_CONSOLEID
+* VIRTUAL_PAD
+* WM_REQUEST
+* GET_KLICENSEE
+* PS3_BROWSER
+* AUTO_POWER_OFF
+* OFFLINE_INGAME
+* SYS_ADMIN_MODE
+* PKG_LAUNCHER
+* PKG_HANDLER
+* NOBD_PATCH
+* PLAY_MUSIC
+<td valign="top">
+
+* EXT_GDATA
+* REMOVE_SYSCALLS
+* AUTO_POWER_OFF
+* OFFLINE_INGAME
+* SYS_ADMIN_MODE
+* PKG_LAUNCHER
+* PKG_HANDLER
+<td valign="top">
+
+* FIX_GAME
+* EXT_GDATA
+* COPY_PS3
+* DEBUG_MEM
+* VIDEO_REC
+* LOAD_PRX
+* FAKEISO
+* BDVD_REGION
+* REMOVE_SYSCALLS
+* SPOOF_CONSOLEID
+* VIRTUAL_PAD
+* WM_REQUEST
+* GET_KLICENSEE
+* PS3_BROWSER
+* AUTO_POWER_OFF
+* OFFLINE_INGAME
+* SYS_ADMIN_MODE
+* PKG_LAUNCHER
+* PKG_HANDLER
+* EMBED_JS (Rebug)
+<td valign="top">
+
+* FIX_GAME
+* EXT_GDATA
+* COPY_PS3
+* DEBUG_MEM
+* VIDEO_REC
+* LOAD_PRX
+
+* BDVD_REGION
+* REMOVE_SYSCALLS
+* SPOOF_CONSOLEID
+* VIRTUAL_PAD
+* WM_REQUEST
+* GET_KLICENSEE
+* PS3_BROWSER
+* AUTO_POWER_OFF
+
+* SYS_ADMIN_MODE
+
+* PKG_HANDLER</tr>
+<tr><td valign="top">
+
+* XMB_SCREENSHOT
+* SWAP_KERNEL
+* WM_CUSTOM_COMBO
+* NET3NET4
+* PS3NET_SERVER
+* PS2_DISC
+* NOSINGSTAR
+* CALC_MD5
+* LAUNCHPAD
+* NOBD_PATCH
+* PLAY_MUSIC
+* PHOTO_GUI
+* MOUNT_PNG
+* VISUALIZERS<td><td><td></tr>
+</table>
+
+
+For more info about the meaning of these features, refer to the [flags folder](https://github.com/aldostools/webMAN-MOD/tree/master/flags) in the project.
