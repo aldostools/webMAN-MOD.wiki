@@ -41,7 +41,7 @@
 
 - Home : [http://ps3.aldostools.org](http://ps3.aldostools.org) - Useful links for PS3 and webMAN MOD
 - webPAD : [http://pad.aldostools.org](http://pad.aldostools.org) - Online virtual game pad
-- Resources : [https://github.com/aldostools/resources) - Online resources for webMAN MOD
+- Resources : [https://github.com/aldostools/resources](https://github.com/aldostools/resources) - Online resources for webMAN MOD
 
 - [IRD database](https://ps3.aldostools.org/ird.html) - Jonnysp's collection of IRD files
 - [PS2 CONFIG database](https://ps3.aldostools.org/ps2config.html) - Collection of PS2 CONFIG files for ISO and PS2 Classics
