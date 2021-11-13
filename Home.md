@@ -21,11 +21,11 @@ DeanK with his vast experience in the GUI & API for Cobra payload, initially dev
 Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https://github.com/zarh) developed a fork localized to [23 languages](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/pkgfiles/USRDIR/lang) and including IDPS/PSID spoofing. It was named webMAN-MOD. [aldostools](https://github.com/aldostools) joined the team adding new features -some of them make use of the new features in Cobra payload- and merging the contributions from other developers until the software product that we have today.
 
 # Supported FW versions
-- Support on all custom firmwares with Cobra feature enabled (ver 4.46-4.88 CEX, DEX & DECR)
-- Support on REBUG firmware with Cobra feature disabled (ver 4.84.2-4.86.1 CEX, DEX & DECR) 
-- Support on REBUG firmware with Mamba loaded via boot_plugins_nocobra_kernel.txt (ver 4.86.1 CEX & 4.84.2 DEX) 
-- Support on PS3HEN on 4.82-4.84 OFW CEX & DEX and 4.84-4.88 HFW
-- Support on classic custom firmware with Mamba loaded via IRISMAN (ver 3.41-4.88 CEX, DEX & DECR)
+- Support on all custom firmwares with [Cobra](https://github.com/Evilnat/Cobra-PS3/tree/master/8.3) feature enabled (ver 4.46-[4.88 CEX](https://www.brewology.com/?p=4627), DEX & DECR)
+- Support on [REBUG firmware](https://mega.nz/folder/BVkghApB#A1D4MvJinaOCLoqUfxsFGw) with Cobra feature disabled (ver 4.84.2-4.86.1 CEX, DEX & DECR) 
+- Support on REBUG firmware with [Mamba](https://github.com/aldostools/mamba) loaded via boot_plugins_nocobra_kernel.txt (ver 4.86.1 CEX & 4.84.2 DEX) 
+- Support on [PS3HEN](https://www.brewology.com/?p=4576) on 4.82-4.84 OFW CEX & DEX and 4.84-4.88 HFW
+- Support on classic custom firmware with Mamba loaded via [IRISMAN](https://github.com/aldostools/IRISMAN/releases) (ver 3.41-4.88 CEX, DEX & DECR)
 - Support on classic custom firmware with Mamba/PRXLoader (ver 3.41-4.88 CEX, DEX & DECR)
 - Support on classic custom firmware with PRXLoader (ver 3.41-4.88 CEX, DEX & DECR)
 
@@ -47,7 +47,7 @@ Requirements for GNU/Linux:
 - Official PS3 SDK v400.001 leaked version (or later)
 - Official Cell OS Lv-2 leaked toolchain (a 4.1M patched GCC 4.1.1 version)
 - wine for the missing linux tools
-- A compiled [Scetool](https://github.com/aldostools/webMAN-MOD/blob/master/scetool.exe) binary, [ps3 keys](https://github.com/aldostools/webMAN-MOD/blob/master/data/keys)
+- A compiled [Scetool](https://github.com/aldostools/webMAN-MOD/blob/master/scetool.exe) binary, [ps3 keys](https://github.com/aldostools/webMAN-MOD/tree/master/data)
 - [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile [prepISO](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/prepISO), [PKG/ROM Launcher](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher) and [PKG Installer](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/source)
 
 # Donations
