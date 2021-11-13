@@ -35,7 +35,7 @@
 - [Cobra GenPs3Iso, ps3gen & more tools](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/tools) - Additional PC tools for use with webMAN MOD
 - [scetool](https://github.com/aldostools/webMAN-MOD/blob/master/scetool.exe) - scetool 0.3.1 by naehrwert for self encryption
 - [keys](https://github.com/aldostools/webMAN-MOD/tree/master/data) - PS3 keys used by scetool
-- [PARAM.SFO Editor](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/updater/PARAM_SFO_Editor.exe) - SFO editor by aldostols
+- [PARAM.SFO Editor](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/updater/PARAM_SFO_Editor.exe) - SFO editor by aldostools
 
 # Online Tools
 
