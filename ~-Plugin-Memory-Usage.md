@@ -12,12 +12,12 @@ Plugin Memory Usage allocated during scanning of XML (grouped content):
 <tr><td>Max BLU+<td>368K<td>64K<td>64K<td>64K<td>720K<td>1280K<td>128K</tr>
 <tr><td>Max PSP+<td>368K<td>64K<td>720K<td>64K<td>64K<td>1280K<td>128K</tr>
 </table>
-* If ROMS group is enabled, the memory allocated for PSP is shared with the ROMS group (50%).
+* If ROMS group is enabled, the memory allocated for PSP is shared with the ROMS group (50%).<br>
 ** The Bluray group lists content for DVDISO, BDISO and BDFILE (this include pkg & videos stored in ntfs)
 
 Each 64K allows the listing of *approximately* 100 games.
 
-<b>IMPORTANT:</b> Use ``[MC]`` option to extend the memory up to 3MB using memory from a VSH memory container
+<b>IMPORTANT:</b> Use ``3072KB [MC]`` option to extend the memory up to 3MB using memory from a VSH memory container<br>
 TIP: The container ``4 - bg`` is recommended.
 
 => This is the memory allocated to each group when [MC] is selected:
@@ -27,6 +27,6 @@ TIP: The container ``4 - bg`` is recommended.
 * <b>BLU = 512KB</b> or 768KB if MAX BLU+ is selected;
 * <b>PS3 = 1792KB</b> or the remaining memory to complete 3072KB (3MB)
 
-<b>ROMS</b> group allocates the same memory allocated for PS3 for each emulator directory.
+<b>ROMS</b> group allocates the same memory allocated for PS3 for each emulator directory.<br>
 
 The extended memory is used during ftp file transfers, scanning of content & listing of files.
