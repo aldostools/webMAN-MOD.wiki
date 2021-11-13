@@ -27,4 +27,35 @@
 - [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) : Optional. Use for dump ISO, download covers, advanced file management
 - [IRISMAN](https://store.brewology.com/ahomebrew.php?brewid=250) : Optional. Use for dump ISO, download covers, advanced file management
 
+# Tools 
+
+- [webMAN Installer](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater) - Custom installer for webMAN MOD components
+- [pkg_custom](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/pypkg) - Python PKG installer tool by CaptainCPS-X and lmn7
+- [Original plugins](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/tools/original%20plugins) - Original webMAN and sMAN source code by DeanK
+- [Cobra GenPs3Iso, ps3gen & more tools](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/tools) - Additional PC tools for use with webMAN MOD
+- [scetool](https://github.com/aldostools/webMAN-MOD/blob/master/scetool.exe) - scetool 0.3.1 by naehrwert for self encryption
+- [keys](https://github.com/aldostools/webMAN-MOD/tree/master/data) - PS3 keys used by scetool
+- [PARAM.SFO Editor](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/updater/PARAM_SFO_Editor.exe) - SFO editor by aldostols
+
+# Online Tools
+
+- Home : [http://ps3.aldostools.org](http://ps3.aldostools.org) - Useful links for PS3 and webMAN MOD
 - webPAD : [http://pad.aldostools.org](http://pad.aldostools.org) - Online virtual game pad
+- Resources : [https://github.com/aldostools/resources) - Online resources for webMAN MOD
+
+- [IRD database](https://ps3.aldostools.org/ird.html) - Jonnysp's collection of IRD files
+- [PS2 CONFIG database](https://ps3.aldostools.org/ps2config.html) - Collection of PS2 CONFIG files for ISO and PS2 Classics
+- [PS3 Update database](https://ps3.aldostools.org/updates.html) - Collection of official PS3 updates for direct download
+
+# Libs
+
+- [libcobra](https://github.com/aldostools/webMAN-MOD/blob/master/cobra/cobra.c) - Custom version of the official [Cobra library](https://github.com/Joonie86/Cobra-7.00/tree/master/446/EXTRA) which is also used.
+- [libntfs](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libntfs) - [NTFS library for PS3](https://github.com/Estwald/libntfs_ext) ported from PSL1ght to PS3 SDK by @freddy38510, @bguerville, @Zarh, deank, @Joonie86
+- [libfatfs](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/fatfs) - exFAT file system library ported by @lmirel for use on [prepISO](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/wm_url_launcher/lib/libzip.a) - .ZIP archive handlie and extraction modified by @bucanero
+- [libzip](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/lib/libunrar-ps3-master) - .RAR archive handling and extraction ported for PS3 by @bucanero
+- [libunrar](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/lib/libunrar-ps3-master) - .RAR archive handling and extraction ported for PS3 by @bucanero
+- [libun7zip](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/lib/libun7zip-master) - .RAR archive handling and extraction ported for PS3 by @bucanero
+- [libtinytar](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/lib/libtinytar-master) - .TAR archive handling and extraction ported for PS3 by @bucanero
+- [libmd5](https://github.com/aldostools/webMAN-MOD/blob/master/lib/libmd5.a) - Library for MD5 hash calculation of files.
+- [VSH stub libraries](https://github.com/aldostools/webMAN-MOD/tree/master/lib) - Import libraries that export [VSH symbols](https://github.com/aldostools/webMAN-MOD/tree/master/vsh).
+
