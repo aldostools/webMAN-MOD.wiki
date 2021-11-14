@@ -8,7 +8,7 @@
 - [bguerville](https://github.com/bguerville) for [ps3xploit](https://www.ps3xploit.net/bgtoolset/), tools, web downloader & package installer modules and port of ntfslib
 - The team that ported [NTFS library](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libntfs) from PSL1ght to PS3 SDK ([freddy38510](https://github.com/freddy38510), bguerville, [Zar](https://github.com/zarh), deank, [Joonie](https://github.com/joonie86))
 - Mysis, who wrote some useful libs and did the reverse engineering of [VSH Exports functions](https://www.psdevwiki.com/ps3/VSH_Exports)
-- [3141card](https://3141card.jimdofree.com) for unlock HDD, vsh stub-libs + header RE and for VSH Menu POC & Littlebalup for his enhancement/new features
+- [3141card](https://3141card.jimdofree.com) for unlock HDD, vsh stub-libs + header RE and for VSH Menu POC & [Littlebalup](https://github.com/Littlebalup) for his enhancement/new features
 - [jjolano](https://github.com/jjolano) (John Olano) for [OpenFTP server](https://github.com/jjolano/openps3ftp-v1)
 - OsirisX for PS3XPAD and the source code needed for gamepad emulation
 - Berion & Brunolee for the graphics & icons
