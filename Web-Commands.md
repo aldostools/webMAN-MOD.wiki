@@ -8,7 +8,7 @@ These commands can be sent through custom applications or any Internet browsers 
 * The commands can be called through HTTP, PS3MAPI, FTP server (using SITE command), batch scripts or custom combos.
 
 # Short Paths
-As a way to reduce considerably the time and effort needed to type the URLs and web commands in the browser, wMM implements a system of short paths and aliases. If only the folder name is entered, the path is searched in all mounted devices and in common directories (/dev_hdd0/game and /dev_hdd0/tmp)
+As a way to reduce considerably the time and effort needed to type the URLs and web commands in the browser, wMM implements a system of short paths and aliases. If only the folder name is entered, the path is searched in all mounted devices and in common directories (`/dev_hdd0/game` and `/dev_hdd0/tmp`)
 
 Additionally DeViL303 found that just entering 0 in the PS3 browser acts as alias for http://localhost
 
@@ -33,7 +33,7 @@ Here are various examples of short paths:
 ```
 IMPORTANT: The short paths work in the file manager, several web commands and FTP. However, in operations that write/delete/rename files the full path is required.
 
-Use `$USERID$` as placeholder for the current user id to copy/rename/delete files in the home path.
+Use `$USERID$` in the paths as placeholder to copy/rename/delete files in the current user home path.
 
 
 # Batch Scripts
