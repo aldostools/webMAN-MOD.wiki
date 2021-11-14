@@ -211,6 +211,9 @@ Hold `(X)` to force auto-play the game mounted from XMB / Hold `CIRCLE` to cance
 <b>/xmb.ps3$eject/dev_usb###</b> - fake eject of usb device<br>
 <b>/xmb.ps3$insert/dev_usb###</b> - fake re-insert of usb device<br>
 
+<b>/xmb.ps3$exit</b> - exit game to XMB<br>
+<b>/xmb.ps3$reloadgame</b> - reload PS3 game<br>
+
 <b>/extgd.ps3</b> - toggle external game data (map `/dev_hdd0/game` to `/dev_usbxxx/GAMEI`)<br>
 <b>/extgd.ps3?status</b> - show gameDATA status<br>
 <b>/extgd.ps3?enable</b> - enable external game data (map `/dev_hdd0/game` to `/dev_usbxxx/GAMEI`)<br>
