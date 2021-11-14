@@ -33,6 +33,7 @@ Here are various examples of short paths:
 ```
 IMPORTANT: The short paths work in the file manager, several web commands and FTP. However, in operations that write/delete/rename files the full path is required.
 
+Use `$USERID$` as placeholder for the current user id to copy/rename/delete files in the home path.
 
 
 # Batch Scripts
@@ -167,7 +168,7 @@ Use ?cover=&lt;mode> as the last parameter if other parameters are used.
 <b>/mount_ps3/&lt;path></b> - mount path or ISO as /dev_bdvd and close response page (mount from XMB)<br>
 *mount_ps3 also bypasses the check that prevents the mounting files in-game<br>
 
-Hold (X) to force auto-play the game mounted from XMB / Hold CIRCLE to cancel auto-play<br>
+Hold `(X)` to force auto-play the game mounted from XMB / Hold `CIRCLE` to cancel auto-play<br>
 
 <b>/mount.ps3?&lt;text></b> - search game by text & mount it if only 1 match is found<br>
 <b>/mount.ps3?&lt;path>?&lt;text> </b> - search game by path and name & mount it if only 1 match is found<br>
@@ -210,10 +211,10 @@ Hold (X) to force auto-play the game mounted from XMB / Hold CIRCLE to cancel au
 <b>/xmb.ps3$eject/dev_usb###</b> - fake eject of usb device<br>
 <b>/xmb.ps3$insert/dev_usb###</b> - fake re-insert of usb device<br>
 
-<b>/extgd.ps3</b> - toggle external game data (map /dev_hdd0/game to /dev_usbxxx/GAMEI)<br>
+<b>/extgd.ps3</b> - toggle external game data (map `/dev_hdd0/game` to `/dev_usbxxx/GAMEI`)<br>
 <b>/extgd.ps3?status</b> - show gameDATA status<br>
-<b>/extgd.ps3?enable</b> - enable external game data (map /dev_hdd0/game to /dev_usbxxx/GAMEI)<br>
-<b>/extgd.ps3?disable</b> - disable external game data (restore /dev_hdd0/game)<br>
+<b>/extgd.ps3?enable</b> - enable external game data (map `/dev_hdd0/game` to `/dev_usbxxx/GAMEI`)<br>
+<b>/extgd.ps3?disable</b> - disable external game data (restore `/dev_hdd0/game`)<br>
 
 <b>/remap.ps3</b> - clear all current mapped paths (except xmb proxy mapping)<br>
 <b>/remap.ps3/&lt;path>&to=&lt;destination></b> - remap a file/folder to another path (cobra only)<br>
@@ -358,7 +359,7 @@ IMPORTANT: if the file contains too many special characters, the file could be t
 <b>/unzip.ps3/&lt;archive-file>&to=&lt;folder-path></b> - decompress the archive in a specific path<br>
 NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and /app_home/PS3_GAME<br>
 
-<b>/mkdir.ps3</b> -  create default paths on /dev_hdd0<br>
+<b>/mkdir.ps3</b> -  create default paths on /dev_hdd0 (GAMES, PS3ISO, packages, etc.)<br>
 <b>/mkdir.ps3/&lt;path></b> - create a new folder<br>
 
 <b>/rmdir.ps3</b> - clean history & delete default paths (empty folders)<br>
@@ -396,36 +397,36 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 <b>/sysbgm.ps3?0</b> - disable in-game background music<br>
 <b>/sysbgm.ps3?status</b> - show in-game background music status<br>
 
-<b>/xmb.ps3$ingame_screenshot</b> - enable ingame screenshot (same as R2+O)<br>
+<b>/xmb.ps3$ingame_screenshot</b> - enable ingame screenshot (same as `R2`+`O`)<br>
 
 <b>/xmb.ps3$music</b> - macro to start play music on XMB<br>
 <b>/xmb.ps3$video</b> - macro to start play video on XMB (All videos group must be selected)<br>
-<b>/xmb.ps3$home</b> - go to webMAN Games entry on XMB (same as L2+L3+R3)<br>
+<b>/xmb.ps3$home</b> - go to webMAN Games entry on XMB (same as `L2`+`L3`+`R3`)<br>
 
 
 ## XMB
 <b>/install.ps3/&lt;pkg-path></b> - install a pkg stored in the path specified and delete the pkg after installation<br>
-<b>/install_ps3/&lt;pkg-path>  install & keep the pkg<br>
-<b>/install_ps3/&lt;folder-path>  install & keep all the pkg in the folder<br>
+<b>/install_ps3/&lt;pkg-path></b> - install & keep the pkg<br>
+<b>/install_ps3/&lt;folder-path></b> - install & keep all the pkg in the folder<br>
 <b>/install.ps3/&lt;pkg-path>?</b> - Navigates to installation path if it already exists. Otherwise installs the pkg.<br>
-<b>/install.ps3?url=&lt;url>  download, auto-install pkg and delete the pkg after installation<br>
-<b>/install_ps3?url=&lt;url>  download, auto-install pkg and keep the pkg in /dev_hdd0/packages<br>
+<b>/install.ps3?url=&lt;url></b> - download, auto-install pkg and delete the pkg after installation<br>
+<b>/install_ps3?url=&lt;url></b> - download, auto-install pkg and keep the pkg in /dev_hdd0/packages<br>
 
-<b>/install.ps3/&lt;p3t-path>  install & keep the p3t theme (a copy will be created in hdd0/theme)<br>
+<b>/install.ps3/&lt;p3t-path></b> - install & keep the p3t theme (a copy will be created in `/dev_hdd0/theme`)<br>
 
-<b>/install_ps3/&lt;pkg-path>?restart.ps3  install & keep the pkg, then restart the console<br>
-<b>/install.ps3?url=&lt;url>?restart.ps3  download, auto-install pkg, delete the pkg, then restart the console<br>
+<b>/install_ps3/&lt;pkg-path>?restart.ps3</b> - install & keep the pkg, then restart the console<br>
+<b>/install.ps3?url=&lt;url>?restart.ps3</b> - download, auto-install pkg, delete the pkg, then restart the console<br>
 
 <b>/install.ps3/&lt;folder-path></b> - Shows a GUI to select & install a pkg stored in the path specified<br>
 
-<b>/install.ps3</b> - Shows a GUI to select & install a pkg stored in /dev_hdd0/packages<br>
-<b>/install.ps3$</b> - Shows a GUI to select & install the addons stored in /dev_hdd0/tmp/wm_res<br>
-<b>/install_ps3$all</b> - Install all pkg files in /dev_hdd0/packages & delete the pkg file<br>
+<b>/install.ps3</b> - Shows a GUI to select & install a pkg stored in `/dev_hdd0/packages`<br>
+<b>/install.ps3$</b> - Shows a GUI to select & install the addons stored in `/dev_hdd0/tmp/wm_res`<br>
+<b>/install_ps3$all</b> - Install all pkg files in `/dev_hdd0/packages` & delete the pkg file<br>
 
-<b>/install_ps3</b> - Shows a GUI & install all pkg files stored in /dev_hdd0/packages<br>
+<b>/install_ps3</b> - Shows a GUI & install all pkg files stored in `/dev_hdd0/packages`<br>
 <b>/install_ps3$</b> - Shows a GUI & install all webman addons<br>
 
-<b>/download.ps3?url=&lt;url></b> - download a file (e.g. a pkg) from the url to /dev_hdd0/packages<br>
+<b>/download.ps3?url=&lt;url></b> - download a file (e.g. a pkg) from the url to `/dev_hdd0/packages`<br>
 <b>/download.ps3?to=&lt;path>&url=&lt;url></b> - download any file from the url to the path specified<br>
 
 <b>/browser.ps3?&lt;url></b> - open url on PS3 web browser<br>
@@ -491,7 +492,7 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 <b>/canyon.ps3?next</b> - set next id for canyon.qrc<br>
 <b>/canyon.ps3?prev</b> - set previous id for canyon.qrc<br>
 
-<b>/psn_icons.ps3?&lt;#></b> - map /dev_hdd0/tmp/psn_icons/&lt;#>/xmb_plugin_normal.rco & xmb_ingame.rco to dev_flash<br>
+<b>/psn_icons.ps3?&lt;#></b> - map /dev_hdd0/tmp/psn_icons/&lt;#>/xmb_plugin_normal.rco & xmb_ingame.rco to /dev_flash<br>
 <b>/psn_icons.ps3?random</b> - set to use random rco<br>
 <b>/psn_icons.ps3?disable</b> - disable remap & use default rco in /dev_flash<br>
 <b>/psn_icons.ps3</b> - show current setting or next random rco<br>
@@ -500,7 +501,7 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 ```
 <#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.
 
-Use L2+L3+R3 to set these visualizers or any movie as XMB background / dynamic theme.
+Use `L2`+`L3`+`R3` to set these visualizers or any movie as XMB background / dynamic theme.
 ```
 
 ## Debug
@@ -587,7 +588,7 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/nobd.ps3?disable</b> - Restore normal BD<br>
 
 ## Misc
-<b>/popup.ps3</b> - display systeminfo. ( same as SELECT + START )<br>
+<b>/popup.ps3</b> - display systeminfo. ( same as `SELECT` + `START` )<br>
 <b>/popup.ps3/&lt;text></b> - display popup message<br>
 <b>/popup.ps3?&lt;msg>&snd=&lt;id></b> - show message with play sound alert (id=0-9)<br>
 <b>/popup.ps3?&lt;msg>&icon=&lt;id></b> - show message with RCO icon (id=0-50)<br>
@@ -633,12 +634,12 @@ Button icons: ~0 = Circle, ~1 = Cross, ~2 = Square, ~3 = Triangle, ~> = Select, 
 <b>/pad.ps3?hold&lt;buttons></b> - keeps the specified buttons pressed<br>
 <b>/pad.ps3?release</b> - release all the buttons<br>
 
-Example: /pad.ps3?down_l1_l2_r1_r2_l3_hold  &lt;= Use this QA combo on Network Setting<br>
+Example: `/pad.ps3?down_l1_l2_r1_r2_l3_hold`  &lt;= Use this QA combo on Network Setting<br>
 
-<b>/pad.ps3?cross=enter</b> - Sets X as enter, O as cancel  (PS3 is rebooted)<br>
-<b>/pad.ps3?cross=swap</b> - Swaps the behavior of X and O (PS3 is rebooted)<br>
-<b>/pad.ps3?circle=enter</b> - Sets O as enter, X as cancel  (PS3 is rebooted)<br>
-<b>/pad.ps3?circle=swap</b> - Swaps the behavior of X and O (PS3 is rebooted)<br>
+<b>/pad.ps3?cross=enter</b> - Sets `X` as enter, `O` as cancel  (PS3 is rebooted)<br>
+<b>/pad.ps3?cross=swap</b> - Swaps the behavior of `X` and `O` (PS3 is rebooted)<br>
+<b>/pad.ps3?circle=enter</b> - Sets `O` as enter, `X` as cancel  (PS3 is rebooted)<br>
+<b>/pad.ps3?circle=swap</b> - Swaps the behavior of `X` and `O` (PS3 is rebooted)<br>
 
 <b>/combo.ps3?&lt;button></b> - simulate press buttons without produce the pad event (used to call combos)<br>
 ```
@@ -647,4 +648,3 @@ up, down, left, right, cross, circle, square, triangle, r1, r2, l1, l2, psbtn, s
 analogL_up, analogL_down, analogL_left, analogL_right
 analogR_up, analogR_down, analogR_left, analogR_right
 ```
-
