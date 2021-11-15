@@ -16,7 +16,7 @@ In 2014, the 4.x keys were leaked and [flat_z](https://twitter.com/flat_z) with 
 
 With many <a title="4.46 Rogero, Habib, Ferrox, MLT, Rebug">CFWs 4.46 with Cobra support</a> available and a lot of information included in the source code released, a new revolution started in PS3 scene, starting with the development of custom plugins like webMAN. Rebug Team released subsequents versions of [Cobra payload](https://github.com/Joonie86/Cobra-7.3) merging the improvements from several developers like Habib, NzV, KW, DeanK and <a title="aldostools, Joonie, Haxxxen, Evilnat, Alexander, TheRouletteBoi, Bguerville, rancid-0, OsirisX">many others</a>. Now it's maintained by [Evilnat](https://github.com/Evilnat/Cobra-PS3).
 
-DeanK with his vast experience in GUI & Cobra API, initially developed 2 plugins: [ftp server](https://deanbg.com/ftp_server.sprx) and a [web server](https://deanbg.com/web_server.sprx) that allowed mount games from XMB. Later to reduce memory usage, both plugins were merged into one open source plugin called "webftp_server" -or best known as [webMAN](https://www.deanbg.com/webMAN_1.4x). And more recently [sMAN](https://www.deanbg.com/sMAN_1.x)
+DeanK with his vast experience in GUI & Cobra API, initially developed 2 plugins: [ftp server](https://deanbg.com/ftp_server.sprx) and a [web server](https://deanbg.com/web_server.sprx) that allowed mount games directly from XMB. The idea clever & simple: generate an XMBML menu with links to the games and the local web server would receive the request to mount the selected game. Later to reduce memory usage, both plugins were merged into one open source plugin called "webftp_server" -or best known as [webMAN](https://www.deanbg.com/webMAN_1.4x). And more recently [sMAN](https://www.deanbg.com/sMAN_1.x)
 
 Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https://github.com/zarh) developed a fork localized to [23 languages](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/pkgfiles/USRDIR/lang) and including IDPS/PSID spoofing. It was named webMAN-MOD. [aldostools](https://github.com/aldostools) joined the team adding new features -some of them make use of the new features in Cobra payload- and merging the contributions from other developers until the software product that we have today.
 
@@ -25,12 +25,12 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 - Support on [REBUG firmware](https://mega.nz/folder/BVkghApB#A1D4MvJinaOCLoqUfxsFGw) with Cobra feature disabled (ver 4.84.2-4.86.1 CEX, DEX & DECR) 
 - Support on REBUG firmware with [Mamba](https://github.com/aldostools/mamba) loaded via boot_plugins_nocobra_kernel.txt (ver 4.86.1 CEX & 4.84.2 DEX) 
 - Support on [PS3HEN](https://www.brewology.com/?p=4576) on 4.82-4.84 OFW CEX & DEX and 4.84-4.88 HFW
-- Support on classic custom firmware with Mamba loaded via [IRISMAN](https://github.com/aldostools/IRISMAN/releases) (ver 3.41-4.88 CEX, DEX & DECR)
+- Support on classic custom firmware with [Mamba](https://github.com/aldostools/mamba) loaded via [IRISMAN](https://github.com/aldostools/IRISMAN/releases) (ver 3.41-4.88 CEX, DEX & DECR)
 - Support on classic custom firmware with Mamba/PRXLoader (ver 3.41-4.88 CEX, DEX & DECR)
 - Support on classic custom firmware with PRXLoader (ver 3.41-4.88 CEX, DEX & DECR)
 
 - All PS3 Models (including all fat, Slim 20xx, 21xx, 25xx, 3xxx & SuperSlims 4xxx) are supported via [PS3HEN payload](http://ps3xploit.com)
-- All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3xploit.net/bgtoolset) or the old PS3Xploit Flash Writer 2.0
+- All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3xploit.net/bgtoolset) or the old [PS3Xploit Flash Writer](https://github.com/ps3xploit/flash-writer)
   See *[http://www.psdevwiki.com/ps3/SKU_Models](http://www.psdevwiki.com/ps3/SKU_Models)* for compatibility with CFW
 
 # How to build
