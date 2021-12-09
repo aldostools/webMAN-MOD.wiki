@@ -97,6 +97,38 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 /net*/GAMEI</tr>
 <table>
 
+# ISO Files
+
+The ISO file name should include the extension .ISO or .iso (.BIN, .IMG and .MDF are also supported).
+
+For split or multi-part ISOs, the files must be 4GB or smaller. The extension must be: .ISO.# or .iso.# (where # is 0-63).
+All parts are recommended to have the same size, except the last part.
+
+For PSX games it is recommended to include the .CUE or .CCD file for information about the audio tracks.
+The ISO must be MODE2/2352. Other unofficial sector sizes supported are: 2048, 2336, 2448, 2328, 2340, 2368.
+
+For PS2 Classics, the extension must be .BIN.ENC (all caps).
+
+# PS2 Config
+
+The CONFIG can be useful not only to make a PS2 game playable, but also to improve the performance or fix glitches, stuttering, etc.
+
+If the file name of the PS2 ISO contains the game id enclosed in brackets, webMAN MOD will search the PS2CONFIG database copied locally in your system and copy it to the PS2ISO folder, if the ISO already don't have one. e.g.
+
+/dev_hdd0/PS2ISO/My Game 1 (SLES-12345).ISO
+/dev_hdd0/PS2ISO/My Game 2 [SLUS_123.45].iso
+/dev_hdd0/PS2ISO/My Game 3 [SLPM12345].BIN.ENC
+
+Notice that there is a space before the square bracket or the parenthesis. The game ID must be upper case.
+
+You can disable this feature unchecking the option "Auto CONFIG" found hidden in the "Scan for Content" of /setup.ps3
+
+You can setup the CONFIG manually downloading the file from [https://ps3.aldostools.org/ps2config.html](https://ps3.aldostools.org/ps2config.html) and copying it to the same folder of the ISO with the same file name + .CONFIG (in caps). e.g.
+/dev_hdd0/PS2ISO/My Game.iso
+/dev_hdd0/PS2ISO/My Game.iso.CONFIG
+
+Custom configuration files can be created using the PS2 CONFIG editor included in [ManaGunZ](https://store.brewology.com/ahomebrew.php?brewid=284).
+
 
 # Covers
 A huge covers pack for webMAN MOD is available [here](https://www.psx-place.com/threads/multiman-cover-pack-v7-30.23748/) thanks to @DeViL303:
