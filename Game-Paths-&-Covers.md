@@ -98,7 +98,7 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 <table>
 
 SPECIAL NOTES:
-- PS2 ISOs require to be encrypted as .BIN.ENC to play them on HEN. Use PS2 Classics GUI, multiMAN or Apollo Save Tool to encrypt your ISO.
+- PS2 ISOs require to be encrypted as .BIN.ENC to play them on HEN. Use [PS2 Classics GUI](https://www.psx-place.com/resources/ps2-classics-gui.638/), [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [Apollo Save Tool](https://store.brewology.com/ahomebrew.php?brewid=321) to encrypt your PS2 ISO.
 - PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
 - PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PSP_Remasters_Launcher.pkg)
 - ROMS require [RetroArch](https://github.com/crystalct/RetroArch_PSX_CE/releases/download/v0.3-beta/RetroArch_Psx-Place_Community_Edition_beta03-20210104.pkg)
