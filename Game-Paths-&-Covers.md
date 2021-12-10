@@ -101,7 +101,8 @@ SPECIAL NOTES:
 - PS2 ISOs require to be encrypted as .BIN.ENC to play them on HEN. Use PS2 Classics GUI, multiMAN or Apollo Save Tool to encrypt your ISO.
 - PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
 - PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PSP_Remasters_Launcher.pkg)
-- ROMS require [RetroArch](https://github.com/crystalct/RetroArch_PSX_CE/releases/download/v0.3-beta/RetroArch_Psx-Place_Community_Edition_beta03-20210104.pkg) and PKG
+- ROMS require [RetroArch](https://github.com/crystalct/RetroArch_PSX_CE/releases/download/v0.3-beta/RetroArch_Psx-Place_Community_Edition_beta03-20210104.pkg)
+- Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/ps3netsrv_20200708.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 
 # ISO Files
 
