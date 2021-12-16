@@ -94,7 +94,10 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 /dev_hdd0/game<br>
 /dev_usb***/GAMEI<br>
 <br>
-/net*/GAMEI</tr>
+/net*/GAMEI
+/app_home and /dev_hdd0/game/[Game_ID] are mapped to /dev_bdvd<br>
+Note: This folder is read-only.<br>
+</tr>
 <table>
 
 SPECIAL NOTES:
