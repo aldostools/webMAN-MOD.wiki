@@ -119,8 +119,8 @@ The ISO must be MODE2/2352. Other unofficial sector sizes supported are: 2048, 2
 
 For PS2 Classics, the extension must be .BIN.ENC (all caps).
 
-The ISO files stored in exFAT / NTFS need the file .ntfs[***] stored in: `/dev_hdd0/tmp/wmtmp`
-These files contain the raw sectors 
+The ISO files stored in exFAT / NTFS need the file .ntfs[***] stored in: `/dev_hdd0/tmp/wmtmp`<br>
+These files are created by webMAN MOD (only for PS3ISO, PSXISO, BDISO, DVDISO) or prepISO (all supported folders).
 
 # PS2 Config
 
