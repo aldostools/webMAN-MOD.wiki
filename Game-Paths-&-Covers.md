@@ -119,6 +119,9 @@ The ISO must be MODE2/2352. Other unofficial sector sizes supported are: 2048, 2
 
 For PS2 Classics, the extension must be .BIN.ENC (all caps).
 
+The ISO files stored in exFAT / NTFS need the file .ntfs[***] stored in: `/dev_hdd0/tmp/wmtmp`
+These files contain the raw sectors 
+
 # PS2 Config
 
 The CONFIG can be useful not only to make a PS2 game playable, but also to improve the performance or fix glitches, stuttering, etc.
