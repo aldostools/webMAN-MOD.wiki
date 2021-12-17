@@ -1,6 +1,6 @@
 <H2>General Combos</H2>
 
-<b>`R2` + `CIRCLE`</b> = Show Game ID + version / Cancel copy / cancel fix game <br>
+<b>`R2` + `CIRCLE`</b> = Show Game ID + version / Cancel copy / cancel fix game<br>
 
 ```
 It also shows idps/idps + enable in-game screenshot on CFW + backup/restore act.dat on HEN
@@ -64,6 +64,15 @@ TIP: Use this combo to navigate XMB while downloading or installing a PKG file<b
 <b>`SELECT` + `R2` + `SQUARE`</b> = Mount root of `/net0` as `/dev_bdvd`<br>
 
 <b>`SELECT` + `L2` + `SQUARE`</b> = Mount root of `/net1` as `/dev_bdvd`<br>
+
+Hold <b>`R2`</b> when a game is mounting to use ps1_netemu / ps2_netemu / disable syscalls on PS3
+Hold <b>`L2`</b> when a game is mounting to use ps1_emu / ps2_emu
+Hold <b>`R1`</b> when a game is mounting to toggle emu / netemu
+
+Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on star up (if the option is enabled)
+
+Hold <b>`(X)`</b> when a game is mounting to force auto-play (if Auto-Play setting is disabled)
+Hold <b>`CIRCLE`</b> when a game is mounting to cancel auto-play (if Auto-Play setting is enabled)
 
 
 <b>`SELECT` + `SQUARE`</b> = Toggle External Game Data<br>
