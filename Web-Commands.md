@@ -39,8 +39,18 @@ Use `$USERID$` in the paths as placeholder to copy/rename/delete files in the cu
 # Batch Scripts
 
 The following commands are supported by webMAN's batch script files (text files with extension .bat) and the startup script commands: /dev_hdd0/boot_init.txt and /dev_hdd0/autoexec.bat (boot_init.txt run when the plugin loads, autoexec.bat run after ftp/http servers)
-
+co
 Note: The batch script files can be launched manually or via combo with /play.ps3<path>.bat
+
+The following script are executed automatically on events:
+<table>
+<tr><td><b>Script</b><td><b>Event</b></tr>
+<tr><td>/dev_hdd0/boot_init.ini<td>plugin was loaded</tr>
+<tr><td>/dev_hdd0/autoexec.bat<td>services were started</tr>
+<tr><td>/dev_hdd0/onxmb.bat<td>VSH was loaded / returned to XMB</tr>
+</table>
+
+Script commands:
 ```
 if/elseif/else/end - block of commands for conditional execution
   if exist <path>
@@ -53,7 +63,8 @@ map <path>=<path> or map <path>,<path>
 unmap <path>
 md <path>
 del <path>
-copy <path>=<path> or copy <path>,<path>
+copy <path>=<path> or copy <path>,<path> - skip the files that already exist with the same file size.
+fcopy <path>=<path> or fcopy <path>,<path> - replace the files with the same file size.
 move <path>=<path> or move <path>,<path>
 swap <path>=<path> or swap <path>,<path>
 list <path>=<output-file> or list <path>,<output-file>
@@ -72,9 +83,11 @@ All web commands can be used in the script:
 ```
 e.g. /mount.ps3<path>
 ```
-`copy`, `move`, `del`, `ren` now support wildcard like /dev_hdd0/folder/*.ext and recursive subfolders scan.
+`copy`, `fcopy`, `move`, `del`, `ren` now support wildcard like /dev_hdd0/folder/*.ext and recursive subfolders scan.
 
 The batch script should be smaller than 64KB and less than 1000 lines.
+
+The script requires a blank line at the end of the file. Otherwise the last line will be ignored.
 
 
 # List of Web Commands
