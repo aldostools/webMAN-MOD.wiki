@@ -56,7 +56,7 @@ webMAN MOD supports displaying custom or random resources stored in the followin
 <tr><td>PS menu screen<td>/dev_hdd0/tmp/impose<td>1.rco, 2.rco, etc.</tr>
 <tr><td>PSN icon<td>/dev_hdd0/tmp/psn_icons/1 (2, 3, etc)<td>xmb_plugin_normal.rco + xmb_ingame.rco</tr>
 <tr><td>Wallpaper<td>/dev_hdd0/tmp/wallpaper<td>1.png, 2.png, etc.</tr>
-<tr><td>XMB waves<td>/dev_hdd0/tmp/lines<td>1.qrc, 2.qrc, etc.</tr>
+<tr><td>Theme<td>/dev_hdd0/tmp/theme<td>1.p3t, 2.p3t, etc.</tr>
 <tr><td>Earth animation<td>/dev_hdd0/tmp/earth<td>1.qrc, 2.qrc, etc.</tr>
 <tr><td>Canyon animation<td>/dev_hdd0/tmp/canyon<td>1.qrc, 2.qrc, etc.</tr>
 </table>
