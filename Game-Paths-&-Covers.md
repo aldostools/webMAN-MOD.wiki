@@ -98,6 +98,12 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 /app_home and /dev_hdd0/game/[Game_ID] are mapped to /dev_bdvd<br>
 Note: This folder is read-only.<br>
 </tr>
+<tr><td>ROMS<td>
+/dev_hdd0/ROMS
+/dev_usb***/ROMS
+<a href="https://github.com/aldostools/webMAN-MOD/wiki/ROMS-Support">See supported ROMS paths</a><br>
+Requires <a href="https://store.brewology.com/ahomebrew.php?brewid=152">RetroArch</a>
+</tr>
 <table>
 
 SPECIAL NOTES:
