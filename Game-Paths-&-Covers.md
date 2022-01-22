@@ -99,8 +99,8 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 Note: This folder is read-only.<br>
 </tr>
 <tr><td>ROMS<td>
-/dev_hdd0/ROMS
-/dev_usb***/ROMS
+/dev_hdd0/ROMS<br>
+/dev_usb***/ROMS<br>
 <a href="https://github.com/aldostools/webMAN-MOD/wiki/ROMS-Support">See supported ROMS paths</a><br>
 Requires <a href="https://store.brewology.com/ahomebrew.php?brewid=152">RetroArch</a>
 </tr>
