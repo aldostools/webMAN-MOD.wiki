@@ -29,12 +29,11 @@ quicknes_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GEN<br>/ROMS/GENESIS/<td>genesis_plus_gx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MEGAD<br>
 /ROMS/MEGADRIVE/<br>
-h/ROMS/SEGACD/<td>genesis_plus_gx_libretro_ps3.SELF</tr>
+/ROMS/SEGACD/<td>genesis_plus_gx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/PICO<td>picodrive_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GG<br>
 /ROMS/GGEAR<td>gearsystem_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/GBA/<td>vba_next_libretro_ps3.SELF<br>
-mgba_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/GBA/<td>vba_next_libretro_ps3.SELF<br>mgba_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/VBA/<td>vba_next_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MGBA/<td>mgba_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GB/<td>gambatte_libretro_ps3.SELF<br>
