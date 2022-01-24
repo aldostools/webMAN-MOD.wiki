@@ -10,7 +10,7 @@
 - Mysis, who wrote some useful libs and did the reverse engineering of [VSH Exports functions](https://www.psdevwiki.com/ps3/VSH_Exports)
 - [3141card](https://3141card.jimdofree.com) for unlock HDD, vsh stub-libs + header RE and for VSH Menu POC & [Littlebalup](https://github.com/Littlebalup) for his enhancement/new features
 - [jjolano](https://github.com/jjolano) (John Olano) for [OpenFTP server](https://github.com/jjolano/openps3ftp-v1)
-- OsirisX for PS3XPAD and the source code needed for gamepad emulation
+- @OsirizX for PS3XPAD and the source code needed for gamepad emulation
 - Berion & Brunolee for the graphics & icons
 - [bucanero](https://github.com/bucanero) port of libraries for zip, rar, 7-zip, bz2, tgz, tar
 - [lmirel](https://github.com/lmirel) port of libraries for exFAT
@@ -18,11 +18,13 @@
 - CaptainCPS-X for his open source Python's PKG installer & PS2 Classics Launcher / Manager
 - lmn7 for his mod that allows installation on any custom path & embedded javascript into XMBML
 - Themaister/TwinAphex/Crystal and all contributors of RetroArch project
-- [StarmanX32](https://github.com/StarmanX32) for the code to show VSH Notifications icons
+- [StarmanX32](https://github.com/StarmanX32) for the code to show custom VSH Notifications icons
 - PSX-SCENE, [PSX-PLACE](https://psx-place.com), PLAYSTATIONHAX, PS3HAX & other scene websites/users, who translated, helped in the testing process
 - [shawly](https://github.com/shawly) for the Docker container for ps3netsrv
 - [NvrBst](http://forum.redump.org/topic/14472) for his mod of ps3netsrv for encrypted (3k3y/redump) isos
 
-Special thanks to [Joonie](https://github.com/joonie86), Habib & Rebug Team, flatz, haxxxen, Rancid-O, EvilNat, KW, esc0rtd3w, naehrwert, MiralaTijera, DEX357, UFC3
+Special thanks to [Joonie](https://github.com/joonie86), Habib & Rebug Team, @flatz, user, @haxxxen, Rancid-O, @EvilNat, KW, esc0rtd3w, naehrwert, MiralaTijera, DEX357, UFC3
 
 Thanks also to kozarovv, mrjaredbeta, agrippa, nifengyuexia and all other contributors & testers of [PS2 CONFIGs](http://ps3.aldostools.org/ps2config.html).
+
+Thanks to all contributors, users, testers, donators and supporters that were named in this list.
