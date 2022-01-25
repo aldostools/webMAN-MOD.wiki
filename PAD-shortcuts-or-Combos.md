@@ -38,7 +38,9 @@ TIP2: Copy the custom Gaia visualizations to /dev_hdd0/tmp/earth/<#>.qrc (e.g. 1
 ```
 TIP: Use this combo to navigate XMB while downloading or installing a PKG file
 
-TIP2: To make a video play in background, press the combo immediately after load a video from XMB (while the video is still loading and showing a black screen). Pressing the combo after the video is loaded, the video will be paused.
+TIP2: To make a video play in background, press the combo immediately after load
+a video from XMB (while the video is still loading and showing a black screen).
+Pressing the combo after the video is loaded, the video will be paused.
 ```
 
 <H2>Temperature</H2>
