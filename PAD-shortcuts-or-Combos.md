@@ -29,14 +29,16 @@ Note: If webMAN Games menu was accessed, you'll need to restart the console or r
 <b>`L2` + `L3` + `R3`</b> = Go to webMAN Games entry on XMB<br>
 ```
 TIP: Use L2 + L3 + R3 to set the audio visualization, video player or photo slider as XMB background or "dynamic theme'
-If the XMB navigation gets stuck, press L2 + L3 + R3 again to fix the issue. Works great with Gaia and Canyon mods by [USER=22544]@DeVi`L3`03[/USER]
+If the XMB navigation gets stuck, press L2 + L3 + R3 again to fix the issue. Works great with Gaia and Canyon mods by [USER=22544]@DeViL303[/USER]
 
 TIP2: Copy the custom Gaia visualizations to /dev_hdd0/tmp/earth/<#>.qrc (e.g. 1.qrc, 2.qrc, etc.) auto change on every boot.
 ```
 
-<b>`L2` + `L3` + `R3` + `R2`</b> = Same as above, but also reloads Game column<br>
+<b>`L2` + `R2` + `L3` + `R3`</b> = Same as above, but also reloads Game column
 ```
-TIP: Use this combo to navigate XMB while downloading or installing a PKG file<br>
+TIP: Use this combo to navigate XMB while downloading or installing a PKG file
+
+TIP2: To make a video play in background, press the combo immediately after load a video from XMB (while the video is still loading and showing a black screen). Pressing the combo after the video is loaded, the video will be paused.
 ```
 
 <H2>Temperature</H2>
@@ -116,7 +118,7 @@ Since wMM 1.47.25.2 several combos that use `CIRCLE` now use (X) on japanese con
 
 <H2>Stealth</H2>
 
-<b>`R2` + `TRIANGLE`</b> = Disable CFW syscalls<br>
+<b>`R2` + `TRIANGLE`</b> = Disable CFW syscalls. It also enables the screen Sign In To PSN on Network column<br>
 
 <b>`R2` + `CIRCLE`</b> = Show Name + Title ID / SYSTEM.CNF / Cancel copy / cancel fix game / show idps/psid + enable in-game screenshot<br>
 
