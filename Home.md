@@ -53,9 +53,9 @@ Requirements for GNU/Linux:
 
 ***
 
-[@rhynec](https://github.com/rhynec?tab=repositories) has prepared two github repos which provide pre-compiled PSL1GHT toolchains, tested to be working correctly:
+[@rhynec](https://github.com/rhynec?tab=repositories) has prepared two github repos which provide pre-compiled PSL1GHT toolchains:
 - [SDK-Mirror](https://github.com/PS3SDK-Misc/SDK-Mirror): Mirrored and re-packaged pre-compiled toolchains from various authors.
-- [SDK-Build](https://github.com/rhynec/PS3SDK-Build): Automated builds of the PSL1GHT toolchain, with the psdk variant meant as a re-creation of PSDK3v2 for Linux (using gcc 4), and the ps3dev-latest variant being a working build of latest ps3dev sources (using an older commit to PSL1GHT, since newer commits seems to break builds).
+- [SDK-Build](https://github.com/PS3SDK-Misc/SDK-Build): Automated builds of the PSL1GHT toolchain, with the psdk variant meant as a re-creation of PSDK3v2 for Linux (using gcc 4), and the ps3dev-latest variant being a working build of latest ps3dev sources (using an older commit to PSL1GHT, since newer commits seems to break builds).
 
 [@bucanero](https://github.com/bucanero/ps3toolchain) also has prepared a [ps3l1ght SDK toolchain repo](https://github.com/bucanero/ps3toolchain) for Linux and Mac.
 
