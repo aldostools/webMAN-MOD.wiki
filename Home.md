@@ -30,8 +30,9 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 - Support on classic custom firmware with PRXLoader (ver 3.41-4.88 CEX, DEX & DECR)
 
 - All PS3 Models (including all fat, Slim 20xx, 21xx, 25xx, 3xxx & SuperSlims 4xxx) are supported via [PS3HEN payload](http://ps3xploit.com)
-- All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3xploit.net/bgtoolset) or the old [PS3Xploit Flash Writer](https://github.com/ps3xploit/flash-writer)
-  See *[http://www.psdevwiki.com/ps3/SKU_Models](http://www.psdevwiki.com/ps3/SKU_Models)* for compatibility with CFW
+- All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3xploit.net/bgtoolset) or the old [PS3Xploit Flash Writer](https://github.com/ps3xploit/flash-writer)<br>
+  These include all fat, Slim 20xx, 21xx and certain 25xx models (which require [Minimum Version Checker](https://www.psx-place.com/resources/minverchk-minimum-version-checker.610/) or [BGToolset](http://ps3xploit.net/bgtoolset) to confirm).<br>
+  See *[http://www.psdevwiki.com/ps3/SKU_Models](http://www.psdevwiki.com/ps3/SKU_Models)* for CFW compatibility.
 
 # How to build
 
@@ -49,6 +50,12 @@ Requirements for GNU/Linux:
 - wine for the missing linux tools
 - A compiled [Scetool](https://github.com/aldostools/webMAN-MOD/blob/master/scetool.exe) binary, [ps3 keys](https://github.com/aldostools/webMAN-MOD/tree/master/data)
 - [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile [prepISO](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/prepISO), [PKG/ROM Launcher](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher) and [PKG Installer](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/source)
+
+***
+
+[@rhynec](https://github.com/rhynec?tab=repositories) has prepared two github repos which provide pre-compiled PSL1GHT toolchains, tested to be working correctly:
+- [SDK-Mirror](https://github.com/PS3SDK-Misc/SDK-Mirror): Mirrored and re-packaged pre-compiled toolchains from various authors.
+- [SDK-Build](https://github.com/rhynec/PS3SDK-Build): Automated builds of the PSL1GHT toolchain, with the psdk variant meant as a re-creation of PSDK3v2 for Linux (using gcc 4), and the ps3dev-latest variant being a working build of latest ps3dev sources (using an older commit to PSL1GHT, since newer commits seems to break builds).
 
 # Donations
 
