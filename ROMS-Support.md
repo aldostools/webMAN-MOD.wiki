@@ -84,7 +84,7 @@ mame2003_plus_libretro_ps3.SELF<br>
 <tr><td>/ROMS/XPLUS4/<td>vice_xplus4_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/X64SC/<td>vice_x64sc_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/X64SCPU/<td>vice_xscpu64_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/XCBM2/<td>vice_xcmb2_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/XCBM2/<td>vice_xcbm2_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XCBM25X0/<td>vice_xcbm5x0_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/FMSX/<td>fmsx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/BMSX/<BR>/ROMS/MSX/<BR>/ROMS/MSX2/<td>bluemsx_libretro_ps3.SELF</tr>
@@ -124,6 +124,13 @@ Cores formerly included in RetroArch but not supported on PS3:
 <tr><td>/ROMS/X1/<td>x1_libretro_ps3.SELF<td>Sharp X1 (X Millennium)</tr>
 <tr><td>/ROMS/UZEM/<td>uzem_libretro_ps3.SELF<td>Uzebox (Uzem)</tr>
 </table></tr>
+
+# ROMS File Extensions
+The supported ROMS extensions are defined in `/dev_hdd0/tmp/wm_res/roms_extensions.txt`
+
+Each core in RetroArch defines the allowed file extensions in the `info` files.
+
+PKGLAUNCH maps the emulator core based in the folder name. If the folder is not detected, a core will be mapped based on the file extension.
 
 # Covers & Media Files
 Since version 1.47.27 the ROMS support the display of the following media files when mounted:
