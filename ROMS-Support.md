@@ -1,5 +1,5 @@
 # Configuration
-ROMS require [RetroArch](https://github.com/crystalct/RetroArch_PSX_CE/releases/download/v0.3-beta/RetroArch_Psx-Place_Community_Edition_beta03-20210104.pkg) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed.
+ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed.
 
 The ROMS setting must be check marked in the section "Scan for Content" of /setup.ps3
 
@@ -76,14 +76,16 @@ stella2014_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/HATARI/<td>hatari_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/LYNX/<td>mednafen_lynx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/JAGUAR<td>virtualjaguar_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/AMIGA/<td>puae_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/VICE/<td>vice_x64_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/AMIGA/<br>/ROMS/CD32/<td>puae_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/VICE/<br>/ROMS/X64/<td>vice_x64_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/X128/<td>vice_x128_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XVIC/<td>vice_xvic_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XPET/<td>vice_xpet_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XPLUS4/<td>vice_xplus4_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/X64SC/<td>vice_x64sc_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/X64SCPU/<td>vice_xscpu64_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XCMB2/<td>vice_xcmb2_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/XCMB25X0/<td>vice_xcbm5x0_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/FMSX/<td>fmsx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/BMSX/<td>bluemsx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/LUA/<td>lutro_libretro_ps3.SELF</tr>
@@ -99,8 +101,7 @@ stella2014_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MU/<br>/ROMS/PALM/<td>mu_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GME<td>gme_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/NXENGINE<td>nxengine_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/DOSBOX/<td>dosbox_libretro_ps3.SELF<br>
-dosbox_svn_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/DOSBOX/<td>dosbox_libretro_ps3.SELF<br>dosbox_svn_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/VECX/<td>vecx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/INTV/<td>freeintv_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/2048/<td>2048_libretro_ps3.SELF</tr>
