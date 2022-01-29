@@ -6,7 +6,7 @@ The ROMS setting must be check marked in the section "Scan for Content" of /setu
 ROMS are supported on internal hdd0, FAT32 USB devices, on ps3netsrv & using prepISO (ntfs/ext2/exFAT)
 Note: NOT all cores play well on the PS3 (large majority play at full speed)
 
-# ROMS Paths (PKGLAUNCH)
+# ROMS Paths
 <table>
 <tr><th>PATH<th>EMULATOR (Libretro Core)</tr>
 <tr><td>/ROMS/SNES/<td>snes9x2010_libretro_ps3.SELF<br>
@@ -50,8 +50,8 @@ fbalpha2012_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/FBA2012/<td>fbalpha2012_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/FBNEO/<td>fbneo_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/NEOCD/<td>neocd_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/NEO/<br>/ROMS/NEOGEO/<td>fbneo_libretro_ps3.SELF<br>
-fbneo_light_libretro_ps3.SELF<br>
+<tr><td>/ROMS/NEO/<br>/ROMS/NEOGEO/<td>fbneo_light_libretro_ps3.SELF<br>
+fbneo_libretro_ps3.SELF<br>
 neocd_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MAME/<td>mame078_libretro_ps3.SELF<br>
 mame2000_libretro_ps3.SELF<br>
