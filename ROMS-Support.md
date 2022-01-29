@@ -70,8 +70,7 @@ mame2003_plus_libretro_ps3.SELF<br>
 <tr><td>/ROMS/VBOY/<td>mednafen_vb_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/WSWAM/<td>mednafen_wswan_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/SGX/<td>mednafen_pce_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/ATARI2600/<td>stella_libretro_ps3.SELF<br>
-stella2014_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/ATARI2600/<td>stella_libretro_ps3.SELF<br>stella2014_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/ATARI5200/<td>atari800_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/ATARI7800/<td>prosystem_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/HATARI/<td>hatari_libretro_ps3.SELF</tr>
@@ -105,24 +104,25 @@ stella2014_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/2048/<td>2048_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/JME/<br>/ROMS/JAVAME/<br>/ROMS/SQUIRREL/<td>squirreljme_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/CAP32/<td>cap32_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/FREECHAF/<td>freechaf_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/POKEMINI/<td>pokemini_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/CANNONBALL/<td>cannonball_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/THEODORE/<td>theodore_libretro_ps3.SELF</tr>
 </table></tr>
 
-Cores not supported by RetroArch for PS3:
+Cores formerly included in RetroArch but not supported on PS3:
 <table>
-<tr><td>/ROMS/LUA/<td>lutro_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/NEKOP2/<td>nekop2_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/NP2KAI/<td>np2kai_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/X1/<td>x1_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/BK/<td>bk_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/BOMBER/<td>[Bomberman (Mr.Boom)]</tr>
-<tr><td>/ROMS/SCUMMVM/<td>[ScummVM]</tr>
-<tr><td>/ROMS/UZEM/<td>[Uzebox (Uzem)]</tr>
-<tr><td>/ROMS/QUAKE2/<td>[iD Software - Quake2]</tr>
-<tr><td>/ROMS/DS/<td>[Nintendo DS (DESMUME)]</tr>
+<tr><td>/ROMS/BK/<td>bk_libretro_ps3.SELF<td>Elektronika - BK-0010/BK-0011(M)</tr>
+<tr><td>/ROMS/BOMBER/<td>mrboom_libretro_ps3.SELF<td>Bomberman (Mr.Boom)</tr>
+<tr><td>/ROMS/FREECHAF/<td>freechaf_libretro_ps3.SELF<td>Fairchild ChannelF (FreeChaF)</tr>
+<tr><td>/ROMS/QUAKE2/<td>vitaquake2_libretro_ps3.SELF<td>iD Software - Quake2</tr>
+<tr><td>/ROMS/LUA/<td>lutro_libretro_ps3.SELF<td>Lua Engine (Lutro)</tr>
+<tr><td>/ROMS/DS/<br>/ROMS/DESMUME/<td>desmume2015_libretro_ps3.SELF<td>Nintendo DS (DESMUME)</tr>
+<tr><td>/ROMS/NEKOP2/<td>nekop2_libretro_ps3.SELF<td>NEC - PC-98 (Neko Project II)</tr>
+<tr><td>/ROMS/NP2KAI/<td>np2kai_libretro_ps3.SELF<td>NEC - PC-98 (Neko Project II Kai)</tr>
+<tr><td>/ROMS/PICO/<td>picodrive_libretro_ps3.SELF<td>SEGA - MS/MD/CD/32X (PicoDrive)</tr>
+<tr><td>/ROMS/SCUMMVM/<td>scummvm_libretro_ps3.SELF<td>ScummVM</tr>
+<tr><td>/ROMS/X1/<td>x1_libretro_ps3.SELF<td>Sharp X1 (X Millennium)</tr>
+<tr><td>/ROMS/UZEM/<td>uzem_libretro_ps3.SELF<td>Uzebox (Uzem)</tr>
 </table></tr>
 
 # Covers & Media Files
