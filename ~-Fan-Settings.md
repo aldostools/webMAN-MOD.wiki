@@ -49,10 +49,12 @@ This mode sets a constant fan speed when PS2 emulator is used. The default fan s
 
 The dynamic fan mode cannot be used when the PS2 emulator (VSH and all plugins are unloaded from memory). That's why PS2 Manual mode is used.
 
-**VERY IMPORTANT**: This setting is only applied if the PS2 game is mounted through webMAN MOD.<br>
-It is recommended to use the combos: `SELECT+UP` / `SELECT+DOWN` to set the fan speed manually to 40% or 50% before launch a PS2 Classic game directly from XMB or start a PS2 disc (on PS3 backward compatible models).
-
-TIP: I recommend to install one of the custom ps2_netemu included in [Ultimate Toolbox](https://store.brewology.com/ahomebrew.php?brewid=326) that show the CPU/RSX temperatures when a PS2 game is loaded. That way the user can monitor the temperatures while play PS2 games.
+<ul>
+<b>VERY IMPORTANT</b>: This setting is only applied if the PS2 game is mounted through webMAN MOD.<br>
+It is recommended to use the combos: SELECT+UP / SELECT+DOWN to set the fan speed manually to 40% or 50% **before** launch a PS2 Classic game directly from XMB or start a PS2 disc (on PS3 backward compatible models).
+<br><br>
+<b>TIP:</b> I recommend to install one of the custom ps2_netemu included in [Ultimate Toolbox](https://store.brewology.com/ahomebrew.php?brewid=326) that shows the CPU/RSX temperatures when a PS2 game is loaded. That way the user can monitor the temperatures while play PS2 games.
+</ul>
 
 ## SYSCON
 This is the stock mode of the PS3. The main issue with this mode is that it uses slow fan speeds for a very quiet operation but with a higher temperature of the processors, that may result in a reduced life of the console.
