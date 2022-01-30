@@ -53,7 +53,7 @@ The dynamic fan mode cannot be used when the PS2 emulator (VSH and all plugins a
 <b>VERY IMPORTANT</b>: This setting is only applied if the PS2 game is mounted through webMAN MOD.<br>
 It is recommended to use the combos: SELECT+UP / SELECT+DOWN to set the fan speed manually to 40% or 50% **before** launch a PS2 Classic game directly from XMB or start a PS2 disc (on PS3 backward compatible models).
 <br><br>
-<b>TIP:</b> I recommend to install one of the custom ps2_netemu included in [Ultimate Toolbox](https://store.brewology.com/ahomebrew.php?brewid=326) that shows the CPU/RSX temperatures when a PS2 game is loaded. That way the user can monitor the temperatures while play PS2 games.
+<b>TIP:</b> I recommend to install one of the custom ps2_netemu included in <a href="https://store.brewology.com/ahomebrew.php?brewid=326">Ultimate Toolbox</a> that shows the CPU/RSX temperatures when a PS2 game is loaded. That way the user can monitor the temperatures while playing PS2 games.
 </ul>
 
 ## SYSCON
