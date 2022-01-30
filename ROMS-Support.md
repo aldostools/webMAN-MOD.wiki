@@ -1,7 +1,7 @@
 # Configuration
-ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed.
+ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed. PKGLAUNCHER is installed automatically in the recent versions.
 
-The ROMS setting must be check marked in the section "Scan for Content" of /setup.ps3
+The ROMS setting must be check-marked in the section "Scan for Content" of /setup.ps3
 
 ROMS are supported on internal hdd0, FAT32 USB devices, on ps3netsrv & using prepISO (ntfs/ext2/exFAT)
 Note: NOT all cores play well on the PS3 (large majority play at full speed)
@@ -133,10 +133,10 @@ Each core in RetroArch defines the allowed file extensions in the `info` files.
 PKGLAUNCH maps the emulator core based in the folder name. If the folder is not detected, a core will be mapped based on the file extension.
 
 # Covers & Media Files
-Since version 1.47.27 the ROMS support the display of the following media files when mounted:
+Since version 1.47.27 the ROMS support the display of the following custom media files when mounted:
 ```
 The current covers of ROMS in PNG format will be used as ICON0.PNG (JPG will show the default icon)
-<rom-full-path-without-file-extension>.png or &lt;rom-full-path-without-file-extension>.PNG
+<rom-full-path-without-file-extension>.png or <rom-full-path-without-file-extension>.PNG
 <rom-full-path-without-file-extension>.PIC1.PNG will be used as screen background (HD)
 <rom-full-path-without-file-extension>.PIC0.PNG will be used as screen background (SD)
 <rom-full-path-without-file-extension>.SND0.AT3 will be used background music on XMB
