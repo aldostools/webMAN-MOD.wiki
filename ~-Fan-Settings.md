@@ -42,12 +42,17 @@ e.g. If min fan speed = 40%, between 60°C and 64°C the fan speed will be set t
 ## MANUAL
 This mode sets a constant fan speed. The default fan speed for this mode is 35%. If this mode is used, it is suggested to use a fan speed above the normal to avoid overheating if there is a high demand of resources. e.g. 45% is preferred by some users.
 
-The manual fan speed can be configured in-game using the combos: SELECT+UP / SELECT+DOWN
+The manual fan speed can be configured in-game using the combos: `SELECT+UP` / `SELECT+DOWN`
 
 ## PS2 Manual
-This mode sets a constant fan speed when PS2 emulator is used. The default fan speed for this mode is 40%. If this mode is used, it is suggested to use a fan speed above the normal to avoid overheating if there is a high demand of resources.
+This mode sets a constant fan speed when PS2 emulator is used. The default fan speed for this mode is 40%. If this mode is used, it is suggested to use a fan speed above the normal (e.g. 50% or more) to avoid overheating if there is a high demand of resources.
 
 The dynamic fan mode cannot be used when the PS2 emulator (VSH and all plugins are unloaded from memory). That's why PS2 Manual mode is used.
+
+**VERY IMPORTANT**: This setting is only applied if the PS2 game is mounted through webMAN MOD.<br>
+It is recommended to use the combos: `SELECT+UP` / `SELECT+DOWN` to set the fan speed manually to 40% or 50% before launch a PS2 Classic game directly from XMB or start a PS2 disc (on PS3 backward compatible models).
+
+TIP: I recommend to install one of the custom ps2_netemu included in [Ultimate Toolbox](https://store.brewology.com/ahomebrew.php?brewid=326) that show the CPU/RSX temperatures when a PS2 game is loaded. That way the user can monitor the temperatures while play PS2 games.
 
 ## SYSCON
 This is the stock mode of the PS3. The main issue with this mode is that it uses slow fan speeds for a very quiet operation but with a higher temperature of the processors, that may result in a reduced life of the console.
