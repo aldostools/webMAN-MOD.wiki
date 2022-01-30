@@ -1,5 +1,13 @@
+# webMAN MOD Editions
+webMAN MOD includes 4 editions of the plugin:
+* Rebug/Cobra/PS3MAPI Edition - The standard version installed by default. Includes the main features.
+* Full Edition - Includes all the standard features, plus advanced features. The online updater installs this.
+* Lite Edition - Includes only the basic features. Uses a reduced memory footprint.
+* Non-Cobra Edition - Only supports game backups in folder format. Use the versions above if Mamba is used.
 
-Differences Between Editions
+Custom editions with specific features added or removed can be built editing [flags.h](https://github.com/aldostools/webMAN-MOD/tree/master/flags)
+
+# Differences Between Editions
 
 <table>
 <tr><td valign="top">Full<td valign="top">Lite<td valign="top">Rebug/Cobra/PS3MAPI<td valign="top">nonCobra/CCAPI</tr>
