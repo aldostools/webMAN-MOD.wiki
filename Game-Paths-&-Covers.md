@@ -194,6 +194,7 @@ Other locations for covers can be:
 /dev_hdd0//game/MANAGUNZ0/USRDIR/covers
 /dev_hdd0/GAMES/covers
 /dev_hdd0/GAMEZ/covers
+/dev_hdd0/tmp/wmtmp
 ```
 
 (The double // in the paths is used intentionally to search in hdd0 when the external gameDATA is enabled)
