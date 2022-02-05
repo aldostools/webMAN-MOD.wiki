@@ -10,7 +10,7 @@ prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/
 
 GAMES and GAMEZ folders are for BD games with extracted files (aka Jailbreak folders)
 
-GAMEI folder is for PSN games extracted files from PKG files. Name the folders as Title ID or Content ID.
+GAMEI folder is for PSN games extracted files from PKG files. Name the folders as TITLE ID or Content ID.
 
 <table>
 <tr><td>Content Type<td>Path</tr>
@@ -175,18 +175,18 @@ The width & height must be multiple of 4.
 <b>Where to place them?</b><br>
 webMAN MOD uses several locations. I suggest to use multiMAN's location for covers, so they can be used by multiMAN, IRISMAN, sman, webMAN, webMAN MOD
 
-PS1 & PS2:<br>
+## For PS1 & PS2
 ```
 /dev_hdd0/game/BLES80608/USRDIR/covers_retro/psx/
 ```
 The file name format for PS1 and PS2 is SLUS_123.45_COV.JPG or .PNG (uppercase)
 
-PS3
+## For PS3
 ```
 /dev_hdd0/game/BLES80608/USRDIR/covers/
 ```
 
-Other locations for covers can be:
+Other locations for covers files in <TITLE ID>.JPG or .PNG format can be:
 ```
 /dev_hdd0//game/BLES80608/USRDIR/covers
 /dev_hdd0/tmp/game_repo/main/covers
@@ -195,6 +195,7 @@ Other locations for covers can be:
 /dev_hdd0/GAMES/covers
 /dev_hdd0/GAMEZ/covers
 /dev_hdd0/tmp/wmtmp
+/dev_hdd0/tmp/wmtmp/covers
 ```
 
 (The double // in the paths is used intentionally to search in hdd0 when the external gameDATA is enabled)
@@ -207,13 +208,18 @@ webMAN MOD also can list the covers from an online server hosted FREE of cost to
 
 It is highly recommended to install multiMAN's cover pack for faster response and reduce server traffic.
 
-<b>For ISOs</b> (PS1, PS2, PS3, PSP, DVD, BD, ROMS, NTFS) the cover must have the same file name of the ISO but with the file extension changed to .png or .jpg
+## Covers for ISO
+The cover file for `PS1, PS2, PS3, PSP, DVD, BD, ROMS, NTFS` must have the same file name of the ISO but with the file extension changed to `.png` or `.jpg` (or upper case). The cover file can be stored in the same folder of the ISO or in `/dev_hdd0/tmp/wmtmp`
 ```
 <path>/<filename of ISO>.png
 <path>/<filename of ISO>.jpg
-<path>/<titleid of ISO>.JPG or PNG
+<path>/<TITLE ID of ISO>.JPG or PNG
+/dev_hdd0/tmp/wmtmp/<filename of ISO>.jpg or .png
+/dev_hdd0/tmp/wmtmp/<filename of ISO>.JPG or .PNG
+/dev_hdd0/tmp/wmtmp/covers/<filename of ISO>.jpg or .png
+/dev_hdd0/tmp/wmtmp/covers/<filename of ISO>.JPG or .PNG
 ```
-Also include the game ID between square brackets in the file name for faster scanning.
+It is recommended to include the [TITLE ID] between square brackets in the file name for faster scanning.
 
 examples:
 ```
@@ -229,7 +235,7 @@ examples:
 The covers of exFAT / NTFS games are cached automatically in:
 `/dev_hdd0/tmp/wmtmp`
 
-<b>For PS2 Classics (.BIN.ENC):</b>
+## For PS2 Classics (.BIN.ENC)
 ```
 /dev_hdd0/PS2ISO/<filename>.BIN.ENC
 /dev_hdd0/PS2ISO/<filename>.BIN.ENC.PNG <= Used as ICON0.PNG when the game is mounted
@@ -250,9 +256,10 @@ Alternative file names for icons and background
 Both methods are supported.
 
 If the TITLE ID is included in the file name of the ISO, the cover is searched in the same folder or in the centralized repositories.
-If the title id is not found, the cover is searched in the same path of the ISO as file name + .JPG or PNG (.iso extension is optional)
+If the TITLE ID is not found, the cover is searched in the same path of the ISO as file name + .JPG or PNG (.iso extension is optional)
 
-<b>They are in anyway overlay like i.e in OPL overlayed by 3D disc case?</b><br>
-I don't know any 3D disc case overlay. <a href="https://github.com/Zarh/ManaGunZ/releases">ManaGunZ</a> can display the cases in real 3D.
+## Remarks
+<b>Is there any 3D overlay like i.e in OPL overlayed 3D disc case?</b><br>
+No, I don't know any 3D disc case overlay. <a href="https://github.com/Zarh/ManaGunZ/releases">ManaGunZ</a> can display the cases in real 3D.
 
 [PScoverBOX](https://www.psx-place.com/threads/pscoverbox-1-0-coverbox-generator-for-webman.3186/) includes various nice 2D overlays.
