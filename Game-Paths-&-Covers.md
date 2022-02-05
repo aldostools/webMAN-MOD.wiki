@@ -132,19 +132,20 @@ These files are created by webMAN MOD (only for PS3ISO, PSXISO, BDISO, DVDISO) o
 The CONFIG can be useful not only to make a PS2 game playable, but also to improve the performance or fix glitches, stuttering, etc.
 
 If the file name of the PS2 ISO contains the game id enclosed in brackets, webMAN MOD will search the PS2CONFIG database copied locally in your system and copy it to the PS2ISO folder, if the ISO already don't have one. e.g.
-
+```
 /dev_hdd0/PS2ISO/My Game 1 (SLES-12345).ISO
 /dev_hdd0/PS2ISO/My Game 2 [SLUS_123.45].iso
 /dev_hdd0/PS2ISO/My Game 3 [SLPM12345].BIN.ENC
-
+```
 Notice that there is a space before the square bracket or the parenthesis. The game ID must be upper case.
 
-You can disable this feature unchecking the option "Auto CONFIG" found hidden in the "Scan for Content" of /setup.ps3
+You can disable this feature unchecking the option `Auto CONFIG` found hidden in `Scan for Content` of `/setup.ps3`
 
-You can setup the CONFIG manually downloading the file from [https://ps3.aldostools.org/ps2config.html](https://ps3.aldostools.org/ps2config.html) and copying it to the same folder of the ISO with the same file name + .CONFIG (in caps). e.g.
+You can setup the CONFIG manually downloading the file from [https://ps3.aldostools.org/ps2config.html](https://ps3.aldostools.org/ps2config.html) and copying it to the same folder of the ISO with the same file name + `.CONFIG` (in caps). e.g.
+```
 /dev_hdd0/PS2ISO/My Game.iso
 /dev_hdd0/PS2ISO/My Game.iso.CONFIG
-
+```
 Custom configuration files can be created using the PS2 CONFIG editor included in [ManaGunZ](https://store.brewology.com/ahomebrew.php?brewid=284).
 
 
