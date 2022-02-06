@@ -4,7 +4,10 @@ ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) a
 The ROMS setting must be check-marked in the section "Scan for Content" of /setup.ps3
 
 ROMS are supported on internal hdd0, FAT32 USB devices, on ps3netsrv & using prepISO (ntfs/ext2/exFAT)
-Note: NOT all cores play well on the PS3 (large majority play at full speed)
+
+_Notes:_
+- Some cores are only available on [RetroArch CE](https://store.brewology.com/ahomebrew.php?brewid=152).
+- NOT all cores play well on the PS3 (large majority play at full speed)
 
 # ROMS Paths
 <table>
@@ -67,6 +70,7 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/MAME2000/<td>mame2000_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MAME2003/<td>mame2003_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MAMEPLUS/<td>mame2003_plus_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/MIDWAY/<td>mame2003_midway_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/QUAKE/<td>tyrquake_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/DOOM/<td>prboom_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/PCE/<br>/ROMS/PCECD/<td>mednafen_pce_fast_libretro_ps3.SELF</tr>
@@ -83,14 +87,15 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/JAGUAR/<td>virtualjaguar_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/AMIGA/<br>/ROMS/CD32/<td>puae_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/VICE/<br>/ROMS/X64/<td>vice_x64_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/X128/<td>vice_x128_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/XVIC/<td>vice_xvic_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/XPET/<td>vice_xpet_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/XPLUS4/<td>vice_xplus4_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/X64DTV/<td>vice_x64dtv_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/X64SC/<td>vice_x64sc_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/XSCPU64/<td>vice_xscpu64_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/X128/<td>vice_x128_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XCBM2/<td>vice_xcbm2_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XCBM25X0/<td>vice_xcbm5x0_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/XPET/<td>vice_xpet_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/XPLUS4/<td>vice_xplus4_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/XSCPU64/<td>vice_xscpu64_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/XVIC/<td>vice_xvic_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/FMSX/<td>fmsx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/BMSX/<BR>/ROMS/MSX/<BR>/ROMS/MSX2/<td>bluemsx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/COLECO/<td>bluemsx_libretro_ps3.SELF</tr>
