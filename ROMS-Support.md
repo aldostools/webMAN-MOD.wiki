@@ -26,12 +26,15 @@ quicknes_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/FCEUMM/<td>fceumm_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/NESTOPIA/<td>nestopia_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/QNES/<td>quicknes_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/GEN<br>/ROMS/GENESIS/<BR>/ROMS/MASTER/<td>genesis_plus_gx_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/GEN<br>/ROMS/GENESIS/<BR>/ROMS/MASTER/<td>
+genesis_plus_gx_wide_libretro_ps3.SELF<br>
+genesis_plus_gx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MEGAD<br>
 /ROMS/MEGADRIVE/<br>
-/ROMS/SEGACD/<td>genesis_plus_gx_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/GG/<br>
-/ROMS/GGEAR<td>gearsystem_libretro_ps3.SELF</tr>
+/ROMS/SEGACD/<td>
+genesis_plus_gx_wide_libretro_ps3.SELF<br>
+genesis_plus_gx_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/GG/<br>/ROMS/GGEAR<td>gearsystem_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GBA/<td>vba_next_libretro_ps3.SELF<br>mgba_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/VBA/<td>vba_next_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MGBA/<td>mgba_libretro_ps3.SELF</tr>
@@ -53,10 +56,12 @@ fbalpha2012_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/NEO/<br>/ROMS/NEOGEO/<td>fbneo_light_libretro_ps3.SELF<br>
 fbneo_libretro_ps3.SELF<br>
 neocd_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/MAME/<td>mame078_libretro_ps3.SELF<br>
-mame2000_libretro_ps3.SELF<br>
+<tr><td>/ROMS/MAME/<td>
 mame2003_libretro_ps3.SELF<br>
+mame2000_libretro_ps3.SELF<br>
 mame2003_plus_libretro_ps3.SELF<br>
+mame2003_midway_libretro_ps3.SELF<br>
+mame078_libretro_ps3.SELF
 </tr>
 <tr><td>/ROMS/MAME078/<td>mame078_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MAME2000/<td>mame2000_libretro_ps3.SELF</tr>
@@ -69,7 +74,7 @@ mame2003_plus_libretro_ps3.SELF<br>
 <tr><td>/ROMS/NGP/<td>mednafen_ngp_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/VBOY/<td>mednafen_vb_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/WSWAM/<td>mednafen_wswan_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/SGX/<td>mednafen_pce_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/SGX/<td>mednafen_supergrafx_libretro_ps3.SELF<br>mednafen_pce_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/ATARI2600/<td>stella_libretro_ps3.SELF<br>stella2014_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/ATARI5200/<td>atari800_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/ATARI7800/<td>prosystem_libretro_ps3.SELF</tr>
@@ -83,7 +88,7 @@ mame2003_plus_libretro_ps3.SELF<br>
 <tr><td>/ROMS/XPET/<td>vice_xpet_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XPLUS4/<td>vice_xplus4_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/X64SC/<td>vice_x64sc_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/X64SCPU/<td>vice_xscpu64_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/XSCPU64/<td>vice_xscpu64_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XCBM2/<td>vice_xcbm2_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/XCBM25X0/<td>vice_xcbm5x0_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/FMSX/<td>fmsx_libretro_ps3.SELF</tr>
@@ -98,7 +103,7 @@ mame2003_plus_libretro_ps3.SELF<br>
 <tr><td>/ROMS/MU/<br>/ROMS/PALM/<td>mu_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GME/<td>gme_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/NXENGINE/<td>nxengine_libretro_ps3.SELF</tr>
-<tr><td>/ROMS/DOSBOX/<td>dosbox_libretro_ps3.SELF<br>dosbox_svn_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/DOSBOX/<td>dosbox_svn_libretro_ps3.SELF<br>dosbox_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/VECX/<td>vecx_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/INTV/<td>freeintv_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/2048/<td>2048_libretro_ps3.SELF</tr>
@@ -112,17 +117,19 @@ mame2003_plus_libretro_ps3.SELF<br>
 Cores formerly included in RetroArch but not supported on PS3:
 <table>
 <tr><td>/ROMS/BK/<td>bk_libretro_ps3.SELF<td>Elektronika - BK-0010/BK-0011(M)</tr>
-<tr><td>/ROMS/BOMBER/<td>mrboom_libretro_ps3.SELF<td>Bomberman (Mr.Boom)</tr>
+<tr><td>/ROMS/BOMBER/<br>/ROMS/MRBOOM/<td>mrboom_libretro_ps3.SELF<td>Bomberman (Mr.Boom)</tr>
+<tr><td>/ROMS/ECWOLF/<td>ecwolf_libretro_ps3.SELF<td>Wolfenstein 3D (ECWolf)</tr>
 <tr><td>/ROMS/FREECHAF/<td>freechaf_libretro_ps3.SELF<td>Fairchild ChannelF (FreeChaF)</tr>
-<tr><td>/ROMS/QUAKE2/<td>vitaquake2_libretro_ps3.SELF<td>iD Software - Quake2</tr>
+<tr><td>/ROMS/GPSP/<td>gpsp_libretro_ps3.SELF<td>Nintendo - Game Boy Advance (gpSP)</tr>
 <tr><td>/ROMS/LUA/<td>lutro_libretro_ps3.SELF<td>Lua Engine (Lutro)</tr>
 <tr><td>/ROMS/DS/<br>/ROMS/DESMUME/<td>desmume2015_libretro_ps3.SELF<td>Nintendo DS (DESMUME)</tr>
 <tr><td>/ROMS/NEKOP2/<td>nekop2_libretro_ps3.SELF<td>NEC - PC-98 (Neko Project II)</tr>
 <tr><td>/ROMS/NP2KAI/<td>np2kai_libretro_ps3.SELF<td>NEC - PC-98 (Neko Project II Kai)</tr>
 <tr><td>/ROMS/PICO/<td>picodrive_libretro_ps3.SELF<td>SEGA - MS/MD/CD/32X (PicoDrive)</tr>
+<tr><td>/ROMS/QUAKE2/<td>vitaquake2_libretro_ps3.SELF<td>iD Software - Quake2</tr>
 <tr><td>/ROMS/SCUMMVM/<td>scummvm_libretro_ps3.SELF<td>ScummVM</tr>
-<tr><td>/ROMS/X1/<td>x1_libretro_ps3.SELF<td>Sharp X1 (X Millennium)</tr>
 <tr><td>/ROMS/UZEM/<td>uzem_libretro_ps3.SELF<td>Uzebox (Uzem)</tr>
+<tr><td>/ROMS/X1/<td>x1_libretro_ps3.SELF<td>Sharp X1 (X Millennium)</tr>
 </table></tr>
 
 # ROMS File Extensions
