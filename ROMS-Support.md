@@ -31,12 +31,15 @@ quicknes_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/QNES/<td>quicknes_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GEN<br>/ROMS/GENESIS/<BR>/ROMS/MASTER/<td>
 genesis_plus_gx_wide_libretro_ps3.SELF<br>
-genesis_plus_gx_libretro_ps3.SELF</tr>
+genesis_plus_gx_libretro_ps3.SELF<br>
+picodrive_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/MEGAD<br>
 /ROMS/MEGADRIVE/<br>
 /ROMS/SEGACD/<td>
 genesis_plus_gx_wide_libretro_ps3.SELF<br>
-genesis_plus_gx_libretro_ps3.SELF</tr>
+genesis_plus_gx_libretro_ps3.SELF<br>
+picodrive_libretro_ps3.SELF</tr>
+<tr><td>/ROMS/PICO/<td>picodrive_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GG/<br>/ROMS/GGEAR<td>gearsystem_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/GBA/<td>vba_next_libretro_ps3.SELF<br>mgba_libretro_ps3.SELF</tr>
 <tr><td>/ROMS/VBA/<td>vba_next_libretro_ps3.SELF</tr>
@@ -130,7 +133,6 @@ Cores formerly included in RetroArch but not supported on PS3:
 <tr><td>/ROMS/DS/<br>/ROMS/DESMUME/<td>desmume2015_libretro_ps3.SELF<td>Nintendo DS (DESMUME)</tr>
 <tr><td>/ROMS/NEKOP2/<td>nekop2_libretro_ps3.SELF<td>NEC - PC-98 (Neko Project II)</tr>
 <tr><td>/ROMS/NP2KAI/<td>np2kai_libretro_ps3.SELF<td>NEC - PC-98 (Neko Project II Kai)</tr>
-<tr><td>/ROMS/PICO/<td>picodrive_libretro_ps3.SELF<td>SEGA - MS/MD/CD/32X (PicoDrive)</tr>
 <tr><td>/ROMS/QUAKE2/<td>vitaquake2_libretro_ps3.SELF<td>iD Software - Quake2</tr>
 <tr><td>/ROMS/SCUMMVM/<td>scummvm_libretro_ps3.SELF<td>ScummVM</tr>
 <tr><td>/ROMS/UZEM/<td>uzem_libretro_ps3.SELF<td>Uzebox (Uzem)</tr>
@@ -157,12 +159,12 @@ The current covers of ROMS in PNG format will be used as ICON0.PNG (JPG will sho
 
 # Multi Gameboot Mod
 webMAN MOD supports custom gameboot per system when a ROM is mounted.
-This feature uses the custom_render_plugin.rco from DeViL303's [Multi Gameboot Mod](https://www.psx-place.com/threads/ps3-xmb-mod-now-have-individual-gameboots-for-each-emulator-system-homebrew-launched.33240/)
+This feature uses the `custom_render_plugin.rco` from DeViL303's [Multi Gameboot Mod](https://www.psx-place.com/threads/ps3-xmb-mod-now-have-individual-gameboots-for-each-emulator-system-homebrew-launched.33240/)
 
 This Mod is included in [Ultimate Toolbox by DeViL303](https://store.brewology.com/ahomebrew.php?brewid=326).
 
-The RCO must be copied to /dev_blind/vsh/resource
-The patched game_ext_plugin.sprx, the sounds and media files should be copied to /dev_hdd0/tmp/gameboot.
+The file `custom_render_plugin.rco` must be copied to /dev_blind/vsh/resource
+The patched `game_ext_plugin.sprx`, the sounds and media files should be copied to /dev_hdd0/tmp/gameboot.
 
 The following media files are copied to PKGLAUNCH when a game is mounted: ***_ICON1.PAM, ***_SND0.AT3, ***_PIC0.PNG, ***_PIC1.PNG, ***_PIC2.PNG.
 
