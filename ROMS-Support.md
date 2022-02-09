@@ -163,9 +163,12 @@ This feature uses the `custom_render_plugin.rco` from DeViL303's [Multi Gameboot
 
 This Mod is included in [Ultimate Toolbox by DeViL303](https://store.brewology.com/ahomebrew.php?brewid=326).
 
-The file `custom_render_plugin.rco` must be copied to /dev_blind/vsh/resource
-The patched `game_ext_plugin.sprx`, the sounds and media files should be copied to /dev_hdd0/tmp/gameboot.
+The file `custom_render_plugin.rco` must be copied to `/dev_blind/vsh/resource`<br>
+The patched `game_ext_plugin.sprx`, the sounds and media files should be copied to `/dev_hdd0/tmp/gameboot.`<br>
 
-The following media files are copied to PKGLAUNCH when a game is mounted: ***_ICON1.PAM, ***_SND0.AT3, ***_PIC0.PNG, ***_PIC1.PNG, ***_PIC2.PNG.
+The following media files are copied to PKGLAUNCH when a game is mounted:
+```
+***_ICON1.PAM, ***_SND0.AT3, ***_PIC0.PNG, ***_PIC1.PNG, ***_PIC2.PNG
+```
 
 *** is the 3 letter code of the emulator: rom, sns, nes, gba, gby, gen, neo, mam, fba, pce, ata, cmd, ids.
