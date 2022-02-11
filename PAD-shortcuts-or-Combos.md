@@ -131,7 +131,7 @@ Since wMM 1.47.25.2 several combos that use `CIRCLE` now use (X) on japanese con
 <b>`L3` + `R3` + `R2`</b> = Unloads webMAN MOD (this combo is used also by PSN patch to enable PSN access)<br>
 
 
-<H2>Video Rec</H2>
+<H2>Video Rec & Screenshot</H2>
 
 <b>`SELECT` + `R3`</b> = Toggle in-game video recorder<br>
 
@@ -139,7 +139,7 @@ Since wMM 1.47.25.2 several combos that use `CIRCLE` now use (X) on japanese con
 
 <b>`SELECT` + `R3` + `R2`</b> = Change value of the selected video rec setting<br>
 
-<b>`SELECT` + `R3`+ `R2` + `L2`</b> = Loads video_rec.sprx and unload webMAN MOD to free more memory
+<b>`SELECT` + `R3`+ `R2` + `L2`</b> = Load video_rec.sprx and unload webMAN MOD to free more memory
 ```
 The combos in video_rec.sprx are:
 R3 = record video using bg memory container
@@ -151,6 +151,8 @@ R3 + L3 = Unload video_rec.sprx
 ```
 
 <b>`L2` + `R2` + `SELECT` + `START`</b> = Capture XMB screenshot (full edition only)<br>
+NOTE: For in-game screenshots use the XMB option Save Screenshot under Photo column.
+TIP: Some games allows capture using `PS` + `START` or press PrintScreen key on USB keyboard.
 
 <H2>Togglers</H2>
 
