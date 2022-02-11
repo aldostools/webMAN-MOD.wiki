@@ -151,7 +151,8 @@ R3 + L3 = Unload video_rec.sprx
 ```
 
 <b>`L2` + `R2` + `SELECT` + `START`</b> = Capture XMB screenshot (full edition only)<br>
-NOTE: For in-game screenshots use the XMB option Save Screenshot under Photo column.
+<br>
+NOTE: For in-game screenshots use the XMB option Save Screenshot under Photo column.<br>
 TIP: Some games allows capture using `PS` + `START` or press PrintScreen key on USB keyboard.
 
 <H2>Togglers</H2>
