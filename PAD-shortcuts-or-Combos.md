@@ -139,8 +139,18 @@ Since wMM 1.47.25.2 several combos that use `CIRCLE` now use (X) on japanese con
 
 <b>`SELECT` + `R3` + `R2`</b> = Change value of the selected video rec setting<br>
 
-<b>`L2` + `R2` + `SELECT` + `START`</b> = Capture XMB screenshot (full edition only)<br>
+<b>`SELECT` + `R3`+ `R2` + `L2`</b> = Loads video_rec.sprx and unload webMAN MOD to free more memory
+```
+The combos in video_rec.sprx are:
+R3 = record video using bg memory container
+R2 + R3 / L2 + R3 = record video using app memory container
+L2 + R2+L3 = default format
+R2 + L3 = change audio format
+L2 + L3 = change video format
+R3 + L3 = Unload video_rec.sprx
+```
 
+<b>`L2` + `R2` + `SELECT` + `START`</b> = Capture XMB screenshot (full edition only)<br>
 
 <H2>Togglers</H2>
 
