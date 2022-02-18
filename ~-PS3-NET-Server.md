@@ -1,4 +1,6 @@
-ps3netsrv is a server application used to stream content from a remote server to the PS3.
+[ps3netsrv](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) is a server application used to stream content from a remote server to the PS3.
+
+Download: https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins
 
 The communication is always started from the PS3. The server mounts the ISO or folder, and an ISO image is streamed to the PS3.
 
