@@ -14,10 +14,10 @@ You need to copy your content to the following optional folders in the shared di
 <tr><td>DVDISO<td>ISO images of DVDs.<td>ISO + Covers
 <tr><td>ROMS**<td>ROMS folder.<td>ROMs + Covers
 <tr><td>GAMEI**<td>Folder to store PSN games extracted from packages.<td>Folders
-<tr><td>PKG<td>Folder to store PS3 packages. Used to install games, DLC, homebrews, etc.<td>
-<tr><td>MOVIES<td>Folder to store movies (MKV, DIVX, AVI, etc.).<td>Files
-<tr><td>MUSIC<td>Folder to store music (MP3, WMA, WAV, etc.).<td>Files
-<tr><td>PICTURE<td>Folder to store photos (JPG, PNG, GIF, etc.)<td>Files
+<tr><td>PKG<td>Folder to store PS3 packages. Used to install games, DLC, homebrews, etc.<td>pkg files
+<tr><td>MOVIES<td>Folder to store movies (MKV, DIVX, AVI, etc.).<td>Video Files
+<tr><td>MUSIC<td>Folder to store music (MP3, WMA, WAV, etc.).<td>Audio Files
+<tr><td>PICTURE<td>Folder to store photos (JPG, PNG, GIF, etc.)<td>Image Files
 </table>
 ** These folders are supported only by webMAN MOD.
 <br><br>
