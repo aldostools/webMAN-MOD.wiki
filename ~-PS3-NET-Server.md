@@ -37,14 +37,17 @@ The ISO or the folder (converted to vISO) is streamed and mounted on the PS3 as 
 <br>
 Example: If you mount the folder **/net0/PKG**, the remote packages (*.pkg) can be installed normally from the mounted /dev_bdvd using the Package Manager on XMB, although the installation speed is a bit slow.<br>
 
+# Other ports / forks
 The ps3netsrv has been ported to multiple platforms (Windows, linux, FreeBSD, MacOS, PS3, Android, Java)<br>
+
+ps3netsrv (webMAN MOD):<br>
 https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv
 
-Other ports / forks
 Docker container: https://github.com/shawly/docker-ps3netsrv
 
-Xcode (macOS / Linux / FreeBSD 10): https://github.com/klahjn/ps3netsrvXCODE
- https://github.com/klahjn/macOSPS3NetServerGUI
+Xcode (macOS / Linux / FreeBSD 10):<br>
+https://github.com/klahjn/ps3netsrvXCODE <br>
+https://github.com/klahjn/macOSPS3NetServerGUI
 
 Java / Android: https://github.com/jhonathanc/ps3netsrv-android
 
@@ -54,4 +57,5 @@ ps3netsrv modified for encrypted (3k3y/redump) isos: http://forum.redump.org/top
 
 ps3netsrv modified for multiMAN: http://deanbg.com/ps3netsrv.zip
 
-Original ps3netsrv by Cobra for Linux / Windows: https://github.com/Joonie86/Cobra-7.00/tree/master/446/PC/ps3netsrv
+Original ps3netsrv by Cobra for Linux / Windows:<br>
+https://github.com/Joonie86/Cobra-7.00/tree/master/446/PC/ps3netsrv
