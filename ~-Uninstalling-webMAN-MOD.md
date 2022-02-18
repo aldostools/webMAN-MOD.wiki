@@ -1,7 +1,7 @@
 The easier way to uninstall webMAN MOD is using the menu option webMAN Games > webMAN Setup > Uninstall webMAN MOD.
-This option will delete plugin and the folders used by webMAN MOD, then reboot the system.
+This option will delete the plugin and the related files & folders used by webMAN MOD, then reboot the system.
 
-Alternatively the uninstall can be performed remotely via the web command: http://_PS3-IP-Address_/dekete.ps3?uninstall
+Alternatively the plugin can be uninstalled remotely via the web command: http://_PS3-IP-Address_/delete.ps3?uninstall
 
 
 # Removing the Plugins
@@ -12,7 +12,8 @@ To uninstall webMAN MOD manually delete the following plugins:
 /dev_hdd0/plugins/webftp_server_noncobra.sprx
 ````
 
-Also edit /dev_hdd0/boot_plugins.txt to remove these paths from the file.
+Also edit **/dev_hdd0/boot_plugins.txt** to remove these paths from the file.<br>
+
 Additional configuration files used to load plugins are:
 ````
 /dev_hdd0/boot_plugins_dex.txt
