@@ -24,10 +24,12 @@ You need to copy your content to the following optional folders in the shared di
 The folders are converted to ISO on demand by ps3netsrv when they are mounted.<br>
 The folders require to have that specific name (in uppercase). Other folders be streamed too.
 
-# Backup Managers
+# Supported Backup Managers
 There are 4 backup managers that support ps3netsrv protocol: multiMAN, webMAN, webMAN MOD and sMAN.<br>
 You can find them on https://store.brewology.com/whatsnew.php
-
+<br>
+IRISMAN supports remote content if webMAN MOD is running.<br>
+<br>
 Each backup manager requires that you setup the IP address of the remote server and the port (38008 is the default).<br>
 <br>
 When the content is scanned by the backup manager, the PS3 connects to the remote server, reads the folder and the game appear in its game list.<br>
