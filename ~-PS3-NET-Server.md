@@ -4,6 +4,33 @@ Download: https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3net
 
 The communication is always started from the PS3. The server mounts the ISO or folder, and an ISO image is streamed to the PS3.
 
+Command line syntax:
+````
+ps3netsrv  [rootdirectory] [port] [whitelist]
+
+ Default port: 38008
+
+ Whitelist: x.x.x.x, where x is 0-255 or *
+ (e.g 192.168.1.* to allow only connections from 192.168.1.0-192.168.1.255)
+````
+
+# Features
+* Configurable shared root directory (uses ps3netsrv path if the root directory is omitted)
+* Configurable port (38008 is used by default if port is omitted)
+* Start without command line parameters if GAMES, PS3ISO, PSXISO folders are found in ps3netsrv folder
+* List local server IP addresses
+* Support up to 5 PS3 clients concurrently
+* Remote IP address filtering: Whitelist IP addresses using wildcards
+* Remote directory listing (whole directory at once or by file)
+* Streaming of ISO images (CD-ROM, CD-ROM XA, DVD, Bluray or PS3 Blurays)
+* Detection of standard & non-standard CD sector sizes: 2048, 2352, 2336, 2448, 2328, 2368, 2340
+* Multi-part ISO support (ISO images split as *.iso.0, *.iso.1, etc.)
+* Realtime decryption of PS3 ISO images (3k3y & redump encrypted images)
+* Realtime conversion of mounted folder to virtual ISO (vISO)
+* Merge multiple paths into a single directory (list paths in folder_name.INI)
+* Remote file operations (stat, open, create, read, close, delete, mkdir, rmdir)
+
+# Content Directories
 You need to copy your content to the following optional folders in the shared directory or in the same folder of the ps3netsrv:
 <table>
 <hr><td>Folder Name<td>Purpose<td>Contains
