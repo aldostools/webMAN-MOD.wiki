@@ -62,6 +62,19 @@ The following configuration files can be deleted if they exist:
 /dev_hdd0/classic_ps2
 ````
 
+# Customization Folders
+The following folders are used by webMAN MOD for XMB customization:
+````
+/dev_hdd0/tmp/coldboot
+/dev_hdd0/tmp/lines
+/dev_hdd0/tmp/impose
+/dev_hdd0/tmp/psn_icons
+/dev_hdd0/tmp/wallpaper
+/dev_hdd0/tmp/theme
+/dev_hdd0/tmp/earth
+/dev_hdd0/tmp/canyon
+````
+
 # Related Applications
 The following applications can be deleted optionally from XMB (or the folder path)
 ````
