@@ -1,8 +1,8 @@
 ## Custom Menu in webMAN Game
 In webMAN MOD's installer we include the following template file:
-```
-/dev_hdd0/game/UPDWEBMOD/USRDIR/xmb/wm_custom.xml
-```
+
+> [/dev_hdd0/game/UPDWEBMOD/USRDIR/xmb/wm_custom.xml](https://raw.githubusercontent.com/aldostools/webMAN-MOD/master/_Projects_/updater/pkgfiles/USRDIR/xmb/wm_custom.xml)
+
 Edit it to include your own XMB items, favorite games and web commands that you want listed inside webMAN's game list. Copy your modified wm_custom.xml to the root directory of the internal HDD or any USB device (FAT32). The XML will be shown as a new menu in the next refresh of webMAN Games & XMB.
 
 The name "XML" of the menu can changed editing the STR_CUSTOMXML entry in the language files found in /dev_hdd0/tmp/wm_lang
