@@ -148,6 +148,18 @@ You can setup the CONFIG manually downloading the file from [https://ps3.aldosto
 ```
 Custom configuration files can be created using the PS2 CONFIG editor included in [ManaGunZ](https://store.brewology.com/ahomebrew.php?brewid=284).
 
+# Multimedia ISO
+
+webMAN MOD detects when a DVDISO or BDISO contains a multimedia folder and select the corresponding column on XMB (Video, Photo, Music).
+<table>
+<th>Folder Name<td>XMB Column<td>Supported File Format by XMB Player
+<tr><td>VIDEO<br>MOVIES<td>Video<td>AVI, MP4 (H.264/MPEG-4), MPEG, MPEG2 PS/TS, WMV, DIVX, AVCHD (.m2ts / .mts)
+<tr><td>MUSIC<td>Music<td>MP1, MP2, MP3, MP4, WMA, WAV
+<tr><td>PICTURE<br>PHOTOS<br>COMICS<br>EBOOK<br>MAGAZINE<td>Photo<td>JPEG, PNG, TIFF, BMP, GIF, MPO (stereoscopic "3D" image).
+</table>
+**The detection is done in this order when the ISO has multiple folders.<br>
+e.g. If the VIDEO folder is detected, the Video column will be selected after mount the ISO.
+
 
 # Covers
 A huge covers pack for webMAN MOD is available [here](https://www.psx-place.com/threads/multiman-cover-pack-v7-30.23748/) thanks to @DeViL303:
