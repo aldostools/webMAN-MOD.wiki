@@ -150,15 +150,15 @@ Custom configuration files can be created using the PS2 CONFIG editor included i
 
 # Multimedia ISO
 
-webMAN MOD detects when a DVDISO or BDISO contains a multimedia folder and select the corresponding column on XMB (Video, Photo, Music).
+webMAN MOD detects when a DVDISO or BDISO contains a multimedia folder and select the corresponding column on XMB (Video, Photo, Music) when the ISO is mounted.
 <table>
 <th>Folder Name<td>XMB Column<td>Supported File Format by XMB Player
-<tr><td>VIDEO<br>MOVIES<td>Video<td>AVI, MP4 (H.264/MPEG-4), MPEG, MPEG2 PS/TS, WMV, DIVX, AVCHD (.m2ts / .mts)
-<tr><td>MUSIC<td>Music<td>MP1, MP2, MP3, MP4, WMA, WAV
-<tr><td>PICTURE<br>PHOTOS<br>COMICS<br>EBOOK<br>MAGAZINE<td>Photo<td>JPEG, PNG, TIFF, BMP, GIF, MPO (stereoscopic "3D" image).
+<tr><td>/VIDEO<br>/MOVIES<td>Video<td>AVI, MP4 (H.264/MPEG-4), MPEG, MPEG2 PS/TS, WMV, DIVX, AVCHD (.m2ts / .mts)
+<tr><td>/MUSIC<td>Music<td>MP1, MP2, MP3, MP4, WMA, WAV
+<tr><td>/PICTURE<br>/PHOTOS<br>/COMICS<br>/EBOOK<br>/MAGAZINE<td>Photo<td>JPEG, PNG, TIFF, BMP, GIF, MPO (stereoscopic "3D" image).
 </table>
 **The detection is done in this order when the ISO has multiple folders.<br>
-e.g. If the VIDEO folder is detected, the Video column will be selected after mount the ISO.
+e.g. If the VIDEO folder is detected, the Video column is selected after mount the ISO.
 
 
 # Covers
