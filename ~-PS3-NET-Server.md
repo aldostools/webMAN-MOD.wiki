@@ -41,7 +41,7 @@ You need to copy your content to the following optional folders in the shared di
 <tr><td>PSPISO**<td>ISO images of PSP UMDs.<td>ISO + Covers
 <tr><td>BDISO<td>ISO images of video blurays (decrypted).<td>ISO + Covers
 <tr><td>DVDISO<td>ISO images of DVDs.<td>ISO + Covers
-<tr><td>ROMS**<td>ROMS folder.<td>ROMs + Covers
+<tr><td>ROMS**<td>ROMS folder (zip, 7z, bin, chd, cue, sfc, gb, etc).<td>ROMs + Covers
 <tr><td>GAMEI**<td>Folder to store PSN games extracted from packages.<td>Folders
 <tr><td>PKG<td>Folder to store PS3 packages. Used to install games, DLC, homebrews, etc.<td>pkg files
 <tr><td>MOVIES<td>Folder to store movies (MKV, DIVX, AVI, etc.).<td>Video Files
