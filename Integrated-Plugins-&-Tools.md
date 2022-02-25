@@ -51,7 +51,7 @@
 
 - [libcobra](https://github.com/aldostools/webMAN-MOD/blob/master/cobra/cobra.c) - Custom version of the official [Cobra library](https://github.com/Joonie86/Cobra-7.00/tree/master/446/EXTRA) which is also used.
 - [libntfs for SPRX](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libntfs-master) - [NTFS library for PS3](https://github.com/Estwald/libntfs_ext) ported to PS3 SDK by @freddy38510, @bguerville, @Zarh, deank, @Joonie86.
-- [https://github.com/Estwald/libntfs_ext) - [NTFS / ext2/3/4 library for PS3]() ported to PS3 L1GHT by @Estwald for use on [prepISO](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/prepISO).
+- [libntfs_ext](https://github.com/Estwald/libntfs_ext) - NTFS / ext2/3/4 library ported to PS3 L1GHT by @Estwald for use on [prepISO](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/prepISO).
 - [libfatfs](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libfatfs-master) - exFAT file system library ported by @lmirel for use on [prepISO](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/prepISO)
 - [libzip](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/wm_url_launcher/lib/libfatfs.a) - .ZIP archive handlie and extraction modified by @bucanero
 - [libunrar](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libunrar-ps3-master) - .RAR archive handling and extraction ported for PS3 by @bucanero
