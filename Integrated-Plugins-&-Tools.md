@@ -50,12 +50,13 @@
 # Libs
 
 - [libcobra](https://github.com/aldostools/webMAN-MOD/blob/master/cobra/cobra.c) - Custom version of the official [Cobra library](https://github.com/Joonie86/Cobra-7.00/tree/master/446/EXTRA) which is also used.
-- [libntfs](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libntfs) - [NTFS library for PS3](https://github.com/Estwald/libntfs_ext) ported to PS3 SDK by @freddy38510, @bguerville, @Zarh, deank, @Joonie86
-- [libfatfs](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/fatfs) - exFAT file system library ported by @lmirel for use on [prepISO](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/wm_url_launcher/lib/libzip.a)
-- [libzip](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/lib/libunrar-ps3-master) - .ZIP archive handlie and extraction modified by @bucanero
-- [libunrar](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/lib/libunrar-ps3-master) - .RAR archive handling and extraction ported for PS3 by @bucanero
-- [libun7zip](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/lib/libun7zip-master) - .RAR archive handling and extraction ported for PS3 by @bucanero
-- [libtinytar](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/lib/libtinytar-master) - .TAR archive handling and extraction ported for PS3 by @bucanero
+- [libntfs for SPRX](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libntfs-master) - [NTFS library for PS3](https://github.com/Estwald/libntfs_ext) ported to PS3 SDK by @freddy38510, @bguerville, @Zarh, deank, @Joonie86.
+- [https://github.com/Estwald/libntfs_ext) - [NTFS / ext2/3/4 library for PS3]() ported to PS3 L1GHT by @Estwald for use on [prepISO](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/prepISO).
+- [libfatfs](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libfatfs-master) - exFAT file system library ported by @lmirel for use on [prepISO](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/prepISO)
+- [libzip](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/wm_url_launcher/lib/libfatfs.a) - .ZIP archive handlie and extraction modified by @bucanero
+- [libunrar](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libunrar-ps3-master) - .RAR archive handling and extraction ported for PS3 by @bucanero
+- [libun7zip](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libun7zip-master) - .RAR archive handling and extraction ported for PS3 by @bucanero
+- [libtinytar](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libtinytar-master) - .TAR archive handling and extraction ported for PS3 by @bucanero
 - [libmd5](https://github.com/aldostools/webMAN-MOD/blob/master/lib/libmd5.a) - Library for MD5 hash calculation of files.
-- [VSH stub libraries](https://github.com/aldostools/webMAN-MOD/tree/master/lib) - Import libraries that export [VSH symbols](https://github.com/aldostools/webMAN-MOD/tree/master/vsh).
+- [VSH stub libraries](https://github.com/aldostools/webMAN-MOD/tree/master/lib) - Archive libraries required for [VSH exports](https://github.com/aldostools/webMAN-MOD/tree/master/vsh).
 
