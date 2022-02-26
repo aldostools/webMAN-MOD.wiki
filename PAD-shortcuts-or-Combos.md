@@ -175,6 +175,9 @@ TIP: Some games allows capture using `PS` + `START` or press PrintScreen key on 
 
 <b>`R2` + `SQUARE`</b> = Performs custom combo (default: Block online servers)<br>
 
+Use `/combos.html` to select and edit the custom combo files using a slider GUI.
+
+Since 1.47.37 the combo files can be a single line web command or a multi-line webMAN script.
 
 Supported custom combo file names:<br>
 ```
