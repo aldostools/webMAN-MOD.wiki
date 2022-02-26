@@ -143,20 +143,6 @@ Use ?cover=&lt;mode> as the last parameter if other parameters are used.
 <b>/refresh.ps3?prepntfs</b> - refresh NTFS volumes & scan ntfs ISOs (clear cached files)<br>
 <b>/refresh.ps3?prepntfs(0)   refresh NTFS volumes & scan ntfs ISOs (keep cached files)<br>
 
-<b>/cpursx.ps3</b> - show system info (cpu/rsx temperature, free memory, idps, game title, etc.)<br>
-
-<b>/cpursx.ps3?fan=&lt;speed></b> - set the fan speed in % (0=SYSCON, 1=DYN/MANUAL, 2=AUTO)<br>
-<b>/cpursx.ps3?max=&lt;celcius></b> - set the target temperature for dynamic fan controller<br>
-<b>/cpursx.ps3?man</b> - set the fan controller to manual mode (fixed fan speed)<br>
-<b>/cpursx.ps3?dyn</b> - set the fan controller to dynamic fan mode (target temperature)<br>
-<b>/cpursx.ps3?auto</b> - set the fan controller to auto #2 mode<br>
-<b>/cpursx.ps3?sys</b> - set the fan controller to SYSCON mode<br>
-<b>/cpursx.ps3?mode</b> - switch the fan controller between manual mode and dynamic mode<br>
-<b>/cpursx.ps3?up</b> - increase fan speed (manual mode) or target temperature (auto mode)<br>
-<b>/cpursx.ps3?dn</b> - decrease fan speed (manual mode) or target temperature (auto mode)<br>
-
-<b>/dev_hdd0/xmlhost/game_plugin/cpursx.html chart with CPU / RSX / FAN statistics for the session<br>
-
 <b>/restart.ps3</b> - restart the PS3 console (content is not scanned on startup)<br>
 <b>/restart.ps3?0</b> - restart the PS3 console and allow scan content on startup<br>
 <b>/restart.ps3?&lt;mode>$  Sets the mode indicated as the default restart mode for /restart.ps3<br>
@@ -173,6 +159,26 @@ Use ?cover=&lt;mode> as the last parameter if other parameters are used.
 <b>/quit.ps3</b> - unload webMAN MOD and set ps2 fan control mode (fixed fan speed set in setup.ps3)<br>
 <b>/quit.ps3?0</b> - unload webMAN MOD and restore syscon fan control mode<br>
 <b>/quit.ps3?1</b> - unload webMAN MOD and sets fan control to ps2 mode (manual speed)<br>
+
+## Temperature Monitoring
+
+<b>/cpursx.ps3</b> - show system info (cpu/rsx temperature, free memory, idps, game title, etc.)<br>
+
+<b>/cpursx.ps3?fan=&lt;speed></b> - set the fan speed in % (0=SYSCON, 1=DYN/MANUAL, 2=AUTO)<br>
+<b>/cpursx.ps3?max=&lt;celcius></b> - set the target temperature for dynamic fan controller<br>
+<b>/cpursx.ps3?man</b> - set the fan controller to manual mode (fixed fan speed)<br>
+<b>/cpursx.ps3?dyn</b> - set the fan controller to dynamic fan mode (target temperature)<br>
+<b>/cpursx.ps3?auto</b> - set the fan controller to auto #2 mode<br>
+<b>/cpursx.ps3?sys</b> - set the fan controller to SYSCON mode<br>
+<b>/cpursx.ps3?mode</b> - switch the fan controller between manual mode and dynamic mode<br>
+<b>/cpursx.ps3?up</b> - increase fan speed (manual mode) or target temperature (auto mode)<br>
+<b>/cpursx.ps3?dn</b> - decrease fan speed (manual mode) or target temperature (auto mode)<br>
+
+<b>/dev_hdd0/xmlhost/game_plugin/cpursx.html chart with CPU / RSX / FAN statistics for the session<br>
+
+<b>/tempc.html</b> - Web GUI for monitor temperatures in Celcius on smartphones / tablets<br>
+<b>/tempf.html</b> - Web GUI for monitor temperatures in Fahrenheit on smartphones / tablets<br>
+
 
 ## Mount & play
 <b>/mount.ps3/&lt;path></b> - mount path or ISO as /dev_bdvd<br>
@@ -665,3 +671,5 @@ up, down, left, right, cross, circle, square, triangle, r1, r2, l1, l2, psbtn, s
 analogL_up, analogL_down, analogL_left, analogL_right
 analogR_up, analogR_down, analogR_left, analogR_right
 ```
+
+<b>/combos.html</b> - Web GUI to select and edit custom combo scripts<br>
