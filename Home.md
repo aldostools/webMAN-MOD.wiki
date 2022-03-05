@@ -40,7 +40,7 @@ Requirements for Windows:
 - git, clone this repository with the following command: *git clone https://github.com/aldostools/webMAN-MOD.git*
 - Official PS3 SDK v3.40 or 4.00 complete leaked version (or later), google is your friend to find it
 - GCC (for Windows [MinGW](http://sourceforge.net/projects/mingw) with mingw32-base will be fine) or [Cygwin (x86/x64)](https://cygwin.com/install.html)
-- [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile [prepISO](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/prepISO), [PKG/ROM Launcher](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher) and the [PKG Installer](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/source)
+- [Open Source PSL1GHT SDK](https://github.com/Estwald/PSDK3v2) to compile [prepISO](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/prepISO), [PKG/ROM Launcher](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/pkglaunch) and the [PKG Installer](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/source)
 
 Requirements for GNU/Linux:
 - An x86 linux distribution, Fedora 20 is tested working
