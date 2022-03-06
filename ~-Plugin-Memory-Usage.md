@@ -30,3 +30,18 @@ TIP: The container ``4 - bg`` is recommended.
 <b>ROMS</b> group allocates the same memory allocated for PS3 for each emulator directory.<br>
 
 The extended memory is used during ftp file transfers, scanning of content & listing of files.
+
+## How to change the Plugin Memory Usage
+
+1. Go to webMAN Setup, then select PS3 webMAN [Setup]<br>
+Or open http://0/setup.ps3 in the PS3 Internet browser
+2. Expand the section **IDPS & MEM Setup**
+3. Click on the drop down list "webMAN memory usage [***KB]"
+4. Select the memory profile and save the settings.<br>
+e.g. For max PS2 games select "MAX PS2+ (368K PS3 + 768K PS2)
+
+For extended 3MB from memory containers:
+
+5. Click on the drop down list "3072KB [MC]"
+6. Select "4-bg"
+7. Save the settings and close the browser.
