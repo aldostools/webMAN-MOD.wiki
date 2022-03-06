@@ -1,17 +1,19 @@
 # Game Paths
 
-The following are the standard paths for the different content types supported by webMAN MOD.
+The following paths are the standard locations scanned by webMAN MOD for listing the different content types supported.
 
 The ISO folders support subdirectories, except NET folders that only support single letter subdirectories or directories that match with the file name of the ISO in the folder.
 
+The number of games listed per category (PS3, PS2, PS1, etc.) is limited by the plugin memory configuration. Approximately 100 games per each 64KB allocated. Check the [plugin memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) section for more details about the different memory profiles in /setup.ps3
+
 /dev_ms, /dev_cf, /dev_sd are also supported on phat models where it says /dev_usb***
-
-prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/ext3 and exFAT devices.
-
-GAMES and GAMEZ folders are for BD games with extracted files (aka Jailbreak folders)
+```
+GAMES and GAMEZ folders are for PS3 games with decrypted files extracted from BD (aka Jailbreak folders)
 
 GAMEI folder is for PSN games extracted files from PKG files. Name the folders as TITLE ID or Content ID.
 
+prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/ext3 and exFAT devices.
+```
 <table>
 <tr><td>Content Type<td>Path</tr>
 <tr><td><b>PS3</b><br>
