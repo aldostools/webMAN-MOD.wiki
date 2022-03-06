@@ -1,19 +1,19 @@
 # Game Paths
 
-The following paths are the standard locations scanned by webMAN MOD for listing the different content types supported.
+The following table lists the standard paths scanned by webMAN MOD for listing the different content types supported.
 
 The ISO folders support subdirectories, except NET folders that only support single letter subdirectories or directories that match with the file name of the ISO in the folder.
 
-The number of games listed per category (PS3, PS2, PS1, etc.) is limited by the plugin memory configuration. Approximately 100 games per each 64KB allocated. Check the [plugin memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) section for more details about the different memory profiles in /setup.ps3
+> IMPORTANT: The number of games listed per category (PS3, PS2, PS1, etc.) is limited by the plugin memory configuration. Approximately 100 games per each 64KB allocated. Check the [plugin memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) section for more details about the different memory profiles in /setup.ps3
 
 /dev_ms, /dev_cf, /dev_sd are also supported on phat models where it says /dev_usb***
 ```
 GAMES and GAMEZ folders are for PS3 games with decrypted files extracted from BD (aka Jailbreak folders)
 
 GAMEI folder is for PSN games extracted files from PKG files. Name the folders as TITLE ID or Content ID.
-
-prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/ext3 and exFAT devices.
 ```
+prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/ext3 and exFAT devices.
+
 <table>
 <tr><td>Content Type<td>Path</tr>
 <tr><td><b>PS3</b><br>
@@ -111,7 +111,7 @@ SPECIAL NOTES:
 - PS2 ISOs require to be encrypted as .BIN.ENC to play them on HEN. Use [PS2 Classics GUI](https://www.psx-place.com/resources/ps2-classics-gui.638/), [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [Apollo Save Tool](https://store.brewology.com/ahomebrew.php?brewid=321) to encrypt your PS2 ISO.
 - PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
 - PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PSP_Remasters_Launcher.pkg)
-- ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152)
+- ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) instaleld
 - Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/ps3netsrv_20200708.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 
 # ISO Files
