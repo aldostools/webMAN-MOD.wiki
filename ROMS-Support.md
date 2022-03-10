@@ -89,8 +89,9 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/SGX/<td>mednafen_supergrafx_libretro_ps3.SELF<br>mednafen_pce_libretro_ps3.SELF<td>NEC PC Engine SuperGrafx</tr>
 <tr><td>/ROMS/ATARI/<td>stella_libretro_ps3.SELF<td>Atari 2600</tr>
 <tr><td>/ROMS/STELLA/<td>stella2014_libretro_ps3.SELF<td>Atari 2600 (Stella 2014)</tr>
+<tr><td>/ROMS/ATARI800/<td>atari800_libretro_ps3.SELF<td>Atari 5200</tr>
 <tr><td>/ROMS/ATARI2600/<td>stella_libretro_ps3.SELF<br>stella2014_libretro_ps3.SELF<td>Atari 2600</tr>
-<tr><td>/ROMS/ATARI5200/<td>atari800_libretro_ps3.SELF<td>Atari 5200</tr>
+<tr><td>/ROMS/ATARI5200/<td>a5200_libretro_ps3<td>Atari 5200</tr>
 <tr><td>/ROMS/ATARI7800/<td>prosystem_libretro_ps3.SELF<td>Atari 7800</tr>
 <tr><td>/ROMS/HATARI/<td>hatari_libretro_ps3.SELF<td>Atari ST (HATARI)</tr>
 <tr><td>/ROMS/LYNX/<td>mednafen_lynx_libretro_ps3.SELF<td>Atari Lynx</tr>
@@ -109,7 +110,7 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/XVIC/<td>vice_xvic_libretro_ps3.SELF<td>Commodore VIC-20</tr>
 <tr><td>/ROMS/FMSX/<td>fmsx_libretro_ps3.SELF<td>Microsoft MSX (fMSX)</tr>
 <tr><td>/ROMS/BMSX/<BR>/ROMS/MSX/<BR>/ROMS/MSX2/<td>bluemsx_libretro_ps3.SELF<td>Microsoft MSX</tr>
-<tr><td>/ROMS/COLECO/<td>bluemsx_libretro_ps3.SELF<td>Coleco ColecoVision</tr>
+<tr><td>/ROMS/COLECO/<td>gearcoleco_libretro_ps3.SELF<td>Coleco ColecoVision</tr>
 <tr><td>/ROMS/SG1000/<td>bluemsx_libretro_ps3.SELF<td>SEGA SG-1000</tr>
 <tr><td>/ROMS/ZX81/<td>81_libretro_ps3.SELF<td>Sinclair ZX81</tr>
 <tr><td>/ROMS/FUSE/<td>fuse_libretro_ps3.SELF<td>Sinclair Spectrum (FUSE)</tr>
@@ -147,6 +148,9 @@ Cores formerly included in RetroArch but not supported on PS3:
 <tr><td>/ROMS/UZEM/<td>uzem_libretro_ps3.SELF<td>Uzebox (Uzem)</tr>
 <tr><td>/ROMS/X1/<td>x1_libretro_ps3.SELF<td>Sharp X1 (X Millennium)</tr>
 </table></tr>
+
+The ROMS folder names listed on XMB are obtained from `/dev_hdd0/tmp/wm_lang/LANG_ROMS.TXT`
+
 
 # ROMS File Extensions
 The supported ROMS extensions are defined in `/dev_hdd0/tmp/wm_res/roms_extensions.txt`
