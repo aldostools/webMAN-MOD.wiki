@@ -7,6 +7,8 @@ Edit it to include your own XMB items, favorite games and web commands that you 
 
 The name "XML" of the menu can changed editing the STR_CUSTOMXML entry in the language files found in /dev_hdd0/tmp/wm_lang
 
+For information about [XMBML coding](https://www.psdevwiki.com/ps3/XMBML_Coding) and [XMBML Functions](https://www.psdevwiki.com/ps3/XMBML_Functions) used in XML queries refer to these links.
+
 ## Custom Themes & Icons
 webMAN MOD comes with 4 themes packages available in /dev_hdd0/tmp/wm_res:
 [wm_theme_standard.pkg](https://store.brewology.com/get/homebrew.php?id=310&fid=2182) by deank / Berion
