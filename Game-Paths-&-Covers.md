@@ -78,6 +78,15 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 <br>
 /ntfs*/BDISO<br>
 /net*/BDISO</tr>
+<tr><td>PSN games<br>
+(app_home/PS3_GAME icon is required)<td>
+/dev_hdd0/game<br>
+/dev_usb***/GAMEI<br>
+<br>
+/net*/GAMEI<br>
+/app_home and /dev_hdd0/game/[Game_ID] are mapped to /dev_bdvd<br>
+Note: This folder is read-only.<br>
+</tr>
 <tr><td><b>Package Files</b> (*.pkg)<td>/dev_hdd0/packages<br>
 /dev_usb***/packages<br>
 <br>
@@ -91,15 +100,6 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
 /ntfs*/THEME (*.p3t)<br>
 /ntfs*/UPDATE (*.PUP)<br>
 /ntfs*/BDFILE (*.*)</tr>
-<tr><td>PSN games<br>
-(app_home/PS3_GAME icon is required)<td>
-/dev_hdd0/game<br>
-/dev_usb***/GAMEI<br>
-<br>
-/net*/GAMEI<br>
-/app_home and /dev_hdd0/game/[Game_ID] are mapped to /dev_bdvd<br>
-Note: This folder is read-only.<br>
-</tr>
 <tr><td>ROMS<td>
 /dev_hdd0/ROMS<br>
 /dev_usb***/ROMS<br>
@@ -112,7 +112,9 @@ SPECIAL NOTES:
 - PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
 - PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/PSP_Remasters_Launcher.pkg)
 - ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) instaleld
-- Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/ps3netsrv_20200708.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
+- Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/ps3netsrv_20220301.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
+- Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
+- Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use multiMAN or IRISMAN.
 
 # ISO Files
 
