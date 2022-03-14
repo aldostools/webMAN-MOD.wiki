@@ -46,6 +46,7 @@ picodrive_libretro_ps3.SELF
 <tr><td>/ROMS/PICO/<td>picodrive_libretro_ps3.SELF<td>SEGA MS/MD/CD/32X (PicoDrive)</tr>
 <tr><td>/ROMS/GG/<br>/ROMS/GGEAR<td>gearsystem_libretro_ps3.SELF<td>SEGA Game Gear</tr>
 <tr><td>/ROMS/GEARBOY/<td>gearboy_libretro_ps3.SELF<td>SEGA Game Gear (GEARBOY)</tr>
+<tr><td>/ROMS/SG1000/<td>bluemsx_libretro_ps3.SELF<td>SEGA SG-1000</tr>
 <tr><td>/ROMS/GBA/<td>vba_next_libretro_ps3.SELF<br>mgba_libretro_ps3.SELF<td>Nintendo Gameboy Advance</tr>
 <tr><td>/ROMS/VBA/<td>vba_next_libretro_ps3.SELF<td>Nintendo Gameboy Advance (VBA)</tr>
 <tr><td>/ROMS/MGBA/<td>mgba_libretro_ps3.SELF<td>Nintendo Gameboy Advance (mGBA)</tr>
@@ -68,6 +69,7 @@ fbneo_libretro_ps3.SELF<br>
 neocd_libretro_ps3.SELF
 <td>Neo Geo (FinalBurn Neo)<br>
 NeoGeo & CPS Systems only</tr>
+<tr><td>/ROMS/NGP/<td>mednafen_ngp_libretro_ps3.SELF<td>Neogeo Pocket</tr>
 <tr><td>/ROMS/MAME/<td>
 mame2003_libretro_ps3.SELF<br>
 mame2000_libretro_ps3.SELF<br>
@@ -85,7 +87,6 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/PCE/<td>mednafen_pce_fast_libretro_ps3.SELF<td>NEC PC Engine</tr>
 <tr><td>/ROMS/PCECD/<td>mednafen_pce_fast_libretro_ps3.SELF<td>NEC PC Engine CD</tr>
 <tr><td>/ROMS/PCFX/<td>mednafen_pcfx_libretro_ps3.SELF<td>NEC PC Engine FX</tr>
-<tr><td>/ROMS/NGP/<td>mednafen_ngp_libretro_ps3.SELF<td>Neogeo Pocket</tr>
 <tr><td>/ROMS/SGX/<td>mednafen_supergrafx_libretro_ps3.SELF<br>mednafen_pce_libretro_ps3.SELF<td>NEC PC Engine SuperGrafx</tr>
 <tr><td>/ROMS/ATARI/<td>stella_libretro_ps3.SELF<td>Atari 2600</tr>
 <tr><td>/ROMS/STELLA/<td>stella2014_libretro_ps3.SELF<td>Atari 2600 (Stella 2014)</tr>
@@ -104,30 +105,31 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/X64DTV/<td>vice_x64dtv_libretro_ps3.SELF<td>Commodore C64 Direct to TV</tr>
 <tr><td>/ROMS/X128/<td>vice_x128_libretro_ps3.SELF<td>Commodore C128</tr>
 <tr><td>/ROMS/XCBM2/<td>vice_xcbm2_libretro_ps3.SELF<td>Commodore CBM-II</tr>
-<tr><td>/ROMS/XCBM25X0/<td>vice_xcbm5x0_libretro_ps3.SELF<td>Commodore CBM-II 5x0</tr>
+<tr><td>/ROMS/XCBM25X0/<BR>/ROMS/XCBM5/<td>vice_xcbm5x0_libretro_ps3.SELF<td>Commodore CBM-II 5x0</tr>
 <tr><td>/ROMS/XPET/<td>vice_xpet_libretro_ps3.SELF<td>Commodore PET</tr>
 <tr><td>/ROMS/XPLUS4/<td>vice_xplus4_libretro_ps3.SELF<td>Commodore PLUS/4</tr>
 <tr><td>/ROMS/XVIC/<td>vice_xvic_libretro_ps3.SELF<td>Commodore VIC-20</tr>
-<tr><td>/ROMS/FMSX/<td>fmsx_libretro_ps3.SELF<td>Microsoft MSX (fMSX)</tr>
-<tr><td>/ROMS/BMSX/<BR>/ROMS/MSX/<BR>/ROMS/MSX2/<td>bluemsx_libretro_ps3.SELF<td>Microsoft MSX</tr>
+<tr><td>/ROMS/FMSX/<td>fmsx_libretro_ps3.SELF<br>bluemsx_libretro_ps3.SELF<td>Microsoft MSX (fMSX)</tr>
+<tr><td>/ROMS/BMSX/<BR>/ROMS/MSX/<BR>/ROMS/MSX2/<BR>/ROMS/BLUEMSX/<td>bluemsx_libretro_ps3.SELF<td>Microsoft MSX</tr>
 <tr><td>/ROMS/COLECO/<td>gearcoleco_libretro_ps3.SELF<td>Coleco ColecoVision</tr>
-<tr><td>/ROMS/SG1000/<td>bluemsx_libretro_ps3.SELF<td>SEGA SG-1000</tr>
+<tr><td>/ROMS/O2EM<td>o2em_libretro_ps3.SELF<td>Magnavox Odyssey²</tr>
+<tr><td>/ROMS/INTV/<td>freeintv_libretro_ps3.SELF<td>Mattel IntelliVision</tr>
 <tr><td>/ROMS/ZX81/<td>81_libretro_ps3.SELF<td>Sinclair ZX81</tr>
 <tr><td>/ROMS/FUSE/<td>fuse_libretro_ps3.SELF<td>Sinclair Spectrum (FUSE)</tr>
-<tr><td>/ROMS/GW/<td>gw_libretro_ps3.SELF<td>Handheld Electronic (GW)</tr>
-<tr><td>/ROMS/O2EM<td>o2em_libretro_ps3.SELF<td>Magnavox Odyssey²</tr>
-<tr><td>/ROMS/MU/<br>/ROMS/PALM/<td>mu_libretro_ps3.SELF<td>Palm OS (Mu)</tr>
-<tr><td>/ROMS/GME/<td>gme_libretro_ps3.SELF<td>Game Music Emu</tr>
-<tr><td>/ROMS/NXENGINE/<td>nxengine_libretro_ps3.SELF<td>Cave Story (NXEngine)</tr>
-<tr><td>/ROMS/DOSBOX/<td>dosbox_svn_libretro_ps3.SELF<br>dosbox_libretro_ps3.SELF<td>DOSBox</tr>
-<tr><td>/ROMS/VECX/<td>vecx_libretro_ps3.SELF<td>Vectrex</tr>
-<tr><td>/ROMS/INTV/<td>freeintv_libretro_ps3.SELF<td>Mattel IntelliVision</tr>
 <tr><td>/ROMS/2048/<td>2048_libretro_ps3.SELF<td>2048</tr>
-<tr><td>/ROMS/JME/<br>/ROMS/JAVAME/<br>/ROMS/SQUIRREL/<td>squirreljme_libretro_ps3.SELF<td>Java ME (SquirrelJME)</tr>
 <tr><td>/ROMS/CAP32/<td>cap32_libretro_ps3.SELF<td>Amstrad - CPC (Caprice32)</tr>
-<tr><td>/ROMS/POKEMINI/<td>pokemini_libretro_ps3.SELF<td>Portable Pokémon Mini</tr>
 <tr><td>/ROMS/CANNONBALL/<td>cannonball_libretro_ps3.SELF<td>Cannonball</tr>
+<tr><td>/ROMS/NXENGINE/<td>nxengine_libretro_ps3.SELF<td>Cave Story (NXEngine)</tr>
+<tr><td>/ROMS/DOS/<td>dosbox_libretro_ps3.SELF<td>DOSBox</tr>
+<tr><td>/ROMS/DOSBOX/<td>dosbox_svn_libretro_ps3.SELF<br>dosbox_libretro_ps3.SELF<td>DOSBox SVN</tr>
+<tr><td>/ROMS/GME/<td>gme_libretro_ps3.SELF<td>Game Music Emu</tr>
+<tr><td>/ROMS/GW/<td>gw_libretro_ps3.SELF<td>Handheld Electronic (GW)</tr>
+<tr><td>/ROMS/JAVAME/<br>/ROMS/JME/<br>/ROMS/SQUIRREL/<td>squirreljme_libretro_ps3.SELF<td>Java ME (SquirrelJME)</tr>
+<tr><td>/ROMS/MU/<br>/ROMS/PALM/<td>mu_libretro_ps3.SELF<td>Palm OS (Mu)</tr>
+<tr><td>/ROMS/POKEMINI/<td>pokemini_libretro_ps3.SELF<td>Portable Pokémon Mini</tr>
+<tr><td>/ROMS/SCUMMVM/<td>scummvm_libretro_ps3.SELF<td>ScummVM</tr>
 <tr><td>/ROMS/THEODORE/<td>theodore_libretro_ps3.SELF<td>Thomson MO/TO (THEODORE)</tr>
+<tr><td>/ROMS/VECX/<td>vecx_libretro_ps3.SELF<td>Vectrex</tr>
 <tr><td>/ROMS/WSWAM/<td>mednafen_wswan_libretro_ps3.SELF<td>WonderSwan</tr>
 </table></tr>
 
@@ -143,7 +145,6 @@ Cores formerly included in RetroArch but not supported on PS3:
 <tr><td>/ROMS/NEKOP2/<td>nekop2_libretro_ps3.SELF<td>NEC - PC-98 (Neko Project II)</tr>
 <tr><td>/ROMS/NP2KAI/<td>np2kai_libretro_ps3.SELF<td>NEC - PC-98 (Neko Project II Kai)</tr>
 <tr><td>/ROMS/QUAKE2/<td>vitaquake2_libretro_ps3.SELF<td>iD Software - Quake2</tr>
-<tr><td>/ROMS/SCUMMVM/<td>scummvm_libretro_ps3.SELF<td>ScummVM</tr>
 <tr><td>/ROMS/TGBDUAL/<td>tgbdual_libretro_ps3.SELF<td>Nintendo Gameboy (TGBDUAL)</tr>
 <tr><td>/ROMS/UZEM/<td>uzem_libretro_ps3.SELF<td>Uzebox (Uzem)</tr>
 <tr><td>/ROMS/X1/<td>x1_libretro_ps3.SELF<td>Sharp X1 (X Millennium)</tr>
