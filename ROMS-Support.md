@@ -125,6 +125,7 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/GME/<td>gme_libretro_ps3.SELF<td>Game Music Emu</tr>
 <tr><td>/ROMS/GW/<td>gw_libretro_ps3.SELF<td>Handheld Electronic (GW)</tr>
 <tr><td>/ROMS/JAVAME/<br>/ROMS/JME/<br>/ROMS/SQUIRREL/<td>squirreljme_libretro_ps3.SELF<td>Java ME (SquirrelJME)</tr>
+<tr><td>/ROMS/JUMP/<td>jumpnbump_libretro_ps3.SELF<td>Jump 'n Bump</tr>
 <tr><td>/ROMS/MU/<br>/ROMS/PALM/<td>mu_libretro_ps3.SELF<td>Palm OS (Mu)</tr>
 <tr><td>/ROMS/POKEMINI/<td>pokemini_libretro_ps3.SELF<td>Portable Pokémon Mini</tr>
 <tr><td>/ROMS/SCUMMVM/<td>scummvm_libretro_ps3.SELF<td>ScummVM</tr>
