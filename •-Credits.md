@@ -14,7 +14,8 @@
 - Berion & Brunolee for the graphics & icons
 - [bucanero](https://github.com/bucanero) port of libraries for zip, rar, 7-zip, bz2, tgz, tar
 - [lmirel](https://github.com/lmirel) port of libraries for exFAT
-- [DeViL303](https://twitter.com/devil3o3) for the online covers repository, ideas, gameboot mods, Sign In blocker, XML mods, help module (based on XMB offline documentation tool by [xps3riments](https://www.psx-place.com/threads/xmb-offline-documentation-tool.25353/))
+- [LuanTeles](https://twitter.com/luanteles) for the help file (based on XMB offline documentation tool by [xps3riments](https://www.psx-place.com/threads/xmb-offline-documentation-tool.25353/) & [DeViL303](https://twitter.com/devil3o3))
+- [DeViL303](https://twitter.com/devil3o3) for the online covers repository, ideas, gameboot mods, Sign In blocker, XML mods
 - CaptainCPS-X for his open source Python's PKG installer & PS2 Classics Launcher / Manager
 - lmn7 for his mod that allows installation on any custom path & embedded javascript into XMBML
 - Themaister/TwinAphex/Crystal and all contributors of RetroArch project
