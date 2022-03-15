@@ -8,6 +8,7 @@ ROMS are supported on internal hdd0, FAT32 USB devices, on ps3netsrv & using pre
 _Notes:_
 - Some cores are only available on [RetroArch CE](https://store.brewology.com/ahomebrew.php?brewid=152).
 - NOT all cores play well on the PS3 (large majority play at full speed)
+- ROMS subfolders can be all uppercase, lowercase or first letter capitalized. i.e. `/ROMS/SNES`, `/ROMS/snes` or `/ROMS/Snes`
 
 # ROMS Paths
 <table>
