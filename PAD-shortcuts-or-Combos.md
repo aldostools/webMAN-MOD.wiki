@@ -79,6 +79,7 @@ Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on st
 Hold <b>`(X)`</b> when a game is mounting to force auto-play (if Auto-Play setting is disabled)
 Hold <b>`CIRCLE`</b> when a game is mounting to cancel auto-play (if Auto-Play setting is enabled)
 
+Hold <b>`L2`</b> button to cancel auto-play of the mounted game.
 
 <b>`SELECT` + `SQUARE`</b> = Toggle External Game Data<br>
 
@@ -129,6 +130,9 @@ Since wMM 1.47.25.2 several combos that use `CIRCLE` now use (X) on japanese con
 
 
 <b>`L3` + `R3` + `R2`</b> = Unloads webMAN MOD (this combo is used also by PSN patch to enable PSN access)<br>
+
+Hold <b>`R2`</b> button to disable CFW syscalls when a PS3 game is being mounted.
+If the game path includes the tag `[online]` the CFW syscalls are auto-disabled except if `R2` is pressed.
 
 
 <H2>Video Rec & Screenshot</H2>
