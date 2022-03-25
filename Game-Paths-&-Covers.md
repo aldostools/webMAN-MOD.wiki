@@ -115,6 +115,8 @@ SPECIAL NOTES:
 - Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/ps3netsrv_20220301.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 - Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
 - Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use multiMAN or IRISMAN.
+- Subfolders are not permitted on remote ps3netsrv, except single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
+
 
 # ISO Files
 
