@@ -2,7 +2,7 @@
 
 The following table lists the standard paths scanned by webMAN MOD for listing the different content types supported.
 
-The ISO folders support a single level of subdirectories, including subfolders on NET folders. Read notes bellow.
+The ISO folders support a single level of subdirectories, including subfolders on NET folders. Read special notes bellow.
 
 > IMPORTANT: The number of games listed per category (PS3, PS2, PS1, etc.) is limited by the plugin memory configuration. Approximately 100 games per each 64KB allocated. Check the [plugin memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) section for more details about the different memory profiles in /setup.ps3
 
