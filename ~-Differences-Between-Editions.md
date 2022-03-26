@@ -65,7 +65,6 @@ Custom editions with specific features added or removed can be built editing [fl
 * SPOOF_CONSOLEID
 * VIRTUAL_PAD
 * WM_REQUEST
-* GET_KLICENSEE
 * PS3_BROWSER
 * AUTO_POWER_OFF
 * OFFLINE_INGAME
@@ -97,7 +96,6 @@ Custom editions with specific features added or removed can be built editing [fl
 * SPOOF_CONSOLEID
 * VIRTUAL_PAD
 * WM_REQUEST
-* GET_KLICENSEE
 * PS3_BROWSER
 * AUTO_POWER_OFF
 * OFFLINE_INGAME
@@ -119,7 +117,6 @@ Custom editions with specific features added or removed can be built editing [fl
 * SPOOF_CONSOLEID
 * VIRTUAL_PAD
 * WM_REQUEST
-* GET_KLICENSEE
 * PS3_BROWSER
 * AUTO_POWER_OFF
 
@@ -128,6 +125,7 @@ Custom editions with specific features added or removed can be built editing [fl
 * PKG_HANDLER</tr>
 <tr><td valign="top">
 
+* GET_KLICENSEE
 * XMB_SCREENSHOT
 * SWAP_KERNEL
 * WM_CUSTOM_COMBO
@@ -144,5 +142,7 @@ Custom editions with specific features added or removed can be built editing [fl
 * VISUALIZERS<td><td><td></tr>
 </table>
 
+`USE_INTERNAL_NET_PLUGIN` is now disabled. Requires the external plugin `/dev_hdd0/tmp/wm_res/netiso.sprx`<br>
+`USE_INTERNAL_NTFS_PLUGIN` is now disabled. Requires the external plugin `/dev_hdd0/tmp/wm_res/raw_iso.sprx`
 
 For more info about the meaning of these features, refer to the [flags folder](https://github.com/aldostools/webMAN-MOD/tree/master/flags) in the project.
