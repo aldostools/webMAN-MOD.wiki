@@ -2,7 +2,7 @@
 
 The following table lists the standard paths scanned by webMAN MOD for listing the different content types supported.
 
-The ISO folders support subdirectories, except NET folders that only support single letter subdirectories or directories that match with the file name of the ISO in the folder.
+The ISO folders support a single level of subdirectories, including subfolders on NET folders. Read notes bellow.
 
 > IMPORTANT: The number of games listed per category (PS3, PS2, PS1, etc.) is limited by the plugin memory configuration. Approximately 100 games per each 64KB allocated. Check the [plugin memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) section for more details about the different memory profiles in /setup.ps3
 
@@ -115,7 +115,7 @@ SPECIAL NOTES:
 - Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.37/ps3netsrv_20220301.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 - Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
 - Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use multiMAN or IRISMAN.
-- Subfolders are not permitted on remote ps3netsrv, except single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
+- Subfolders are now permitted on remote ps3netsrv 20220326 or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
 
 
 # ISO Files
