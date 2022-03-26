@@ -24,7 +24,7 @@ If /dev_bdvd is not mounted, the game in /app_home is displayed.
 <b>`SELECT` + `L3` + `L1` + `R1`</b> = Refresh XML + Reload XMB (if the app is installed)<br>
 
 Hold <b>`L2` + `R2`</b> when system starts to prevent content scanning on startup 
->> _The combo also prevents auto-mount last game on startup (if the option is enabled)_
+&gt;&gt; _The combo also prevents auto-mount last game on startup (if the option is enabled)_
 
 List Games for Extended Content Profile <n></b> = 0, 1, 2, 3, 4:<br>
 
