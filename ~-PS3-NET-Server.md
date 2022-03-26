@@ -53,7 +53,7 @@ You need to copy your content to the following optional folders in the shared di
 The folders are converted to ISO on demand by ps3netsrv when they are mounted.<br>
 The folders require to have that specific name (in uppercase). Other folders be streamed too.
 
-Subfolders are not permitted, except single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
+Subfolders are now permitted using ps3netsrv 20220326 or later. Older versions require single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
 
 
 # Supported Backup Managers
