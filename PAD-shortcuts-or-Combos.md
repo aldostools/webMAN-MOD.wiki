@@ -1,5 +1,8 @@
 <H2>General Combos</H2>
 
+<b>`SELECT` + `START`</b> = System information: Temperature, FW version, Payload, IP, Free HDD, Free RAM<br>
+&gt;&gt; _Press the buttons for few seconds to enable/disable persistent popup. You will hear 1 or 2 beeps._
+
 <b>`R2` + `CIRCLE`</b> = Show Game ID + version / Cancel copy / cancel fix game<br>
 
 ```
@@ -13,9 +16,15 @@ If /dev_bdvd is not mounted, the game in /app_home is displayed.
 
 <b>`SELECT` + `R2` + `CIRCLE`</b> = Quick install the next pkg file in /dev_hdd0/packages (install from XMB)<br>
 
+
+<H2>Scan for Content</H2>
+
 <b>`SELECT` + `L3`</b> = Refresh XML with no extended content profile (0)<br>
 
 <b>`SELECT` + `L3` + `L1` + `R1`</b> = Refresh XML + Reload XMB (if the app is installed)<br>
+
+Hold <b>`L2` + `R2`</b> when system starts to prevent content scanning on startup 
+>> _The combo also prevents auto-mount last game on startup (if the option is enabled)_
 
 List Games for Extended Content Profile <n></b> = 0, 1, 2, 3, 4:<br>
 
@@ -70,13 +79,13 @@ Pressing the combo after the video is loaded, the XMB will be displayed with the
 
 <b>`SELECT` + `L2` + `SQUARE`</b> = Mount root of `/net1` as `/dev_bdvd`<br>
 
-Hold <b>`R2`</b> when a game is mounting to use ps1_netemu / ps2_netemu / disable syscalls on PS3
-Hold <b>`L2`</b> when a game is mounting to use ps1_emu / ps2_emu
+Hold <b>`R2`</b> when a game is mounting to use ps1_netemu / ps2_netemu / disable syscalls on PS3<br>
+Hold <b>`L2`</b> when a game is mounting to use ps1_emu / ps2_emu<br>
 Hold <b>`R1`</b> when a game is mounting to toggle emu / netemu
 
-Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on star up (if the option is enabled)
+Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on startup (if the option is enabled)
 
-Hold <b>`(X)`</b> when a game is mounting to force auto-play (if Auto-Play setting is disabled)
+Hold <b>`(X)`</b> when a game is mounting to force auto-play (if Auto-Play setting is disabled)<BR>
 Hold <b>`CIRCLE`</b> when a game is mounting to cancel auto-play (if Auto-Play setting is enabled)
 
 Hold <b>`L2`</b> button to cancel auto-play of the mounted game.
@@ -131,7 +140,7 @@ Since wMM 1.47.25.2 several combos that use `CIRCLE` now use (X) on japanese con
 
 <b>`L3` + `R3` + `R2`</b> = Unloads webMAN MOD (this combo is used also by PSN patch to enable PSN access)<br>
 
-Hold <b>`R2`</b> button to disable CFW syscalls when a PS3 game is being mounted.
+Hold <b>`R2`</b> button to disable CFW syscalls when a PS3 game is being mounted.<br>
 If the game path includes the tag `[online]` the CFW syscalls are auto-disabled except if `R2` is pressed.
 
 
