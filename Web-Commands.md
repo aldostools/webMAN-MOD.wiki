@@ -604,6 +604,9 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/dump.ps3?full</b> - dump full memory (256MB)<br>
 <b>/dump.ps3?rsx</b> - dump rsx memory (256MB)<br>
 <b>/dump.ps3?&lt;start-address>&size=&lt;n></b> - dump n megabytes from the specified memory address<br>
+<b>/dump.ps3?flash</b> - dump [NOR flash storage](https://www.psdevwiki.com/ps3/Flash) (16MB)<br>
+<b>/dump.ps3?flash&size=256</b> - dump [NAND flash storage](https://www.psdevwiki.com/ps3/Flash) (256MB)<br>
+<b>/dump.ps3?flash&size=225&start=15</b> - dump eFlash area (225MB)<br>
 
 <b>/nobd.ps3</b> - Toggle noBD<br>
 <b>/nobd.ps3?</b> - Show status noBD<br>
