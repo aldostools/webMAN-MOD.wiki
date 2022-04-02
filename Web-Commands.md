@@ -48,6 +48,7 @@ The following script are executed automatically on events:
 <tr><td>/dev_hdd0/boot_init.ini<td>plugin was loaded</tr>
 <tr><td>/dev_hdd0/autoexec.bat<td>services were started</tr>
 <tr><td>/dev_hdd0/onxmb.bat<td>VSH was loaded / returned to XMB</tr>
+<tr><td>/dev_hdd0/ingame.bat<td>Game was started</tr>
 </table>
 
 Script commands:
