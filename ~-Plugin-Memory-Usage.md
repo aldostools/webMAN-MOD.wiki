@@ -46,4 +46,4 @@ For extended 3MB from memory containers:
 6. Select "4-bg"
 7. Save the settings and close the browser.
 
-Since webMAN MOD 1.47.39 has enabled the option "3072KB [MC]" by default with (4-bg).
+Since webMAN MOD 1.47.39 has enabled the option "3072KB [MC]" by default with (4-bg) on new installations.
