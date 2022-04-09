@@ -3,7 +3,7 @@
 <b>`SELECT` + `START`</b> = System information: Temperature, FW version, Payload, IP, Free HDD, Free RAM<br>
 &gt;&gt; _Press the buttons for few seconds to enable/disable persistent popup. You will hear 1 or 2 beeps._
 
-<b>`R2` + `CIRCLE`</b> = Show Game ID + version / Cancel copy / cancel fix game<br>
+<b>`R2` + `◯`</b> = Show Game ID + version / Cancel copy / cancel fix game<br>
 
 ```
 It also shows idps/idps + enable in-game screenshot on CFW + backup/restore act.dat on HEN
@@ -14,7 +14,7 @@ If /dev_bdvd is not mounted, the game in /app_home is displayed.
 <b>`L2` + `START`</b> = Play Disc (Launches the mounted game from XMB)<br>
 <b>`R2` + `START`</b> = Play /app_home/PS3_GAME/ (Launches apps or the mounted game from XMB)<br>
 
-<b>`SELECT` + `R2` + `CIRCLE`</b> = Quick install the next pkg file in /dev_hdd0/packages (install from XMB)<br>
+<b>`SELECT` + `R2` + `◯`</b> = Quick install the next pkg file in /dev_hdd0/packages (install from XMB)<br>
 
 
 <H2>Scan for Content</H2>
@@ -25,6 +25,8 @@ If /dev_bdvd is not mounted, the game in /app_home is displayed.
 
 Hold <b>`L2` + `R2`</b> when system starts to prevent content scanning on startup<br>
 &gt;&gt; _The combo also prevents auto-mount last game on startup (if the option is enabled)_
+
+<b>`L3` + `R3`</b> = Toggle FPS / Scan / Copy progress messages<br>
 
 <hr>
 List Games for Extended Content Profile <n></b> = 0, 1, 2, 3, 4:<br>
@@ -72,8 +74,8 @@ Pressing the combo after the video is loaded, the XMB will be displayed with the
 
 <H2>Mount</H2>
 
-Hold <b>`(X)`</b> when a game is mounting to force auto-play (if Auto-Play setting is disabled)<BR>
-Hold <b>`CIRCLE`</b> when a game is mounting to cancel auto-play (if Auto-Play setting is enabled)
+Hold <b>` ✖ `</b> when a game is mounting to force auto-play (if Auto-Play setting is disabled)<BR>
+Hold <b>`◯`</b> when a game is mounting to cancel auto-play (if Auto-Play setting is enabled)
 
 Hold <b>`L2`</b> button to cancel auto-play of the mounted game.
 
@@ -81,48 +83,48 @@ Hold <b>`R2`</b> when a game is mounting to use ps1_netemu / ps2_netemu / disabl
 Hold <b>`L2`</b> when a game is mounting to use ps1_emu / ps2_emu<br>
 Hold <b>`R1`</b> when a game is mounting to toggle emu / netemu
 
-<b>`SELECT` + `SQUARE`</b> = Toggle External Game Data<br>
+<b>`SELECT` + `▢`</b> = Toggle External Game Data<br>
 
 <b>`SELECT` + `R1`</b> = Mount next game in Last Game list<br>
 
 <b>`SELECT` + `L1`</b> = Mount previous game in Last Game list<br>
 
-<b>`SELECT` + `R2` + `SQUARE`</b> = Mount root of `/net0` as `/dev_bdvd`<br>
+<b>`SELECT` + `R2` + `▢`</b> = Mount root of `/net0` as `/dev_bdvd`<br>
 
-<b>`SELECT` + `L2` + `SQUARE`</b> = Mount root of `/net1` as `/dev_bdvd`<br>
+<b>`SELECT` + `L2` + `▢`</b> = Mount root of `/net1` as `/dev_bdvd`<br>
 
 
 <H2>Unmount</H2>
 
-<b>`SELECT` + `CIRCLE`</b> = Unmount the currently mounted ISO or folder<br>
+<b>`SELECT` + `◯`</b> = Unmount the currently mounted ISO or folder<br>
 ```
-When SELECT + O is used to unmount the current game, the folder /dev_hdd0/packages is automatically mapped to /app_home.
-This allows you to ★ Install All Package Files found that folder using `TRIANGLE` on Package Manager > Standard Location
+When SELECT + ◯ is used to unmount the current game, the folder /dev_hdd0/packages is automatically mapped to /app_home.
+This allows you to ★ Install All Package Files found that folder using △ on Package Manager > Standard Location
 
-Since wMM 1.47.25.2 several combos that use CIRCLE now use (X) on Japanese consoles. e.g. SELECT + (X)
+Since wMM 1.47.25.2 several combos that use ◯ now use (X) on Japanese consoles. e.g. SELECT + (X)
 ```
 
 Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on startup (if the option is enabled)
 
 <H2>PS3 Browser</H2>
 
-<b>`L2` + `R2` + `CIRCLE`</b> = Open File Manager<br>
+<b>`L2` + `R2` + `◯`</b> = Open File Manager<br>
 
 
-<b>`L2` + `R2` + `R1` + `CIRCLE`</b> = Open Games List `/index.ps3`<br>
+<b>`L2` + `R2` + `R1` + `◯`</b> = Open Games List `/index.ps3`<br>
 
-<b>`L2` + `R2` + `L1` + `CIRCLE`</b> = Open System Info `/cpursx.ps3`<br>
+<b>`L2` + `R2` + `L1` + `◯`</b> = Open System Info `/cpursx.ps3`<br>
 
-<b>`L2` + `R2` + `L1` + `R1` + `CIRCLE`</b> = Open Setup `/setup.ps3`<br>
+<b>`L2` + `R2` + `L1` + `R1` + `◯`</b> = Open Setup `/setup.ps3`<br>
 
 
 <H2>Quit & Restart</H2>
 
-<b>`L3` + `R2` + `CIRCLE`</b> = Restart console<br>
-<b>`L3` + `R1` + `CIRCLE`</b> = Restart console (vsh restart)<br>
+<b>`L3` + `R2` + `◯`</b> = Restart console<br>
+<b>`L3` + `R1` + `◯`</b> = Restart console (vsh restart)<br>
 
-<b>`L3` + `R2` + `(X)`</b> = Shutdown console<br>
-<b>`L3` + `R1` + `(X)`</b> = Shutdown console (turn off using vsh call)<br>
+<b>`L3` + `R2` + ` ✖ `</b> = Shutdown console<br>
+<b>`L3` + `R1` + ` ✖ `</b> = Shutdown console (turn off using vsh call)<br>
 
 
 <b>`L3` + `R3` + `R2`</b> = Unloads webMAN MOD (sets fan to PS2 mode if dynamic fan mode is selected)<br>
@@ -135,11 +137,11 @@ Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on st
 
 <H2>Stealth</H2>
 
-<b>`R2` + `TRIANGLE`</b> = Disable CFW syscalls. It also enables the screen Sign In To PSN on Network column<br>
+<b>`R2` + `△`</b> = Disable CFW syscalls. It also enables the screen Sign In To PSN on Network column<br>
 
-<b>`R2` + `CIRCLE`</b> = Show Name + Title ID / SYSTEM.CNF / Cancel copy / cancel fix game / show idps/psid + enable in-game screenshot<br>
+<b>`R2` + `◯`</b> = Show Name + Title ID / SYSTEM.CNF / Cancel copy / cancel fix game / show idps/psid + enable in-game screenshot<br>
 
-<b>`R2` + `SQUARE`</b> = Performs custom combo (default: Block online servers)<br>
+<b>`R2` + `▢`</b> = Performs custom combo (default: Block online servers)<br>
 
 
 <b>`L3` + `R3` + `R2`</b> = Unloads webMAN MOD (this combo is used also by PSN patch to enable PSN access)<br>
@@ -174,23 +176,25 @@ TIP: Some games allows capture using `PS` + `START` or press PrintScreen key on 
 
 <H2>Togglers</H2>
 
+<b>`L1` + `R1` + `△`</b> = Toggle between Full/Standard and Lite editions<br>
+
 <b>`SELECT` + `L2` + `R2`</b> = Switch PS2EMU<br>
 
-<b>`SELECT` + `L2` + `TRIANGLE`</b> = Toggle PS2CLASSIC flag file<br>
+<b>`SELECT` + `L2` + `△`</b> = Toggle PS2CLASSIC flag file<br>
 
 
-<b>`L3` + `L2` + `TRIANGLE`</b> = Toggle COBRA (webMAN will not load when system starts when Cobra is disabled)<br>
+<b>`L3` + `L2` + `△`</b> = Toggle COBRA (webMAN will not load when system starts when Cobra is disabled)<br>
 
-<b>`L3` + `L2` + `SQUARE`</b> = REBUG Mode Switcher (toggles VSH to Rebug mode)<br>
+<b>`L3` + `L2` + `▢`</b> = REBUG Mode Switcher (toggles VSH to Rebug mode)<br>
 
-<b>`L3` + `L2` + `CIRCLE`</b> = Normal Mode Switcher (toggles VSH to Normal mode)<br>
+<b>`L3` + `L2` + `◯`</b> = Normal Mode Switcher (toggles VSH to Normal mode)<br>
 
-<b>`L3` + `L2` + `(X)`</b> = DEBUG Menu Switcher (toggle `sysconf_plugin.sprx` between CEX/DEX)<br>
+<b>`L3` + `L2` + ` ✖ `</b> = DEBUG Menu Switcher (toggle `sysconf_plugin.sprx` between CEX/DEX)<br>
 
 
 <H2>Custom</H2>
 
-<b>`R2` + `SQUARE`</b> = Performs custom combo (default: Block online servers)<br>
+<b>`R2` + `▢`</b> = Performs custom combo (default: Block online servers)<br>
 
 Use `/combos.html` to select and edit the custom combo files using a slider GUI.
 
@@ -202,8 +206,11 @@ Supported custom combo file names:<br>
 /dev_hdd0/tmp/wm_combo/wm_custom_r2_triangle
 /dev_hdd0/tmp/wm_combo/wm_custom_r2_circle
 
+/dev_hdd0/tmp/wm_combo/wm_custom_l3_r3
 /dev_hdd0/tmp/wm_combo/wm_custom_l3_r3_l2
 /dev_hdd0/tmp/wm_combo/wm_custom_l3_r3_l2_r2
+
+/dev_hdd0/tmp/wm_combo/wm_custom_l1_r1_triangle
 
 /dev_hdd0/tmp/wm_combo/wm_custom_select_square
 /dev_hdd0/tmp/wm_combo/wm_custom_select_circle
