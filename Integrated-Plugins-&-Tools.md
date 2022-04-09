@@ -5,6 +5,7 @@
 - [RAWSECISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/rawseciso) : Proxy that handles the SCSI requests by Cobra to access the ISO images stored in exFAT/NTFS devices
 - [NETISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/netiso) : Proxy that handles the SCSI requests by Cobra to access content stored in the remote servers (ps3netsrv)
 - [Video REC plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/video_rec) : Standalone plugin that records video from games. When used, webMAN MOD is unloaded to free memory.
+- [VshFpsCounter](https://github.com/TheRouletteBoi/RouLetteVshMenu/tree/standalone-fps-counter-v2) : FPS counter + system info OSD overlay by @TheRouLetteBoi 
 
 # Addons Components
 - [Covers Pack for PS3 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg)
