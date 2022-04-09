@@ -5,7 +5,7 @@ webMAN MOD includes 4 editions of the plugin:
 * Lite Edition - Includes only the basic features. Uses a reduced memory footprint.
 * Non-Cobra Edition - Only supports game backups in folder format. Use the versions above if Mamba is used.
 
-In summary: Lite Edition has no DECR support, supports CEX/DEX 4.82 & later, no remote games, english, no debugger, no ps3mapi GUI, limited web commands, exFAT/NTFS games supported only through prepISO.
+In summary: Lite Edition has no DECR support, supports CEX/DEX 4.82 & later, no remote games, english, no debugger, no ps3mapi GUI, limited web commands, exFAT/NTFS games supported only through prepISO. The memory footprint of the Lite Edition is about 400KB smaller than Full / Standard edition.
 
 Since webMAN MOD 1.47.39 use `L1`+`R1`+`△` to switch between Full / Standard and Lite editions without reboot and free over 400KB of VSH memory when the features mentioned above are not used.
 
@@ -57,6 +57,7 @@ Custom editions with specific features added or removed can be built editing [fl
 * DECR_SUPPORT</tr>
 <tr><td valign="top">
 
+* TOGGLE EDITION
 * FIX_GAME
 * EXT_GDATA
 * COPY_PS3
@@ -77,8 +78,13 @@ Custom editions with specific features added or removed can be built editing [fl
 * PKG_HANDLER
 * NOBD_PATCH
 * PLAY_MUSIC
+* NET_SUPPORT
+* DEBUG_XREGISTRY
+* FPS_OVERLAY
+* MUTE_SND0
 <td valign="top">
 
+* TOGGLE EDITION
 * EXT_GDATA
 * REMOVE_SYSCALLS
 * AUTO_POWER_OFF
@@ -88,6 +94,7 @@ Custom editions with specific features added or removed can be built editing [fl
 * PKG_HANDLER
 <td valign="top">
 
+* TOGGLE EDITION
 * FIX_GAME
 * EXT_GDATA
 * COPY_PS3
@@ -107,6 +114,10 @@ Custom editions with specific features added or removed can be built editing [fl
 * PKG_LAUNCHER
 * PKG_HANDLER
 * EMBED_JS (Rebug)
+* NET_SUPPORT
+* DEBUG_XREGISTRY
+* FPS_OVERLAY
+* MUTE_SND0
 <td valign="top">
 
 * FIX_GAME
