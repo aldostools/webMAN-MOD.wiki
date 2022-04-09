@@ -5,6 +5,10 @@ webMAN MOD includes 4 editions of the plugin:
 * Lite Edition - Includes only the basic features. Uses a reduced memory footprint.
 * Non-Cobra Edition - Only supports game backups in folder format. Use the versions above if Mamba is used.
 
+In summary: Lite Edition has no DECR support, supports CEX/DEX 4.82 & later, no remote games, english, no debugger, no ps3mapi GUI, limited web commands, exFAT/NTFS games supported only through prepISO.
+
+Since webMAN MOD 1.47.39 use `L1`+`R1`+`△` to switch between Full / Standard and Lite editions without reboot and free over 400KB of VSH memory when the features mentioned above are not used.
+
 Custom editions with specific features added or removed can be built editing [flags.h](https://github.com/aldostools/webMAN-MOD/tree/master/flags)
 
 # Differences Between Editions
