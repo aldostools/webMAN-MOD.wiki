@@ -70,7 +70,7 @@ fbneo_libretro_ps3.SELF<br>
 neocd_libretro_ps3.SELF
 <td>Neo Geo (FinalBurn Neo)<br>
 NeoGeo & CPS Systems only</tr>
-<tr><td>/ROMS/NGP/<td>mednafen_ngp_libretro_ps3.SELF<td>Neogeo Pocket</tr>
+<tr><td>/ROMS/NGP/<br>/ROMS/NGPC/<td>mednafen_ngp_libretro_ps3.SELF<td>Neogeo Pocket</tr>
 <tr><td>/ROMS/MAME/<td>
 mame2003_libretro_ps3.SELF<br>
 mame2000_libretro_ps3.SELF<br>
@@ -132,11 +132,21 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/SCUMMVM/<td>scummvm_libretro_ps3.SELF<td>ScummVM</tr>
 <tr><td>/ROMS/THEODORE/<td>theodore_libretro_ps3.SELF<td>Thomson MO/TO (THEODORE)</tr>
 <tr><td>/ROMS/VECX/<td>vecx_libretro_ps3.SELF<td>Vectrex</tr>
-<tr><td>/ROMS/WSWAM/<td>mednafen_wswan_libretro_ps3.SELF<td>WonderSwan</tr>
-</table></tr>
+<tr><td>/ROMS/WSWAM/<br>/ROMS/WSWAMC/<td>mednafen_wswan_libretro_ps3.SELF<td>WonderSwan</tr>
+</table>
+
+Not real RetroArch cores, but the following folders are also scanned under ROMS section. These can be used to show extra PlayStation games in a separated list or to allow list large catalogs taking the advantage of the large memory allocation of this section.
+<table>
+<tr><th>PATH<th>REMARKS</tr>
+<tr><td>/ROMS/PSXISO/<td>PlayStation CUE/BIN images</tr>
+<tr><td>/ROMS/PS2ISO/<td>PlayStation 2 ISO images & PS2 Classics .BIN.ENC</tr>
+<tr><td>/ROMS/PS3ISO/<td>PlayStation 3 ISO images</tr>
+<tr><td>/ROMS/PSPISO/<td>PlayStation Portable ISO images</tr>
+</table>
 
 Cores formerly included in RetroArch but not supported on PS3:
 <table>
+<tr><th>PATH<th>EMULATOR (Libretro Core)<th>REMARKS</tr>
 <tr><td>/ROMS/BK/<td>bk_libretro_ps3.SELF<td>Elektronika - BK-0010/BK-0011(M)</tr>
 <tr><td>/ROMS/BOMBER/<br>/ROMS/MRBOOM/<td>mrboom_libretro_ps3.SELF<td>Bomberman (Mr.Boom)</tr>
 <tr><td>/ROMS/ECWOLF/<td>ecwolf_libretro_ps3.SELF<td>Wolfenstein 3D (ECWolf)</tr>
@@ -150,7 +160,7 @@ Cores formerly included in RetroArch but not supported on PS3:
 <tr><td>/ROMS/TGBDUAL/<td>tgbdual_libretro_ps3.SELF<td>Nintendo Gameboy (TGBDUAL)</tr>
 <tr><td>/ROMS/UZEM/<td>uzem_libretro_ps3.SELF<td>Uzebox (Uzem)</tr>
 <tr><td>/ROMS/X1/<td>x1_libretro_ps3.SELF<td>Sharp X1 (X Millennium)</tr>
-</table></tr>
+</table>
 
 The ROMS folder names listed on XMB are obtained from `/dev_hdd0/tmp/wm_lang/LANG_ROMS.TXT`
 
