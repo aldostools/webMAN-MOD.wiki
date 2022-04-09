@@ -91,9 +91,9 @@ mame078_libretro_ps3.SELF
 <tr><td>/ROMS/SGX/<td>mednafen_supergrafx_libretro_ps3.SELF<br>mednafen_pce_libretro_ps3.SELF<td>NEC PC Engine SuperGrafx</tr>
 <tr><td>/ROMS/ATARI/<td>stella_libretro_ps3.SELF<td>Atari 2600</tr>
 <tr><td>/ROMS/STELLA/<td>stella2014_libretro_ps3.SELF<td>Atari 2600 (Stella 2014)</tr>
-<tr><td>/ROMS/ATARI800/<td>atari800_libretro_ps3.SELF<td>Atari 5200</tr>
 <tr><td>/ROMS/ATARI2600/<td>stella_libretro_ps3.SELF<br>stella2014_libretro_ps3.SELF<td>Atari 2600</tr>
-<tr><td>/ROMS/ATARI5200/<td>a5200_libretro_ps3<td>Atari 5200</tr>
+<tr><td>/ROMS/ATARI800/<td>atari800_libretro_ps3.SELF<br>a5200_libretro_ps3<td>Atari 5200</tr>
+<tr><td>/ROMS/ATARI5200/<td>a5200_libretro_ps3<br>atari800_libretro_ps3.SELF<td>Atari 5200</tr>
 <tr><td>/ROMS/ATARI7800/<td>prosystem_libretro_ps3.SELF<td>Atari 7800</tr>
 <tr><td>/ROMS/HATARI/<td>hatari_libretro_ps3.SELF<td>Atari ST (HATARI)</tr>
 <tr><td>/ROMS/LYNX/<td>mednafen_lynx_libretro_ps3.SELF<td>Atari Lynx</tr>
