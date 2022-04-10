@@ -614,7 +614,7 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/nobd.ps3?enable</b> - Patch noBD<br>
 <b>/nobd.ps3?disable</b> - Restore normal BD<br>
 
-## Misc
+## Notifications & system info
 <b>/popup.ps3</b> - display systeminfo. ( same as `SELECT` + `START` )<br>
 <b>/popup.ps3/&lt;text></b> - display popup message<br>
 <b>/popup.ps3?&lt;msg>&snd=&lt;id></b> - show message with play sound alert (id=0-9)<br>
@@ -625,10 +625,45 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/popup.ps3*&lt;text></b> - display popup message at the bottom of the screen<br>
 Button icons: ~0 = Circle, ~1 = Cross, ~2 = Square, ~3 = Triangle, ~> = Select, ~? = Start, ~: = L3, ~= = R3, ~B = PS<br>
 
+<b>/popup.ps3@&lt;text></b> - display a message using VshFpsCounter plugin by @TheRouletteBoi<br>
+This command refreshes the text persistently every 3 seconds. Use the @info tag to monitor system information.<br>
+<details>
+<summary>List of available @info tags</summary>
+<table>
+<tr><th>Tag name<th>Description</th></tr>
+<tr><td>@info<td>display free disk space on /dev_hdd0</tr>
+<tr><td>@info1<td>display free disk space on /dev_usb000</tr>
+<tr><td>@info2<td>display free disk space on /dev_usb001</tr>
+<tr><td>@info3<td>display free disk space on /dev_usb002</tr>
+<tr><td>@info4<td>display free disk space on /dev_usb003</tr>
+<tr><td>@info5<td>display free disk space on /dev_ntfs0:</tr>
+<tr><td>@info6<td>Free memory</tr>
+<tr><td>@info7<td>Memory usage</tr>
+<tr><td>@info6<td>Free memory</tr>
+<tr><td>@info8<td>Syscall status</tr>
+<tr><td>@info9<td>CPU & RSX Temperature information + % fan speed</tr>
+<tr><td>@info10<td>Fan Mode</tr>
+<tr><td>@info11<td>Startup time</tr>
+<tr><td>@info12<td>Play time</tr>
+<tr><td>@info13<td>Runtime time + total boot cycles</tr>
+<tr><td>@info14<td>Current date & time</tr>
+<tr><td>@info15<td>Game ID + Title (ingame only)</tr>
+<tr><td>@info16<td>Process ID</tr>
+<tr><td>@info17<td>PSID</tr>
+<tr><td>@info18<td>IDPS LV2</tr>
+<tr><td>@info19<td>IDPS EID0</tr>
+<tr><td>@info20<td>Firmware Version + Payload</tr>
+<tr><td>@info21<td>Mac Address</tr>
+<tr><td>@info22<td>IP Address</tr>
+<tr><td>@info23<td>User home directory</tr>
+</table>
+</details>
+
 <b>/notify.ps3mapi</b> - show an on-screen notification<br>
 
 <b>/chat.ps3</b> - chat in local network (this feature is not longer available on distributed binaries)<br>
 
+## Misc
 <b>/admin.ps3?</b> - show 'admin mode' status<br>
 <b>/admin.ps3?disabled</b> - switches to 'user mode' (blocks ftp server and some functions are limited)<br>
 <b>/admin.ps3?enabled&pwd=&lt;password></b> - switches to 'admin mode' (if password is correct)<br>
