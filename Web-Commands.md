@@ -157,9 +157,10 @@ Use ?cover=&lt;mode> as the last parameter if other parameters are used.
 
 <b>/shutdown.ps3</b> - shutdown the PS3 console<br>
 
-<b>/quit.ps3</b> - unload webMAN MOD and set ps2 fan control mode (fixed fan speed set in setup.ps3)<br>
-<b>/quit.ps3?0</b> - unload webMAN MOD and restore syscon fan control mode<br>
-<b>/quit.ps3?1</b> - unload webMAN MOD and sets fan control to ps2 mode (manual speed)<br>
+<b>/quit.ps3</b> - unloads webMAN MOD and sets ps2 fan control mode (fixed fan speed set in setup.ps3)<br>
+<b>/quit.ps3?0</b> - unloads webMAN MOD and restores syscon fan control mode<br>
+<b>/quit.ps3?1</b> - unloads webMAN MOD and sets fan control to ps2 mode (manual speed)<br>
+<b>/quit.ps3/&lt;prx-path></b> - unloads webMAN MOD and loads another VSH plugin<br>
 
 ## Temperature Monitoring
 
@@ -659,7 +660,7 @@ This command refreshes the text persistently every 3 seconds. Use the `@info` ta
 <tr><td>@info23<td>User home directory</tr>
 </table>
 
-Tags with ids from 100-124 returns the same information without label prefixs<br>
+Tags with ids from 100-124 returns the same information without a label prefix<br>
 </details>
 </ul>
 <b>/notify.ps3mapi</b> - show an on-screen notification<br>
