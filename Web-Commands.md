@@ -658,6 +658,8 @@ This command refreshes the text persistently every 3 seconds. Use the `@info` ta
 <tr><td>@info22<td>IP Address</tr>
 <tr><td>@info23<td>User home directory</tr>
 </table>
+
+Tags with ids from 100-124 returns the same information without label prefixs<br>
 </details>
 </ul>
 <b>/notify.ps3mapi</b> - show an on-screen notification<br>
