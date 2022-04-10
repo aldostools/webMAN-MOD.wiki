@@ -625,10 +625,11 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/popup.ps3*&lt;text></b> - display popup message at the bottom of the screen<br>
 Button icons: ~0 = Circle, ~1 = Cross, ~2 = Square, ~3 = Triangle, ~> = Select, ~? = Start, ~: = L3, ~= = R3, ~B = PS<br>
 
-<b>/popup.ps3@&lt;text></b> - display a message using VshFpsCounter plugin by @TheRouletteBoi<br>
-This command refreshes the text persistently every 3 seconds. Use the @info tag to monitor system information.<br>
+<b>/popup.ps3@&lt;text></b> - display a message using VshFpsCounter plugin<br>
+This command refreshes the text persistently every 3 seconds. Use the `@info` tag to monitor system information.<br>
+<ul>
 <details>
-<summary>List of available @info tags</summary>
+<summary>List of available <b>@info</b> tags</summary>
 <table>
 <tr><th>Tag name<th>Description</th></tr>
 <tr><td>@info<td>display free disk space on /dev_hdd0</tr>
@@ -658,7 +659,7 @@ This command refreshes the text persistently every 3 seconds. Use the @info tag 
 <tr><td>@info23<td>User home directory</tr>
 </table>
 </details>
-
+</ul>
 <b>/notify.ps3mapi</b> - show an on-screen notification<br>
 
 <b>/chat.ps3</b> - chat in local network (this feature is not longer available on distributed binaries)<br>
