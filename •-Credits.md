@@ -10,7 +10,7 @@
 - Mysis, who wrote some useful libs and did the reverse engineering of [VSH Exports functions](https://www.psdevwiki.com/ps3/VSH_Exports)
 - [3141card](https://3141card.jimdofree.com) for unlock HDD, vsh stub-libs + header RE and for VSH Menu POC & [Littlebalup](https://github.com/Littlebalup) for his enhancement/new features
 - [jjolano](https://github.com/jjolano) (John Olano) for [OpenFTP server](https://github.com/jjolano/openps3ftp-v1)
-- @OsirizX for PS3XPAD and the source code needed for gamepad emulation & PS3MAPI modifications
+- [OsirizX](https://github.com/OsirizX) for PS3XPAD and the source code needed for gamepad emulation & PS3MAPI modifications
 - Berion & Brunolee for the graphics & icons
 - [bucanero](https://github.com/bucanero) port of libraries for zip, rar, 7-zip, bz2, tgz, tar
 - [lmirel](https://github.com/lmirel) port of libraries for exFAT
