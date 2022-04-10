@@ -22,6 +22,7 @@
 - New icons created by Berion & Brunolee
 - VSH Menu integration (hold `SELECT` to show the menu)
 - sLaunch GUI integration (hold `START` or `R2` + `L2` on XMB to show the game menu GUI)
+- FPS Counter integration (hold `L3`+`R3` to toggle the plugin)
 - Coverflow web-GUI (`/games.ps3`) provides a mobile/desktop friendly GUI for fast selection of games.
 - Grid web-GUI (`/index.ps3`) display games with resizable icons and content can be filtered by type/device/name
 - web-GUI for Temperature monitoring: `/cpursx.ps3`, `/cpursx.html` & `/tempc.html` or `/tempf.html` (gauges)
@@ -51,6 +52,7 @@
 - Support for list & launch NPDRM games stored /dev_hdd0/game or GAMEI folder on USB FAT32 & NET host, in addition to ISOs and JB folders
 - Support for exclude games by file name & Title ID using wm_ignore.txt
 - Display notifications with custom icons & sound
+- Monitor system information through FPS Counter notification overlay or popups using the /popup.ps3@info tags
 
 ### Extended mount of game
 - Automatic launch of game when mounted from XMB keeping pressed the X button
@@ -139,6 +141,7 @@
 - System update redirected to /dev_hdd0/ps3-updatelist.txt using internal proxy (allows to bypass FW version check on PSN login)
 
 ### Memory & debugging
+- Use `L1`+`R1`+`△` to switch between Full/Standard and Lite editions to get a balance between memory usage & features
 - All LV2 peek/pokes are done through syscalls 8/9 (CFW only) - syscalls 6/7 used only by PS3HEN
 - Web Debugger (remote peek/poke/find bytes, dump lv1 & lv2 memory)
 - PS3MAPI web GUI debuger (process view, memory browse/change, attach/unload plugins to the process, syscall managament)
@@ -149,7 +152,7 @@
 - Patch LV1, LV2, process memory or in binary files. Can be chained with search for text or binary strings and patterns.
 - Dump full RAM, LV1, LV2, VSH, RSX or a process memory range.
 - Support for remote view & update XRegistry settings
-- Remote syscalls
+- Remote syscalls calls
 
 ### Screen & video capture
 - Capture XMB screen in BMP format
