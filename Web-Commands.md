@@ -74,9 +74,9 @@ wait <1-9 secs>
 wait <path> - wait for path. e.g. wait until file USB drive is mounted
 lwait <path> - long wait
 logfile <path> - Sets the file name for the log file
-log <text> - Writes a text to the log file
+log <text> - Writes a text to the log file (use with @info tag)
 popup <text>
-beep1 / beep2 / beep3
+beep1 / beep2 / beep3 / beep4 / ... / beep9
 mute coldboot - mutes the cold boot sound
 ```
 
@@ -188,7 +188,7 @@ Use ?cover=&lt;mode> as the last parameter if other parameters are used.
 <b>/mount_ps3/&lt;path></b> - mount path or ISO as /dev_bdvd and close response page (mount from XMB)<br>
 *mount_ps3 also bypasses the check that prevents the mounting files in-game<br>
 
-Hold `(X)` to force auto-play the game mounted from XMB / Hold `CIRCLE` to cancel auto-play<br>
+Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel auto-play<br>
 
 <b>/mount.ps3?&lt;text></b> - search game by text & mount it if only 1 match is found<br>
 <b>/mount.ps3?&lt;path>?&lt;text> </b> - search game by path and name & mount it if only 1 match is found<br>
@@ -421,7 +421,7 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 <b>/sysbgm.ps3?0</b> - disable in-game background music<br>
 <b>/sysbgm.ps3?status</b> - show in-game background music status<br>
 
-<b>/xmb.ps3$ingame_screenshot</b> - enable ingame screenshot (same as `R2`+`O`)<br>
+<b>/xmb.ps3$ingame_screenshot</b> - enable ingame screenshot (same as `R2`+`◯`)<br>
 
 <b>/xmb.ps3$music</b> - macro to start play music on XMB<br>
 <b>/xmb.ps3$video</b> - macro to start play video on XMB (All videos group must be selected)<br>
@@ -525,7 +525,7 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 ```
 <#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.
 
-Use `L2`+`L3`+`R3` to set these visualizers or any movie as XMB background / dynamic theme.
+Use L2+L3+ R3 to set these visualizers or any movie as XMB background / dynamic theme.
 ```
 
 ## Debug
@@ -699,10 +699,10 @@ This command refreshes the text persistently every 3 seconds. Use the `@info` ta
 
 Example: `/pad.ps3?down_l1_l2_r1_r2_l3_hold`  &lt;= Use this QA combo on Network Setting<br>
 
-<b>/pad.ps3?cross=enter</b> - Sets `X` as enter, `O` as cancel  (PS3 is rebooted)<br>
-<b>/pad.ps3?cross=swap</b> - Swaps the behavior of `X` and `O` (PS3 is rebooted)<br>
-<b>/pad.ps3?circle=enter</b> - Sets `O` as enter, `X` as cancel  (PS3 is rebooted)<br>
-<b>/pad.ps3?circle=swap</b> - Swaps the behavior of `X` and `O` (PS3 is rebooted)<br>
+<b>/pad.ps3?cross=enter</b> - Sets `✖` as enter, `◯` as cancel  (PS3 is rebooted)<br>
+<b>/pad.ps3?cross=swap</b> - Swaps the behavior of `✖` and `◯` (PS3 is rebooted)<br>
+<b>/pad.ps3?circle=enter</b> - Sets `◯` as enter, `✖` as cancel  (PS3 is rebooted)<br>
+<b>/pad.ps3?circle=swap</b> - Swaps the behavior of `✖` and `◯` (PS3 is rebooted)<br>
 
 <b>/combo.ps3?&lt;button></b> - simulate press buttons without produce the pad event (used to call combos)<br>
 ```
