@@ -61,20 +61,20 @@ Requirements for GNU/Linux:
 
 # Troubleshooting
 
-The first thing is that you should try when a bug is found in webMAN MOD is update to the latest build using the online updater in `webMAN Games` > `webMAN Setup` > `Update webMAN MOD` > `Install`
+The first thing that you always should try when a bug is found in webMAN MOD is **update to the latest build** using the online updater in `webMAN Games` > `webMAN Setup` > `Update webMAN MOD` > `Install`
 
 If that doesn't fix the issue, then go to the [webMAN MOD releases](https://github.com/aldostools/webMAN-MOD/releases)
-Download one or 2 previous versions (e.g. .38, .37, .34, etc.) just in case the latest build has some issues.
+Download one or 2 previous versions (e.g. .38, .37, .34, etc.) just in case the latest build has some issues. It is recommended to uninstall the current version before installing a previous build.
 
-NOTE: The latest builds are constantly updated every time a new commit is published. It's recommended to update only if you need a new feature or have issues.
+NOTE: The latest builds are constantly updated every time a new commit is published. It's recommended to update only if you need a new feature or have issues with your current build.
 
 If the issue is still present in the previous builds, the issue could be caused by other elements:<br>
 1- It could be a bad configuration or corrupted. Try deleting `/dev_hdd0/tmp/wm_config.bin` and configure it again in `/setup.ps3`<br>
 2- Other plugins or mods could be preventing the proper operation of webMAN MOD<br>
 Remove any other plugins from `/dev_hdd0/boot_plugins.txt` and test again without them loaded.<br>
 3- Mods to the system files done by users or homebrews often cause issues (a fresh FW update is usually suggested)<br>
-4- Some issues could be related with external devices (disk, enclosure, cable, network, power, etc) or internal failures. Test moving the games to the internal disk or try replacing the external devices.<br>
-
+4- Some issues could be related with external devices (disk, USB enclosure, cable, network, power, etc) or internal failures. Test moving the games to the internal disk or try replacing the external devices.<br>
+5- Ask for help in [PSX-PLACE forums](https://www.psx-place.com/forums) or open an issue reporting the bug. Include details about your current settings, game path and operating environment (HEN / CFW, CEX / DEX, FW version, PS3 model).
 
 # Donations
 
