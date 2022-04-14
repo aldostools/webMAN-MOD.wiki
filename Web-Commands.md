@@ -621,10 +621,11 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/popup.ps3?&lt;msg>&snd=&lt;id></b> - show message with play sound alert (id=0-9)<br>
 <b>/popup.ps3?&lt;msg>&icon=&lt;id></b> - show message with RCO icon (id=0-50)<br>
 <b>/popup.ps3?&lt;msg>&icon=&lt;0-50>&snd=&lt;0-9></b> - show message with RCO icon & sound<br>
-<b>/popup.ps3?&lt;msg>&icon=&lt;rsc_icon> (e.g. /popup.ps3?Hello&icon=item_tex_cam_facebook)<br>
-<b>/popup.ps3?&lt;msg>&icon=&lt;rsc_icon>&rco=&lt;plugin_name> (e.g. /popup.ps3?Hello&icon=item_tex_NewAvc&rco=explore_plugin)<br>
+<b>/popup.ps3?&lt;msg>&icon=&lt;rsc_icon></b> (e.g. /popup.ps3?Hello&icon=item_tex_cam_facebook)<br>
+<b>/popup.ps3?&lt;msg>&icon=&lt;rsc_icon>&rco=&lt;plugin_name></b> (e.g. /popup.ps3?Hello&icon=item_tex_NewAvc&rco=explore_plugin)<br>
 <b>/popup.ps3*&lt;text></b> - display popup message at the bottom of the screen<br>
 Button icons: ~0 = Circle, ~1 = Cross, ~2 = Square, ~3 = Triangle, ~> = Select, ~? = Start, ~: = L3, ~= = R3, ~B = PS<br>
+<b>/popup.ps3=&lt;text></b> - Returns text in raw mode (e.g. /popup.ps3=&lt;H1 style=color:red>Hello)<br>
 
 <b>/popup.ps3@&lt;text></b> - display a message using VshFpsCounter plugin<br>
 This command refreshes the text persistently every 3 seconds. Use the `@info` tag to monitor system information.<br>
