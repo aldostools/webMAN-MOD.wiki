@@ -1,5 +1,20 @@
 Plugin Memory Usage allocated during scanning of XML (grouped content):
 
+=> This is the memory allocated to each group when 3072KB [MC] is selected:
+* <b>PSX = 512KB</b> or 768KB if MAX PSX+ is selected (approx. +800 games)
+* <b>PSP = 256KB</b> or 768KB if MAX PSP+ is selected (approx. +400 games)
+* <b>PS2 = 384KB</b> or 768KB if MAX PS2+ is selected (approx. +600 games)
+* <b>BLU = 512KB</b> or 768KB if MAX BLU+ is selected (approx. +800 items)
+* <b>PS3 = 1408KB</b> or the remaining memory to complete 3072KB (3MB) (approx. +1200 games)
+
+<b>ROMS</b> group allocates the same memory allocated for PS3 for each emulator directory.<br>
+
+The extended memory is used during ftp file transfers, scanning of content & listing of files.
+
+Uncheck the unused groups in /setup.ps3 to allocate more PS3/ROMS memory.
+
+<ul><details>
+<summary>Memory usage when 3072KB [MC] option is disabled.</summary>
 <table>
 <tr><td>Mem. Profile<td>PS3<td>PSX<td>PSP*<td>PS2<td>BLU**<td>Total Alloc<td>FTP</tr>
 <tr><td>MIN<td>128K<td>32K<td>32K<td>64K<td>64K<td>256K<td>128K</tr>
@@ -12,24 +27,13 @@ Plugin Memory Usage allocated during scanning of XML (grouped content):
 <tr><td>Max BLU+<td>368K<td>64K<td>64K<td>64K<td>720K<td>1280K<td>128K</tr>
 <tr><td>Max PSP+<td>368K<td>64K<td>720K<td>64K<td>64K<td>1280K<td>128K</tr>
 </table>
-* If ROMS group is enabled, the memory allocated for PSP is shared with the ROMS group (50%).<br>
-** The Bluray group lists content for DVDISO, BDISO and BDFILE (this include pkg & videos stored in ntfs)
+* The Bluray group lists content for DVDISO, BDISO and BDFILE (this include pkg & videos stored in ntfs)
 
 Each 64K allows the listing of *approximately* 100 games.
 
 <b>IMPORTANT:</b> Use ``3072KB [MC]`` option to extend the memory up to 3MB using memory from a VSH memory container<br>
-TIP: The container ``4 - bg`` is recommended.
-
-=> This is the memory allocated to each group when [MC] is selected:
-* <b>PSX = 384KB</b> or 768KB if MAX PSX+ is selected
-* <b>PSP = 128KB</b> or 768KB if MAX PSP+ is selected
-* <b>PS2 = 256KB</b> or 768KB if MAX PS2+ is selected
-* <b>BLU = 512KB</b> or 768KB if MAX BLU+ is selected;
-* <b>PS3 = 1792KB</b> or the remaining memory to complete 3072KB (3MB)
-
-<b>ROMS</b> group allocates the same memory allocated for PS3 for each emulator directory.<br>
-
-The extended memory is used during ftp file transfers, scanning of content & listing of files.
+TIP: The container ``4 - bg`` is recommended (this is the default setting since build 1.47.39).
+</details></ul>
 
 ## How to change the Plugin Memory Usage
 
