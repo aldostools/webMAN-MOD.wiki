@@ -130,9 +130,11 @@ Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on st
 
 
 <b>`R2` + `L3` + `R3`</b> = Unloads webMAN MOD (sets fan to PS2 mode if dynamic fan mode is selected)<br>
-<detail><summary>How to force unload wMM from memory to free resources</summary>
-Create `/dev_hdd0/tmp/wm_unload` to force unload wMM from memory. It causes an exception that may freeze some consoles.
-</detail>
+<ul><details>
+<summary>How to force unload wMM from memory to free resources</summary>
+Create <b>/dev_hdd0/tmp/wm_unload</b> to force unload wMM from memory.<br>
+It causes a LV2 kernel interrupt(exception) that may freeze some consoles.
+</details></ul>
 
 <b>`SELECT` + `L3` + `L2` + `R2`</b> = FAIL SAFE (deletes `/dev_hdd0/boot_plugins.txt` & reboot)<br>
 
