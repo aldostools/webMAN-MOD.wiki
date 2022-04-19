@@ -121,7 +121,7 @@ Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /
 <b>/games.ps3</b> - list games in the slider (mobile GUI)<br>
 <b>/games.ps3?&lt;text></b> - list games containing the text<br>
 <b>/games.ps3?&lt;path></b> - list games stored on the path (e.g. /dev_hdd0/GAMES)<br>
-<b>/games.ps3?usr=&lt;n></b> - list games for extended content profile &lt;n> = 0, 1, 2, 3, 4<br>
+<b>/games.ps3?usr=&lt;n></b> - list games for extended content profile &lt;n> = 0, 1, 2, 3, 4, 5<br>
 
 <b>/sman.ps3</b> - Show web interface using sMAN's GUI<br>
 
@@ -368,16 +368,16 @@ Note: <path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are n
 IMPORTANT: if the file contains too many special characters, the file could be truncated. A .bak file is created on save.<br>
 
 <b>/hexview.ps3/&lt;file-path></b> - view file in binary format (hex viewer)<br>
-<b>/hexview.ps3/&lt;file-path>&offset=&lt;offset></b> - view file starting from offset<br>
-<b>/hexview.ps3/&lt;file-path>&offset=&lt;offset>&data=&lt;new-value></b> - write bytes & view file in hex format<br>
-<b>/hexview.ps3/&lt;file-path>&offset=&lt;offset>&find=&lt;value></b> - find value in file starting from offset<br>
+<b>/hexview.ps3/&lt;file-path>&offset=</b>&lt;offset> - view file starting from offset<br>
+<b>/hexview.ps3/&lt;file-path>&offset=</b>&lt;offset><b>&data=</b>&lt;new-value> - write bytes & view file in hex format<br>
+<b>/hexview.ps3/&lt;file-path>&offset=</b>&lt;offset><b>&find=</b>&lt;value> - find value in file starting from offset<br>
 
-<b>/write.ps3/&lt;path>&t=&lt;text> creates a text file, use | (pipe character) for line break<br>
-<b>/write_ps3/&lt;path>&t=&lt;text> adds text to file or create a new one, use | (pipe character) for line break<br>
-<b>/write.ps3/&lt;path>&t=&lt;text>&line=&lt;num> overwrite specific line in a text file, use | (pipe character) for line break<br>
-<b>/write_ps3/&lt;path>&t=&lt;text>&line=&lt;num> insert line(s) to text file in a line position, use | (pipe character) for line break<br>
-<b>/write.ps3/&lt;path>&t=&lt;text>&find=&lt;code> insert &lt;text> before &lt;code> if &lt;text> is not found<br>
-<b>/write.ps3/&lt;path>&t=&lt;hex>&pos=&lt;offset> patch a file with binary data (you must know the offsets)<br>
+<b>/write.ps3/&lt;path>&t=</b>&lt;text> - creates a text file, use | (pipe character) for line break<br>
+<b>/write_ps3/&lt;path>&t=</b>&lt;text> - adds text to file or create a new one, use | (pipe character) for line break<br>
+<b>/write.ps3/&lt;path>&t=</b>&lt;text><b>&line=</b>&lt;num> - overwrite specific line in a text file, use | (pipe character) for line break<br>
+<b>/write_ps3/&lt;path>&t=</b>&lt;text><b>&line=</b>&lt;num> - insert line(s) to text file in a line position, use | (pipe character) for line break<br>
+<b>/write.ps3/&lt;path>&t=</b>&lt;text><b>&find=</b>&lt;code> - insert &lt;text> before &lt;code> if &lt;text> is not found<br>
+<b>/write.ps3/&lt;path>&t=</b>&lt;hex><b>&pos=</b>&lt;offset> - patch a file with binary data (you must know the offsets)<br>
 
 <b>/dozip.ps3/&lt;folder-path></b> - creates a zip file of a folder<br>
 <b>/dozip.ps3/&lt;folder-path>&to=&lt;folder-path></b> - creates a zip file of a folder in a specific path<br>
@@ -528,7 +528,7 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 ```
 <#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.
 
-Use L2+L3+ R3 to set these visualizers or any movie as XMB background / dynamic theme.
+TIP: Use L2+L3+R3 to set these visualizers or any movie as XMB background / dynamic theme.
 ```
 
 ## Debug
