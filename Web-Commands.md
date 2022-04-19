@@ -157,10 +157,11 @@ Use ?cover=&lt;mode> as the last parameter if other parameters are used.
 
 <b>/shutdown.ps3</b> - shutdown the PS3 console<br>
 
-<b>/quit.ps3</b> - unloads webMAN MOD and sets ps2 fan control mode (fixed fan speed set in setup.ps3)<br>
-<b>/quit.ps3?0</b> - unloads webMAN MOD and restores syscon fan control mode<br>
-<b>/quit.ps3?1</b> - unloads webMAN MOD and sets fan control to ps2 mode (manual speed)<br>
+<b>/quit.ps3</b> - Stops webMAN MOD and sets ps2 fan control mode (fixed fan speed set in setup.ps3)<br>
+<b>/quit.ps3?0</b> - Stops webMAN MOD and restores syscon fan control mode<br>
+<b>/quit.ps3?1</b> - Stops webMAN MOD and sets fan control to ps2 mode (manual speed)<br>
 <b>/quit.ps3/&lt;prx-path></b> - unloads webMAN MOD and loads another VSH plugin<br>
+<b>/quit.ps3?unload</b> - Stops webMAN MOD and force unload it from memory (may freeze some consoles)<br>
 
 ## Temperature Monitoring
 
@@ -475,6 +476,7 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 <b>/xmb.ps3$screenshot?show</b> - shows the captured XMB screen<br>
 <b>/xmb.ps3$screenshot?show?fast</b> - same as above, but image size is 25% smaller & lower quality<br>
 
+## XMB Customization / Randomizers
 <b>/coldboot.ps3?&lt;#></b> - map /dev_hdd0/tmp/coldboot/&lt;#>.ac3 to coldboot sound in dev_flash<br>
 <b>/coldboot.ps3?random</b> - set to use random coldboot sound (ac3)<br>
 <b>/coldboot.ps3?disable</b> - disable remap & use coldboot_*.ac3 in /dev_flash<br>
@@ -539,23 +541,25 @@ Use L2+L3+ R3 to set these visualizers or any movie as XMB background / dynamic 
 <b>/getmem.ps3mapi</b> - get value to process memory<br>
 
 <b>/getmem.ps3mapi?proc=&lt;id></b> - view process<br>
-<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;address>&len=&lt;length><br>
-<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&len=&lt;length>&dump=&lt;size></b> - dump process<br>
-<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&find=&lt;text></b> - search process (hex-code is used if first character is a digit)<br>
-<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&find=&lt;mask></b> - use * as wildcard character<br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=</b>&lt;address><b>&len=</b>&lt;length><br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=</b>&lt;start-address><b>&len=</b>&lt;length><b>&dump=</b>&lt;size> - dump process<br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=</b>&lt;start-address><b>&find=</b>&lt;text> - search process (hex-code is used if first character is a digit)<br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=</b>&lt;start-address><b>&find=</b>&lt;mask> - use * as wildcard character<br>
 Include &exact if searching text containing asterisks or use hex-code<br>
-<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&find=&lt;hex-code><br>
-<b>/getmem.ps3mapi?proc=&lt;id>&addr=&lt;start-address>&step=&lt;n>&find=&lt;text><br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=</b>&lt;start-address><b>&find=</b>&lt;hex-code><br>
+<b>/getmem.ps3mapi?proc=&lt;id>&addr=</b>&lt;start-address><b>&step=</b>&lt;n><b>&find=</b>&lt;text><br>
 include &stop=&lt;address> if need to search a specific memory range. The default search step is 4.<br>
 
 <b>/setmem.ps3mapi?proc=&lt;id>&addr=&lt;patch-address>&val=&lt;hex-code></b> - patch process<br>
-TIP1: Use proc=1 for LV1 or proc=2 for LV2 memory address. If omitted it uses the current process id<br>
-TIP2: /patch.ps3 is an alias of /setmem.ps3 or /getmem.ps3<br>
-TIP3: Chain find= and val= to apply patches in variable memory locations. Wildcards are allowed in find.<br>
+<ul><details><summary>Tips using /getmem.ps3, /setmem.ps3 & /patch.ps3</summary>
+* TIP1: Use proc=1 for LV1, proc=2 for LV2 memory address, proc=3 for flash storage. If omitted it uses the current process id<br>
+* TIP2: /patch.ps3 is an alias of <b>/setmem.ps3</b> or <b>/getmem.ps3</b><br>
+* TIP3: Chain find= and val= to apply patches in variable memory locations. Wildcards are allowed in find.<br>
+<br>
 Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in XMB File Explorer):<br>
-```
-/patch.ps3?addr=19A8000&stop=19D0000&find=fs_path&rep=2&offset=16&val=2E4A5047000000002E706E67000000002E676966000000002E626D70000000002E67696D000000002E504E4700
-```
+<br>
+<b>/patch.ps3?</b>addr=19A8000&stop=19D0000&find=fs_path&rep=2&offset=16&val=2E4A5047000000002E706E67000000002E676966000000002E626D70000000002E67696D000000002E504E4700
+</details></ul>
 
 <b>/vshplugin.ps3mapi</b> - list, load & unload vsh plugins from memory<br>
 <b>/vshplugin.ps3mapi?s=0</b> - save currently loaded vsh plugins to boot_plugins.txt<br>
@@ -668,34 +672,7 @@ Tags with ids from 100-124 returns the same information without a label prefix<b
 
 <b>/chat.ps3</b> - chat in local network (this feature is not longer available on distributed binaries)<br>
 
-## Misc
-<b>/admin.ps3?</b> - show 'admin mode' status<br>
-<b>/admin.ps3?disabled</b> - switches to 'user mode' (blocks ftp server and some functions are limited)<br>
-<b>/admin.ps3?enabled&pwd=&lt;password></b> - switches to 'admin mode' (if password is correct)<br>
-
-<b>/wait.ps3?&lt;secs></b> - wait n seconds. Can be used in a multi-commands request.<br>
-<b>/wait.ps3/&lt;path></b> - wait for a path or file. Maximum wait is 60 seconds.<br>
-
-<b>/cpursx_ps3</b> - show cpu/rsx temperature only<br>
-
-<b>/minver.ps3</b> - show minimum firmware version you can downgrade<br>
-
-<b>/rebuild.ps3</b> - rebuild database<br>
-<b>/recovery.ps3</b> - enter into pseudo recovery mode (only works on NOR-FLASH PS3 consoles)<br>
-
-<b>/xmb.ps3$toggle_rebug_mode</b> - select REBUG Mode Debug XMB<br>
-<b>/xmb.ps3$toggle_normal_mode</b> - select Normal Mode (CEX vsh.self)<br>
-<b>/xmb.ps3$toggle_debug_menu</b> - toggle between DEX Debug Menu and CEX QA Menu (sysconf_plugin.sprx)<br>
-
-<b>/xmb.ps3$toggle_cobra</b> - toggle cobra stage2 in dev_flash (webMAN is not loaded on startup)<br>
-<b>/xmb.ps3$toggle_ps2emu</b> - swap ps2emus in dev_flash<br>
-
-<b>/xmb.ps3$ps2_netemu</b> - sets ps2_netemu as default ps2 emulator in CECH-A,B,C,D consoles (phat)<br>
-<b>/xmb.ps3$ps2emu</b> - restores the default ps2 emulator in CECH-A,B,C,D consoles (phat)<br>
-
-<b>/xmb.ps3$enable_classic_ps2_mode</b> - enable ps2 classic flag (old Rebug only)<br>
-<b>/xmb.ps3$disable_classic_ps2_mode</b> - disable ps2 classic flag<br>
-
+## Gamepad Emulation
 <b>/pad.ps3?&lt;buttons></b> - press buttons on the virtual pad<br>
 <b>/pad.ps3?off</b> - turns off virtual pad<br>
 <b>/pad.ps3?hold&lt;buttons></b> - keeps the specified buttons pressed<br>
@@ -717,3 +694,33 @@ analogR_up, analogR_down, analogR_left, analogR_right
 ```
 
 <b>/combos.html</b> - Web GUI to select and edit custom combo scripts<br>
+
+## Togglers
+<b>/xmb.ps3$toggle_rebug_mode</b> - select REBUG Mode Debug XMB<br>
+<b>/xmb.ps3$toggle_normal_mode</b> - select Normal Mode (CEX vsh.self)<br>
+<b>/xmb.ps3$toggle_debug_menu</b> - toggle between DEX Debug Menu and CEX QA Menu (sysconf_plugin.sprx)<br>
+
+<b>/xmb.ps3$toggle_cobra</b> - toggle cobra stage2 in dev_flash (webMAN is not loaded on startup)<br>
+<b>/xmb.ps3$toggle_ps2emu</b> - swap ps2emus in dev_flash<br>
+
+<b>/xmb.ps3$ps2_netemu</b> - sets ps2_netemu as default ps2 emulator in CECH-A,B,C,D consoles (phat)<br>
+<b>/xmb.ps3$ps2emu</b> - restores the default ps2 emulator in CECH-A,B,C,D consoles (phat)<br>
+
+<b>/xmb.ps3$enable_classic_ps2_mode</b> - enable ps2 classic flag (old Rebug only)<br>
+<b>/xmb.ps3$disable_classic_ps2_mode</b> - disable ps2 classic flag<br>
+
+## Misc
+<b>/admin.ps3?</b> - show 'admin mode' status<br>
+<b>/admin.ps3?disabled</b> - switches to 'user mode' (blocks ftp server and some functions are limited)<br>
+<b>/admin.ps3?enabled&pwd=&lt;password></b> - switches to 'admin mode' (if password is correct)<br>
+
+<b>/wait.ps3?&lt;secs></b> - wait n seconds. Can be used in a multi-commands request.<br>
+<b>/wait.ps3/&lt;path></b> - wait for a path or file. Maximum wait is 60 seconds.<br>
+
+<b>/cpursx_ps3</b> - show cpu/rsx temperature only<br>
+
+<b>/minver.ps3</b> - show minimum firmware version you can downgrade<br>
+
+<b>/rebuild.ps3</b> - rebuild database<br>
+<b>/recovery.ps3</b> - enter into pseudo recovery mode (only works on NOR-FLASH PS3 consoles)<br>
+
