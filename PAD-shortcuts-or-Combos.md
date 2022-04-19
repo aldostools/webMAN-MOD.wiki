@@ -28,8 +28,8 @@ Hold <b>`L2` + `R2`</b> when system starts to prevent content scanning on startu
 
 <b>`L3` + `R3`</b> = Toggle FPS / Scan / Copy progress messages<br>
 
-<hr>
-List Games for Extended Content Profile <n></b> = 0, 1, 2, 3, 4, 5:<br>
+<h3>Extended Content Profile</h3>
+List Games for Extended Content Profile &lt;n> = 0, 1, 2, 3, 4, 5:<br>
 
 <b>`SELECT` + `L3` + `R2`</b> = Refresh XML + profile1 (normal folders + /GAMES_1, /PS3ISO_1, etc.)<br>
 <b>`SELECT` + `L3` + `L2`</b> = Refresh XML + profile2 (normal folders + /GAMES_2, /PS3ISO_2, etc.)<br>
