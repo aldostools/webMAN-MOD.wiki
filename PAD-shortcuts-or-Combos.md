@@ -29,14 +29,16 @@ Hold <b>`L2` + `R2`</b> when system starts to prevent content scanning on startu
 <b>`L3` + `R3`</b> = Toggle FPS / Scan / Copy progress messages<br>
 
 <hr>
-List Games for Extended Content Profile <n></b> = 0, 1, 2, 3, 4:<br>
+List Games for Extended Content Profile <n></b> = 0, 1, 2, 3, 4, 5:<br>
 
 <b>`SELECT` + `L3` + `R2`</b> = Refresh XML + profile1 (normal folders + /GAMES_1, /PS3ISO_1, etc.)<br>
 <b>`SELECT` + `L3` + `L2`</b> = Refresh XML + profile2 (normal folders + /GAMES_2, /PS3ISO_2, etc.)<br>
 <b>`SELECT` + `L3` + `R1`</b> = Refresh XML + profile3 (normal folders + /GAMES_3, /PS3ISO_3, etc.)<br>
 <b>`SELECT` + `L3` + `L1`</b> = Refresh XML + profile4 (normal folders + /GAMES_4, /PS3ISO_4, etc.)<br>
 
-Note: If webMAN Games menu was accessed, you'll need to restart the console or return to XMB to see the changes.<br>
+Note: If webMAN Games menu was accessed, you'll need to restart the console or reload XMB to see the changes.<br>
+
+The Extended Content Profile 5 shows the content of all the profiles. There is not a combo for it. Use `/setup.ps3`
 <hr>
 
 <b>`L2` + `L3` + `R3`</b> = Go to webMAN Games entry on XMB<br>
@@ -128,7 +130,9 @@ Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on st
 
 
 <b>`R2` + `L3` + `R3`</b> = Unloads webMAN MOD (sets fan to PS2 mode if dynamic fan mode is selected)<br>
-TIP: Create `/dev_hdd0/tmp/wm_unload` to force unload wMM from memory. It causes a LV2 exception that may freeze some consoles.
+<detail><summary>How to force unload wMM from memory to free resources</summary>
+Create `/dev_hdd0/tmp/wm_unload` to force unload wMM from memory. It causes an exception that may freeze some consoles.
+</detail>
 
 <b>`SELECT` + `L3` + `L2` + `R2`</b> = FAIL SAFE (deletes `/dev_hdd0/boot_plugins.txt` & reboot)<br>
 
