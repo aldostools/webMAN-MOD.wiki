@@ -367,6 +367,9 @@ Note: <path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are n
 <b>/edit.ps3?f=&lt;path>&t=&lt;text></b> - create/save a file<br>
 IMPORTANT: if the file contains too many special characters, the file could be truncated. A .bak file is created on save.<br>
 
+<b>/view.ps3/&lt;file-path></b> - View the content of SFO files. View other files in binary format (hex viewer)<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>=&lt;value></b> - Change the value of a field in SFO files.<br>
+
 <b>/hexview.ps3/&lt;file-path></b> - view file in binary format (hex viewer)<br>
 <b>/hexview.ps3/&lt;file-path>&offset=</b>&lt;offset> - view file starting from offset<br>
 <b>/hexview.ps3/&lt;file-path>&offset=</b>&lt;offset><b>&data=</b>&lt;new-value> - write bytes & view file in hex format<br>
