@@ -42,7 +42,7 @@ HEN: *..BIN.ENC only<td>
 /ntfs*/PS2ISO (this copy the content to hdd0)<br>
 /net*/PS2ISO (this copy the content to hdd0)</tr>
 <tr><td><b>PS2 SingStar discs</b><br>**Requires full edition<td>
-/dev_hdd0/PS2DISC<br>Extract the PS2 discs as folders in /PS2DISC<br>
+/dev_hdd0/PS2DISC<br>/dev_usb***/PS2DISC<br>Extract the PS2 discs as folders in /PS2DISC<br>
 Use /mount.ps2&lt;path> to mount the image as /dev_ps2disc<br>
 Requires a physical PS2 disc to trigger the insert/eject events
 </tr>
