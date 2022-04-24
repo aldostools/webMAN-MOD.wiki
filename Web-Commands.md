@@ -369,6 +369,9 @@ IMPORTANT: if the file contains too many special characters, the file could be t
 
 <b>/view.ps3/&lt;file-path></b> - View the content of SFO files. View other files in binary format (hex viewer)<br>
 <b>/view.ps3/&lt;file-path>?&lt;field>=&lt;value></b> - Change the value of a field in SFO files.<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>&=&lt;hex value></b> - Apply 'and' value to a field in SFO files.<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>|=&lt;hex value></b> - Apply 'or' value to a field in SFO files.<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>^=&lt;hex value></b> - Apply 'xor' value to a field in SFO files.<br>
 
 <b>/hexview.ps3/&lt;file-path></b> - view file in binary format (hex viewer)<br>
 <b>/hexview.ps3/&lt;file-path>&offset=</b>&lt;offset> - view file starting from offset<br>
@@ -586,6 +589,9 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 
 <b>/peek.lv2?&lt;address></b> - peek lv2 memory address<br>
 <b>/poke.lv2?&lt;address>=&lt;hex or text value></b> - poke value into lv2 memory address<br>
+<b>/poke.lv2?&lt;address>&=&lt;hex value></b> - apply 'and' value into lv2 memory address<br>
+<b>/poke.lv2?&lt;address>|=&lt;hex value></b> - apply 'or' value into lv2 memory address<br>
+<b>/poke.lv2?&lt;address>^=&lt;hex value></b> - apply 'xor' value into lv2 memory address<br>
 
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find></b> - find a value in lv2 memory starting from an address<br>
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>#</b> - find a value in aligned lv2 memory starting from an address (4X faster)<br>
@@ -599,6 +605,9 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 ```
 <b>/peek.lv1?&lt;address></b> - peek lv1 memory address<br>
 <b>/poke.lv1?&lt;address>=&lt;hex or text value></b> - poke value into lv1 memory address<br>
+<b>/poke.lv1?&lt;address>&=&lt;hex value></b> - apply 'and' value into lv1 memory address<br>
+<b>/poke.lv1?&lt;address>|=&lt;hex value></b> - apply 'or' value into lv1 memory address<br>
+<b>/poke.lv1?&lt;address>^=&lt;hex value></b> - apply 'xor' value into lv1 memory address<br>
 
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find></b> - find a value in lv1 memory starting from an address<br>
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>#</b> - find a value in aligned lv1 memory starting from an address (4X faster)<br>
