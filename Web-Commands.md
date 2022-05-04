@@ -689,6 +689,8 @@ Tags with ids from 100-124 returns the same information without a label prefix<b
 <b>/pad.ps3?off</b> - turns off virtual pad<br>
 <b>/pad.ps3?hold&lt;buttons></b> - keeps the specified buttons pressed<br>
 <b>/pad.ps3?release</b> - release all the buttons<br>
+<b>/pad.ps3?accept</b> - press `✖` or `◯` on asian consoles<br>
+<b>/pad.ps3?cancel</b> - press `◯` or `✖` on asian consoles<br>
 
 Example: `/pad.ps3?down_l1_l2_r1_r2_l3_hold`  &lt;= Use this QA combo on Network Setting<br>
 
