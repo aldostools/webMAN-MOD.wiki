@@ -140,6 +140,7 @@ Custom editions with specific features added or removed can be built editing [fl
 * PKG_HANDLER</tr>
 <tr><td valign="top">
 
+* ARTEMIS PATCH ENGINE
 * GET_KLICENSEE
 * XMB_SCREENSHOT
 * SWAP_KERNEL
