@@ -130,6 +130,8 @@ To use the option the Artemis setting must be enabled in /setup.ps3
 The cheats or codelist file must be placed into the same folder of the ISO or in /GAMES or /GAMEZ
 The `.ncl` file must be named like the game folder with .ncl appended or like the ISO with the file extension replaced.
 
+NOTE: Configure the file with only the cheats necessary. Otherwise the complete .ncl is executed when Artermis is attached in-game.
+
 Use the [PS3 Artemis Codelist Database](https://ps3.aldostools.org/codelist.html) to configure your game folder.
 
 
