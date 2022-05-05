@@ -74,6 +74,7 @@
 - Auto install PKG mounted from exFAT/ext/NTFS (reduce steps needed to install a PKG)
 - Experimental support for mount ISOs compressed in zip & 7-zip archives.
 - Gameboot per system emulator. Requires Multi Gameboot MOD by DeViL303. Supports 20 Gameboots animations.
+- Artemis game patching engine is included since build 1.47.41. The codelist .ncl is auto-copied when the game is started.
 
 ### Emulation features
 - ROMS support through PKG/ROM Launcher and RetroArch (support internal HDD/USB/NET storage with custom icons & background images)
