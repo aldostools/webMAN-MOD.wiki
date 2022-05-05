@@ -675,9 +675,10 @@ This command refreshes the text persistently every 3 seconds. Use the `@info` ta
 <tr><td>@info21<td>Mac Address</tr>
 <tr><td>@info22<td>IP Address</tr>
 <tr><td>@info23<td>User home directory</tr>
+<tr><td>@info24<td>Current version of webMAN MOD/tr>
 </table>
 
-Tags with ids from 100-124 returns the same information without a label prefix<br>
+Tags with ids from 100-125 returns the same information without a label prefix<br>
 </details>
 </ul>
 <b>/notify.ps3mapi</b> - show an on-screen notification<br>
