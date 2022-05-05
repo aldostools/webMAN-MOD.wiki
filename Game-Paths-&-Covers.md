@@ -35,7 +35,7 @@ JB folders
 /net*/GAMEZ</tr>
 <tr><td><b>PS2</b><br>
 CFW: *.ISO, *.BIN.ENC<br>
-HEN: *..BIN.ENC only<td>
+HEN: *.BIN.ENC only<td>
 /dev_hdd0/PS2ISO<br>
 <br>
 /dev_usb***/PS2ISO (this copy the content to hdd0)<br>
@@ -121,6 +121,16 @@ SPECIAL NOTES:
 - Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
 - Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use multiMAN or IRISMAN.
 - Subfolders are now permitted on remote ps3netsrv 20220326 or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
+
+# Artemis Game Patching Engine
+
+Since build 1.47.41 the Artemis game patching engine is included in the full edition.
+To use the option the Artemis setting must be enabled in /setup.ps3
+
+The cheats or codelist file must be placed into the same folder of the ISO or in /GAMES or /GAMEZ
+The `.ncl` file must be named like the game folder with .ncl appended or like the ISO with the file extension replaced.
+
+Use the [PS3 Artemis Codelist Database](https://ps3.aldostools.org/codelist.html) to configure your game folder.
 
 
 # ISO Files
