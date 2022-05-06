@@ -280,25 +280,42 @@ http://localhost/syscall.ps3?838|/dev_hdd1|0|1 </b> - example of unmount hdd1
 If PS3MAPI is enabled in XMB/In-Game PAD Shortcuts section, syscall 8 remains enabled (fake disabled) and games can be mounted.<br>
 If PS3MAPI is disabled all CFW syscalls are fully disabled and PS3MAPI server is not loaded.<br>
 
+<details>
+<summary>/netstatus.ps3 - list of commands</summary>
 <b>/netstatus.ps3</b> - toggle network access in registry<br>
 <b>/netstatus.ps3?</b> - show network status<br>
 <b>/netstatus.ps3?1</b> - enable network access in registry<br>
 <b>/netstatus.ps3?0</b> - disable network access in registry<br>
 
-<b>/netstatus.ps3?ftp</b> - ftp is running?<br>
-<b>/netstatus.ps3?netsrv</b> - netsrv is running?<br>
-<b>/netstatus.ps3?ps3mapi</b> - ps3mapi is running?<br>
+<b>/netstatus.ps3?ftp</b> - is ftp server running?<br>
+<b>/netstatus.ps3?netsrv</b> - is local ps3netsrv running?<br>
+<b>/netstatus.ps3?ps3mapi</b> - is ps3mapi server running?<br>
+<b>/netstatus.ps3?artemis</b> - is artemis engine running?<br>
+
+<b>/netstatus.ps3?start-ftp</b> - start ftp server<br>
+<b>/netstatus.ps3?start-netsrv</b> - start net server<br>
+<b>/netstatus.ps3?start-ps3mapi</b> - start ps3mapi server<br>
+<b>/netstatus.ps3?start-artemis</b> - start artemis engine<br>
+<b>/netstatus.ps3?start</b> - start ps3mapi+net+ftp servers+artemis<br>
 
 <b>/netstatus.ps3?stop-ftp</b> - stop ftp server<br>
 <b>/netstatus.ps3?stop-netsrv</b> - stop net server<br>
 <b>/netstatus.ps3?stop-ps3mapi</b> - stop ps3mapi server<br>
-<b>/netstatus.ps3?stop</b> - stop ps3mapi+net+ftp servers<br>
+<b>/netstatus.ps3?stop-artemis</b> - stop artemis engine<br>
+<b>/netstatus.ps3?stop</b> - stop ps3mapi+net+ftp servers+artemis<br>
+
+<b>/netstatus.ps3?reset-ftp</b> - restart ftp server<br>
+<b>/netstatus.ps3?reset-netsrv</b> - restart net server<br>
+<b>/netstatus.ps3?reset-ps3mapi</b> - restart ps3mapi server<br>
+<b>/netstatus.ps3?reset-artemis</b> - restart artemis engine<br>
+<b>/netstatus.ps3?reset</b> - restart ps3mapi+net+ftp servers+artemis<br>
 
 <b>/netstatus.ps3?ip=&lt;ip-address></b> - set system ip address<br>
 <b>/netstatus.ps3?route=&lt;ip-address></b> - set router ip address<br>
 <b>/netstatus.ps3?mask=&lt;net-mask></b> - set network mask<br>
 <b>/netstatus.ps3?dns1=&lt;ip-address></b> - set primary dns<br>
 <b>/netstatus.ps3?dns1=&lt;ip-address></b> - set secondary dns<br>
+</details>
 
 <b>/xmb.ps3$block_servers</b> - block online servers (requires LV1 poke)<br>
 <b>/xmb.ps3$restore_servers</b> - restore blocked servers<br>
@@ -437,6 +454,8 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 
 
 ## XMB
+<details>
+<summary>/install.ps3 - list of commands</summary>
 <b>/install.ps3/&lt;pkg-path></b> - install a pkg stored in the path specified and delete the pkg after installation<br>
 <b>/install_ps3/&lt;pkg-path></b> - install & keep the pkg<br>
 <b>/install_ps3/&lt;folder-path></b> - install & keep all the pkg in the folder<br>
@@ -457,6 +476,7 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 
 <b>/install_ps3</b> - Shows a GUI & install all pkg files stored in `/dev_hdd0/packages`<br>
 <b>/install_ps3$</b> - Shows a GUI & install all webman addons<br>
+</details>
 
 <b>/download.ps3?url=&lt;url></b> - download a file (e.g. a pkg) from the url to `/dev_hdd0/packages`<br>
 <b>/download.ps3?to=&lt;path>&url=&lt;url></b> - download any file from the url to the path specified<br>
@@ -483,6 +503,8 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 <b>/xmb.ps3$screenshot?show?fast</b> - same as above, but image size is 25% smaller & lower quality<br>
 
 ## XMB Customization / Randomizers
+<details>
+<summary>List of XMB customization/randomizer commands</summary>
 <b>/coldboot.ps3?&lt;#></b> - map /dev_hdd0/tmp/coldboot/&lt;#>.ac3 to coldboot sound in dev_flash<br>
 <b>/coldboot.ps3?random</b> - set to use random coldboot sound (ac3)<br>
 <b>/coldboot.ps3?disable</b> - disable remap & use coldboot_*.ac3 in /dev_flash<br>
@@ -536,6 +558,7 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 
 TIP: Use L2+L3+R3 to set these visualizers or any movie as XMB background / dynamic theme.
 ```
+</details>
 
 ## Debug
 <b>/home.ps3mapi</b> - ps3mapi home<br>
@@ -586,6 +609,9 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 
 <b>/xmb.ps3$xregistry(&lt;id>) show</b> - value by id from xregistry.sys<br>
 <b>/xmb.ps3$xregistry(&lt;id>)=&lt;value></b> - update value by id in xregistry.sys<br>
+
+<details>
+<summary>Peek, Poke commands</summary>
 
 <b>/peek.lv2?&lt;address></b> - peek lv2 memory address<br>
 <b>/poke.lv2?&lt;address>=&lt;hex or text value></b> - poke value into lv2 memory address<br>
