@@ -611,8 +611,7 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 <b>/xmb.ps3$xregistry(&lt;id>)=&lt;value></b> - update value by id in xregistry.sys<br>
 
 <details>
-<summary>Peek, Poke commands</summary>
-
+<summary>LV1 & LV2 peek, poke, find commands</summary>
 <b>/peek.lv2?&lt;address></b> - peek lv2 memory address<br>
 <b>/poke.lv2?&lt;address>=&lt;hex or text value></b> - poke value into lv2 memory address<br>
 <b>/poke.lv2?&lt;address>&=&lt;hex value></b> - apply 'and' value into lv2 memory address<br>
@@ -642,6 +641,7 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&stop=&lt;stop-address><br>
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&rep=&lt;times><br>
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&align&stop=&lt;stop-address>&rep=&lt;times><br>
+</details>
 
 <b>/dump.ps3?lv1</b> - dump lv1 memory (16MB)<br>
 <b>/dump.ps3?lv2</b> - dump lv2 memory (8MB)<br>
