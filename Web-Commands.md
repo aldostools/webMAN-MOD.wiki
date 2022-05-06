@@ -504,7 +504,7 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 
 ## XMB Customization / Randomizers
 <details>
-<summary>List of XMB customization/randomizer commands</summary>
+<summary>Commands for coldboot, lines, wallpaper, theme, impose, psn_icons, earth, canyon</summary>
 <b>/coldboot.ps3?&lt;#></b> - map /dev_hdd0/tmp/coldboot/&lt;#>.ac3 to coldboot sound in dev_flash<br>
 <b>/coldboot.ps3?random</b> - set to use random coldboot sound (ac3)<br>
 <b>/coldboot.ps3?disable</b> - disable remap & use coldboot_*.ac3 in /dev_flash<br>
@@ -525,6 +525,13 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 <b>/theme.ps3</b> - shows current setting or next random theme<br>
 <b>/theme.ps3?next</b> - set next id for theme .p3t<br>
 <b>/theme.ps3?prev</b> - set previous id for theme .p3t<br>
+
+<b>/impose.ps3?&lt;#></b> - install custom theme stored in /dev_hdd0/tmp/impose/&lt;#>.rco<br>
+<b>/impose.ps3?random</b> - set to install random impose page on startup<br>
+<b>/impose.ps3?disable</b> - disable installation of random impose page on startup<br>
+<b>/impose.ps3</b> - shows current setting or next random impose page<br>
+<b>/impose.ps3?next</b> - set next id for impose page .rco<br>
+<b>/impose.ps3?prev</b> - set previous id for impose page .rco<br>
 
 <b>/wallpaper.ps3?&lt;#></b> - sets a specific wallpaper stored in /dev_hdd0/tmp/wallpaper/&lt;#>.png<br>
 <b>/wallpaper.ps3?random</b> - sets a random wallpaper<br>
