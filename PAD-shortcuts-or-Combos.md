@@ -67,6 +67,7 @@ Pressing the combo after the video is loaded, the XMB will be displayed with the
 
 <b>`L3` + `R2` + `START`</b> = Toggle fan control on/off (SYSCON mode/dynamic mode)<br>
 <b>`L3` + `L2` + `START`</b> = Set fan control mode to auto #2<br>
+<b>`L3` + `L2` + `R2` + `START`</b> = Set fan control mode to PS2 manual mode<br>
 
 <b>`SELECT` + `RIGHT`</b> = Increase maximum temperature (switch to dynamic fan mode)<br>
 <b>`SELECT` + `LEFT`</b> = Decrease maximum temperature (switch to dynamic fan mode)<br>
