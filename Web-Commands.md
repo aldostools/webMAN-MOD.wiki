@@ -380,9 +380,11 @@ Note: <path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are n
 <b>/swap.ps3/&lt;file1>|&lt;file2>?restart.ps3</b> - swap files file1 & file2, then restart the console<br>
 <b>/swap.ps3/&lt;file1>&to=&lt;file2>?restart.ps3</b> - same as above<br>
 
-<b>/edit.ps3/&lt;path></b> - edit text file (limited up to 2000 bytes or less)<br>
+<b>/edit.ps3/&lt;path></b> - edit text file (limited up to 1300 bytes or less)<br>
 <b>/edit.ps3?f=&lt;path>&t=&lt;text></b> - create/save a file<br>
 IMPORTANT: if the file contains too many special characters, the file could be truncated. A .bak file is created on save.<br>
+
+<b>/artemis.ps3/&lt;ncl-path></b> - starts Artemis patch engine & edit /dev_hdd0/tmp/art.txt (limited up to 1300 bytes or less)<br>
 
 <b>/view.ps3/&lt;file-path></b> - View the content of SFO files. View other files in binary format (hex viewer)<br>
 <b>/view.ps3/&lt;file-path>?&lt;field>=&lt;value></b> - Change the value of a field in SFO files.<br>
@@ -600,6 +602,10 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 <b>/vshplugin.ps3mapi</b> - list, load & unload vsh plugins from memory<br>
 <b>/vshplugin.ps3mapi?s=0</b> - save currently loaded vsh plugins to boot_plugins.txt<br>
 *0=boot_plugins.txt, 1=mamba_plugins.txt, 2=prx_plugins.txt, 3=plugins.txt<br>
+
+<b>/kernelplugin.ps3mapi</b> - list, load & unload vsh plugins from memory<br>
+<b>/kernelplugin.ps3mapi?s=0</b> - save currently loaded kernel plugins to boot_plugins_kernel.txt<br>
+*0=boot_plugins_kernel.txt, 1=boot_plugins_kernel_nocobra.txt or boot_plugins_kernel_nocobra_dex.txt<br>
 
 <b>/gameplugin.ps3mapi</b> - list, load & unload in-game plugins from memory<br>
 
