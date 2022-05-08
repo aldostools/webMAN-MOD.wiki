@@ -575,6 +575,8 @@ TIP: Use L2+L3+R3 to set these visualizers or any movie as XMB background / dyna
 <b>/buzzer.ps3mapi</b> - ring the PS3 buzzer<br>
 <b>/beep.ps3?&lt;#></b> - ring the PS3 buzzer (0-9)<br>
 
+<b>/mappath.ps3mapi</b> - redirect path (GUI for /remap.ps3)<br>
+
 <b>/setmem.ps3mapi</b> - set value to process memory<br>
 <b>/getmem.ps3mapi</b> - get value to process memory<br>
 
