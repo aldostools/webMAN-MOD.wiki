@@ -58,7 +58,7 @@ if/elseif/else/end - block of commands for conditional execution
   if not exist <path>
   if L1
   if R1
-  if Cobra / noCobra / Mamba / HEN / Debug / DEX
+  if Cobra / noCobra / Mamba / PS3HEN / Debug / DEX
   abort if exist <path>
   abort if not exist <path>
 map <path>=<path> or map <path>,<path>
