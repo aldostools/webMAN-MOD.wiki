@@ -63,6 +63,7 @@ webMAN MOD supports displaying custom or random resources stored in the followin
 <tr><td>Canyon animation<td>/dev_hdd0/tmp/canyon<td>1.qrc, 2.qrc, etc.</tr>
 </table>
 
+Standalong packages can be downloaded from [Resources](https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers)
 
 ## Play Individual Gameboot for Each Game Emulator
 
