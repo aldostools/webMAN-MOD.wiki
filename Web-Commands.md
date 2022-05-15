@@ -506,6 +506,7 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 <b>/xmb.ps3$screenshot?show?fast</b> - same as above, but image size is 25% smaller & lower quality<br>
 
 ## XMB Customization / Randomizers
+
 <details>
 <summary>Commands for coldboot, lines, wallpaper, theme, impose, psn_icons, earth, canyon</summary>
 <b>/coldboot.ps3?&lt;#></b> - map /dev_hdd0/tmp/coldboot/&lt;#>.ac3 to coldboot sound in dev_flash<br>
@@ -569,6 +570,9 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 TIP: Use L2+L3+R3 to set these visualizers or any movie as XMB background / dynamic theme.
 ```
 </details>
+
+* [Paths for XMB randomizer resources](https://github.com/aldostools/webMAN-MOD/wiki/webMAN-MOD-Customization#random-xmb-resources)
+* [Link to packages with XMB randomizer resources](https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers)
 
 ## Debug
 <b>/home.ps3mapi</b> - ps3mapi home<br>
