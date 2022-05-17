@@ -38,8 +38,8 @@ Use `$USERID$` in the paths as placeholder to copy/rename/delete files in the cu
 
 # Batch Scripts
 
-The following commands are supported by webMAN's batch script files (text files with extension .bat) and the startup script commands: /dev_hdd0/boot_init.txt and /dev_hdd0/autoexec.bat (boot_init.txt run when the plugin loads, autoexec.bat run after ftp/http servers)
-co
+The following commands are supported by webMAN's batch script files (text files with extension .bat) and the startup script commands: /dev_hdd0/boot_init.txt (runs when the plugin is loaded) and /dev_hdd0/autoexec.bat (runs after ftp/http servers)<br>
+<br>
 Note: The batch script files can be launched manually or via combo with /play.ps3<path>.bat
 
 The following script are executed automatically on events:
@@ -49,6 +49,7 @@ The following script are executed automatically on events:
 <tr><td>/dev_hdd0/autoexec.bat<td>services were started</tr>
 <tr><td>/dev_hdd0/onxmb.bat<td>VSH was loaded / returned to XMB</tr>
 <tr><td>/dev_hdd0/ingame.bat<td>Game was started</tr>
+<tr><td>/dev_hdd0/tmp/wm_ingame/&lt;titleid>.bat<td>Game id was started</tr>
 </table>
 
 Script commands:
@@ -58,6 +59,7 @@ if/elseif/else/end - block of commands for conditional execution
   if not exist <path>
   if L1
   if R1
+  if titleid <titleid / pattern>
   if Cobra / noCobra / Mamba / PS3HEN / Debug / DEX
   abort if exist <path>
   abort if not exist <path>
