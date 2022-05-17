@@ -690,8 +690,8 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/popup.ps3*&lt;text></b> - display popup message at the bottom of the screen<br>
 Button icons: ~0 = Circle, ~1 = Cross, ~2 = Square, ~3 = Triangle, ~> = Select, ~? = Start, ~: = L3, ~= = R3, ~B = PS<br>
 <b>/popup.ps3=&lt;text></b> - Returns text in raw mode (e.g. /popup.ps3=&lt;H1 style=color:red>Hello)<br>
-<b>/popup.ps3?&lt;rsc_msg>&rco=&lt;plugin_name> - Show text from RCO (e.g. /popup.ps3?msg_error_hdd_full&rco=system_plugin)
-<b>/popup.ps3?&lt;rsc_msg>&rco=&lt;plugin_name>&icon=&lt;id> - Show text+icon from RCO (e.g. /popup.ps3?msg_psn&rco=explore_plugin&icon=5)
+<b>/popup.ps3?&lt;rsc_msg>&rco=&lt;plugin_name></b> - Show text from RCO<br>
+<b>/popup.ps3?&lt;rsc_msg>&rco=&lt;plugin_name>&icon=&lt;id></b> - Show text + icon from RCO<br>
 
 <b>/popup.ps3@&lt;text></b> - display a message using VshFpsCounter plugin<br>
 This command refreshes the text persistently every 3 seconds. Use the `@info` tag to monitor system information.<br>
