@@ -58,7 +58,7 @@ Among the new features added to this tools are:
 * Integration with webMAN debuggers and other web tools
 * Improvements to the code of Artemis patch engine
 
-Use the [ArtemisPS3 application](https://store.brewology.com/ahomebrew.php?brewid=291) to select your cheats on the PS3 for later use with webMAN MOD or with the standalone Artemis plugins.
+Use the application [ArtemisPS3](https://store.brewology.com/ahomebrew.php?brewid=291) to select your cheats on the PS3 for later use with webMAN MOD or with the standalone Artemis plugins.
 
 More information about Artemis can be found at (https://bucanero.github.io/ArtemisPS3/).
 
@@ -88,27 +88,32 @@ Within the textbox enter any NetCheat PS3 codes (or use the Codelist by clicking
 Finally click Save All and specify a save location for the new .ncl
 
 
-## Creating advanced cheat lists (.ncl)
+## Creating advanced cheat lists
 
-Artemis PS3 has the ability to add option tags.
-These tags enable you to specify options for a code that has multiple effects for one address.
-Using tags instead of multiple codes condenses the overall cheats list.
-The format for an option tag is very specific and must be used exactly as described.
-A tag begin with brackets that surround an ID ([Z]).
-This ID must be a collection of capital Z's.
-For instance, a tag such as [ZZZZ] has an ID of ZZZZ. [zz] is not a valid ID.
-Following the opening tag are the elements, or options.
-Each element begins with the value that the option represents, an equal sign (=), and the name of the option.
-Elements are separated by semicolons (;).
-So right now an option tag would look something like this: [ZZ]0010=This is 0x10;0020=This is 0x20
-But now we have to end the tag. To end an option tag you simply add a forward slash (/) in front of the ID and surround that with brackets ([/Z]).
-Finally to actually implement this as a value for a code, simply put the ID of the tag anywhere in the code you'd like.
-For instance, in Jak 1 there are 4 different types of eco states you can be in. Red, blue, green, and yellow.
-Each uses the same line. So the appropriate code using option tags would be:
+[ArtemisPS3](https://store.brewology.com/ahomebrew.php?brewid=291) has the ability to add option tags.<br>
+These tags enable you to specify options for a code that has multiple effects for one address.<br>
+Using tags instead of multiple codes condenses the overall cheats list.<br>
+The format for an option tag is very specific and must be used exactly as described.<br>
+<br>
+A tag begin with brackets that surround an ID (`[Z]`).<br>
+This ID must be a collection of capital Z's.<br>
+For instance, a tag such as `[ZZZZ]` has an ID of `ZZZZ`. [zz] is not a valid ID.<br>
+Following the opening tag are the elements, or options.<br>
+Each element begins with the value that the option represents, an equal sign (=), and the name of the option.<br>
+Elements are separated by semicolons (;).<br>
+<br>
+So right now an option tag would look something like this: `[ZZ]0010=This is 0x10;0020=This is 0x20`<br>
+But now we have to end the tag. To end an option tag you simply add a forward slash (/) in front of the ID and surround that with brackets (`[/Z]`).<br>
+Finally to actually implement this as a value for a code, simply put the ID of the tag anywhere in the code you'd like.<br>
+<br>
+For instance, in Jak 1 there are 4 different types of eco states you can be in. Red, blue, green, and yellow.<br>
+Each uses the same line. So the appropriate code using option tags would be:<br>
+````
 0 201FEE08 ZZ
 0 201FEE18 FFFFFF7F
 0 201FEE0C 00000040
 [ZZ]01=Yellow;02=Red;03=Blue;04=Green[/ZZ]
+````
 
 ## Artemis Codes
 
