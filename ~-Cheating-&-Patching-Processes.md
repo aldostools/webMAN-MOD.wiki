@@ -70,7 +70,7 @@ Each command has its own internal syntax:
 '2': //Write float
 '4': //Write condensed (count, increment, write)
 '6': //Write pointer
-'A': //Copy paste
+'A': //Copy/Paste (1=Copy, 2=Paste)
 'B': //Find Replace
 'D': //Write conditional
 'E': //Write conditional (bitwise)
