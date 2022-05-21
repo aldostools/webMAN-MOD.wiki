@@ -68,15 +68,15 @@ More information about Artemis can be found at (https://bucanero.github.io/Artem
 - Go to /setup.ps3, check the Artemis option and save the settings.
 - Install and launch [ArtemisPS3](https://store.brewology.com/ahomebrew.php?brewid=291) from the XMB.
 - Configure ArtemisPS3 to use webMAN MOD. It will simply exit to XMB instead of load the internal plugins.
-- Select your codes. Press X on Start in the main menu
+- Select your codes. Press `✖` on Start in the main menu
 - From here you can launch the game or launch homebrew to mount the game
-- When the game has launched, a notification will appear saying: Artemis PS3 / Start to Attach.
-- Once you are ready to use your codes in the game, open the in game XMB by pressing the PS button
-- Hold START button pressed until Artemis says that it has attached
-  - Use L2+START or L2+START to load art_l2.txt or art_r2.txt from /dev_hdd0/tmp respectively
+- When the game has launched, a notification will appear saying: `Artemis PS3 / Start to Attach`.
+- Once you are ready to use your codes in the game, open the in game XMB by pressing the `PS` button
+- Hold `START` button pressed until Artemis says that it has attached
+  - Use `L2`+`START` or `R2`+`START` to load ****art_l2.txt**** or ****art_r2.txt**** from **/dev_hdd0/tmp** respectively
   - At this point any codes chosen to constant write will be constantly writing
   - For any single write codes you wish to write again, repeat again (enter the in game XMB and hold START combination)
-- Enter again to in game XMB and hold SELECT button if you wish the detatch (and stop constant writing).
+- Enter again to in game XMB and hold `SELECT` button if you wish the detatch (and stop constant writing).
 
 
 ## Creating cheat lists (.ncl)
