@@ -9,6 +9,7 @@ Among the tools included are:
   * /hexview.ps3&lt;file>
   * /view.ps3&lt;sfo-file>
   * /edit.ps3&lt;txt-file>
+  * /write.ps3&lt;path>&t=&lt;text>&find=&lt;code>
 * Remote pkg installer & file downloaders
   * /install.ps3&lt;pkg-file>
   * /download.ps3&lt;url-file>
@@ -26,8 +27,51 @@ Among the tools included are:
   * /notify.ps3mapi, /popup.ps3, /led.ps3, /buzzer.ps3mapi, /beep.ps3
 * Artemis patch engine
   * /artemis.ps3
+* Script automation on system start, game start or returning to XMB
 
 # Artermis
 
-Since build 1.47.41, the full edition includes a modified version of Artemis patch engine based on [bucanero's fork]
-(https://github.com/bucanero/ArtemisPS3).
+Since build 1.47.41, the full edition includes a modified version of Artemis patch engine based on [ArtemisPS3 fork by bucanero]
+(https://bucanero.github.io/ArtemisPS3/). ArtemisPS3 was originally created by [Dnawrkshp](https://github.com/Dnawrkshp/ArtemisPS3).
+
+Among the new features added to this tools are:
+* 3 patch files can be selected in-game
+  * /dev_hdd0/tmp/art.txt => attached with `START`
+  * /dev_hdd0/tmp/art_l2.txt => attached with `L2`+`START`
+  * /dev_hdd0/tmp/art_r2.txt => attached with `R2`+`START`
+* Interactive editor that allows edit/modify the patch file while in-game
+  * /artemis.ps3?<ncl-file>
+* Web commands for remote start/stop/attach/detach Artemis patch engine
+  * /artemis.ps3?attach
+  * /artemis.ps3?detach
+  * /netstatus.ps3?artemis
+  * /netstatus.ps3?start-artemis (in-game only. /artemis.ps3 is preferred)
+  * /netstatus.ps3?stop-artemis
+  * /netstatus.ps3?reset-artemis
+* Automatic patch file copy to /tmp for games in JB-folder, ISO or PSN format
+  * &lt;game-path> + .ncl
+  * &lt;ISO-path> + .ncl
+  * /dev_hdd0/tmp/artemis/&lt;title_id> + .ncl
+  * /dev_hdd0/game/&lt;title_id>/artemis.ncl
+* Integration with webMAN debuggers and other web tools
+* Improvements to the code of Artemis patch engine
+
+An interactive online database for cheats is available on [ps3.aldostools.org/codelist.html](https://ps3.aldostools.org/codelist.html).
+Codes are mirrored from the code list repository maintained by [bucanero](https://github.com/bucanero/ArtemisPS3/tree/master/docs/codes)
+
+Use the [ArtemisPS3 application](https://store.brewology.com/ahomebrew.php?brewid=291) to select your cheats on the PS3 for later use with webMAN MOD or with the standalone Artemis plugins.
+
+More information about Artemis can be found at (https://bucanero.github.io/ArtemisPS3/).
+
+# Modifying memory process with PS3MAPI
+
+Use /getmem.ps3mapi to attach the current Process ID (PID) for an interactive view of the process memory in a remote browser.
+
+/patch.ps3 can be used as an alternative to Artemis to modify memory process from batch scripts.
+
+Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in XMB File Explorer):
+````
+/patch.ps3?addr=19A8000&stop=19D0000&find=fs_path&rep=2&offset=16&val=2E4A5047000000002E706E67000000002E676966000000002E626D70000000002E67696D000000002E504E4700
+````
+
+More information about the web commands can be found [here](https://github.com/aldostools/webMAN-MOD/wiki/Web-Commands)
