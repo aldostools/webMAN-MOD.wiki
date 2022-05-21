@@ -56,12 +56,35 @@ Among the new features added to this tools are:
 * Integration with webMAN debuggers and other web tools
 * Improvements to the code of Artemis patch engine
 
-An interactive online database for cheats is available on [ps3.aldostools.org/codelist.html](https://ps3.aldostools.org/codelist.html).
-Codes are mirrored from the code list repository maintained by [bucanero](https://github.com/bucanero/ArtemisPS3/tree/master/docs/codes)
-
 Use the [ArtemisPS3 application](https://store.brewology.com/ahomebrew.php?brewid=291) to select your cheats on the PS3 for later use with webMAN MOD or with the standalone Artemis plugins.
 
 More information about Artemis can be found at (https://bucanero.github.io/ArtemisPS3/).
+
+## Artemis Codes
+
+The first byte code is cType, the next 8 bytes are the address/offset for the command, the rest are the parameters.
+Each command has its own internal syntax:
+````
+'0': //Write bytes (1=OR,2=AND,3=XOR, 0/4-9=write)
+'1': //Write text
+'2': //Write float
+'4': //Write condensed (count, increment, write)
+'6': //Write pointer
+'A': //Copy paste
+'B': //Find Replace
+'D': //Write conditional
+'E': //Write conditional (bitwise)
+'F': //Copy bytes
+````
+
+A set of commands (aka patch or cheat) is delimited by #
+
+The engine verifies that each line has a valid syntax (e.g. valid hex digits or spaces),
+If the line contains an invalid syntax or text, it is treated as a comment.
+
+An interactive online database for cheats is available on [ps3.aldostools.org/codelist.html](https://ps3.aldostools.org/codelist.html).
+Codes are mirrored from the code list repository maintained by [bucanero](https://github.com/bucanero/ArtemisPS3/tree/master/docs/codes)
+
 
 # Modifying memory process with PS3MAPI
 
