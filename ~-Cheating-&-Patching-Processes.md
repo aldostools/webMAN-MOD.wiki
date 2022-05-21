@@ -34,6 +34,8 @@ Among the tools included are:
 Since build 1.47.41, the full edition includes a modified version of Artemis patch engine based on [ArtemisPS3 fork by bucanero]
 (https://bucanero.github.io/ArtemisPS3/). ArtemisPS3 was originally created by [Dnawrkshp](https://github.com/Dnawrkshp/ArtemisPS3).
 
+## New Features
+
 Among the new features added to this tools are:
 * 3 patch files can be selected in-game
   * /dev_hdd0/tmp/art.txt => attached with `START`
