@@ -52,9 +52,14 @@ Among the new features added to this tools are:
   * /netstatus.ps3?reset-artemis
 * Automatic cheat list file copy to /dev_hdd0/tmp for GAMES, ISO or PSN format
   * &lt;game-path> + .ncl
+    * &lt;game-path> + _l2.ncl
+    * &lt;game-path> + _r2.ncl
   * &lt;ISO-path> + .ncl
+    * &lt;ISO-path> + _l2.ncl
+    * &lt;ISO-path> + _r2.ncl
   * /dev_hdd0/tmp/artemis/&lt;title_id> + .ncl
   * /dev_hdd0/game/&lt;title_id>/artemis.ncl
+* Log file to see what codes where executed & written
 * Integration with webMAN debuggers and other web tools
 * Improvements to the code of Artemis patch engine
 
@@ -154,4 +159,4 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 /patch.ps3?addr=19A8000&stop=19D0000&find=fs_path&rep=2&offset=16&val=2E4A5047000000002E706E67000000002E676966000000002E626D70000000002E67696D000000002E504E4700
 ````
 
-More information about the web commands can be found [here](https://github.com/aldostools/webMAN-MOD/wiki/Web-Commands)
+More information can be found in the [Web Commands](https://github.com/aldostools/webMAN-MOD/wiki/Web-Commands) section.
