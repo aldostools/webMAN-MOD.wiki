@@ -32,7 +32,7 @@ Among the tools included are:
 # Artermis
 
 Since build 1.47.41, the full edition includes a modified version of Artemis patch engine based on [ArtemisPS3 fork by bucanero]
-(https://bucanero.github.io/ArtemisPS3/). ArtemisPS3 was originally created by [Dnawrkshp](https://github.com/Dnawrkshp/ArtemisPS3).
+(https://bucanero.github.io/ArtemisPS3/). ArtemisPS3 was originally created by Lazy Bastard & [Dnawrkshp](https://github.com/Dnawrkshp/ArtemisPS3).
 
 ## New Features
 
@@ -61,6 +61,54 @@ Among the new features added to this tools are:
 Use the [ArtemisPS3 application](https://store.brewology.com/ahomebrew.php?brewid=291) to select your cheats on the PS3 for later use with webMAN MOD or with the standalone Artemis plugins.
 
 More information about Artemis can be found at (https://bucanero.github.io/ArtemisPS3/).
+
+
+## Using ArtemisPS3 with webMAN MOD
+
+- Go to /setup.ps3, check the Artemis option and save the settings.
+- Install and launch [ArtemisPS3](https://store.brewology.com/ahomebrew.php?brewid=291) from the XMB.
+- Configure ArtemisPS3 to use webMAN MOD. It will simply exit to XMB instead of load the internal plugins.
+- Select your codes. Press X on Start in the main menu
+- From here you can launch the game or launch homebrew to mount the game
+- When the game has launched, a notification will appear saying: Artemis PS3 / Start to Attach.
+- Once you are ready to use your codes in the game, open the in game XMB by pressing the PS button
+- Hold START button pressed until Artemis says that it has attached
+  - Use L2+START or L2+START to load art_l2.txt or art_r2.txt from /dev_hdd0/tmp respectively
+  - At this point any codes chosen to constant write will be constantly writing
+  - For any single write codes you wish to write again, repeat again (enter the in game XMB and hold START combination)
+- Enter again to in game XMB and hold SELECT button if you wish the detatch (and stop constant writing).
+
+
+## Creating cheat lists (.ncl)
+
+NetCheat List Files are built into NetCheat PS3
+Download and run [NetCheatPS3](http://netcheat.gamehacking.org/ncUpdater/ncUpdateDir.zip)
+In the codes tab create a new code and name it as you wish
+Within the textbox enter any NetCheat PS3 codes (or use the Codelist by clicking the square on the bottom left)
+Finally click Save All and specify a save location for the new .ncl
+
+
+## Creating advanced cheat lists (.ncl)
+
+Artemis PS3 has the ability to add option tags.
+These tags enable you to specify options for a code that has multiple effects for one address.
+Using tags instead of multiple codes condenses the overall cheats list.
+The format for an option tag is very specific and must be used exactly as described.
+A tag begin with brackets that surround an ID ([Z]).
+This ID must be a collection of capital Z's.
+For instance, a tag such as [ZZZZ] has an ID of ZZZZ. [zz] is not a valid ID.
+Following the opening tag are the elements, or options.
+Each element begins with the value that the option represents, an equal sign (=), and the name of the option.
+Elements are separated by semicolons (;).
+So right now an option tag would look something like this: [ZZ]0010=This is 0x10;0020=This is 0x20
+But now we have to end the tag. To end an option tag you simply add a forward slash (/) in front of the ID and surround that with brackets ([/Z]).
+Finally to actually implement this as a value for a code, simply put the ID of the tag anywhere in the code you'd like.
+For instance, in Jak 1 there are 4 different types of eco states you can be in. Red, blue, green, and yellow.
+Each uses the same line. So the appropriate code using option tags would be:
+0 201FEE08 ZZ
+0 201FEE18 FFFFFF7F
+0 201FEE0C 00000040
+[ZZ]01=Yellow;02=Red;03=Blue;04=Green[/ZZ]
 
 ## Artemis Codes
 
