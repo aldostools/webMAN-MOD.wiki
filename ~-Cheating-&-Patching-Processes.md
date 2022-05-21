@@ -75,17 +75,19 @@ More information about Artemis can be found at (https://bucanero.github.io/Artem
 - Hold `START` button pressed until Artemis says that it has attached
   - Use `L2`+`START` or `R2`+`START` to load ****art_l2.txt**** or ****art_r2.txt**** from **/dev_hdd0/tmp** respectively
   - At this point any codes chosen to constant write will be constantly writing
-  - For any single write codes you wish to write again, repeat again (enter the in game XMB and hold START combination)
+  - For any single write codes you wish to write again, repeat again (enter the in game XMB and hold the `START` combination)
 - Enter again to in game XMB and hold `SELECT` button if you wish the detatch (and stop constant writing).
 
 
 ## Creating cheat lists (.ncl)
 
-NetCheat List Files are built into NetCheat PS3
+NetCheat List Files (.ncl) are built into NetCheat PS3
 Download and run [NetCheatPS3](http://netcheat.gamehacking.org/ncUpdater/ncUpdateDir.zip)
 In the codes tab create a new code and name it as you wish
 Within the textbox enter any NetCheat PS3 codes (or use the Codelist by clicking the square on the bottom left)
 Finally click Save All and specify a save location for the new .ncl
+
+A similar process can be done using /artemis.ps3 web command.
 
 
 ## Creating advanced cheat lists
@@ -106,7 +108,7 @@ So right now an option tag would look something like this: `[ZZ]0010=This is 0x1
 But now we have to end the tag. To end an option tag you simply add a forward slash (/) in front of the ID and surround that with brackets (`[/Z]`).<br>
 Finally to actually implement this as a value for a code, simply put the ID of the tag anywhere in the code you'd like.<br>
 <br>
-For instance, in Jak 1 there are 4 different types of eco states you can be in. Red, blue, green, and yellow.<br>
+For instance, in Jak 1 there are 4 different types of eco states you can be in: Red, blue, green, and yellow.
 Each uses the same line. So the appropriate code using option tags would be:<br>
 ````
 0 201FEE08 ZZ
