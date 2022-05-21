@@ -42,7 +42,7 @@ Among the new features added to this tools are:
   * /dev_hdd0/tmp/art_l2.txt => attached with `L2`+`START`
   * /dev_hdd0/tmp/art_r2.txt => attached with `R2`+`START`
 * Interactive editor that allows edit/modify the patch file while in-game
-  * /artemis.ps3?<ncl-file>
+  * /artemis.ps3?&lt;ncl-file>
 * Web commands for remote start/stop/attach/detach Artemis patch engine
   * /artemis.ps3?attach
   * /artemis.ps3?detach
