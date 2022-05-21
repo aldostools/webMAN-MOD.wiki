@@ -37,11 +37,11 @@ Since build 1.47.41, the full edition includes a modified version of Artemis pat
 ## New Features
 
 Among the new features added to this tools are:
-* 3 patch files can be selected in-game
+* 3 cheat list files can be selected in-game
   * /dev_hdd0/tmp/art.txt => attached with `START`
   * /dev_hdd0/tmp/art_l2.txt => attached with `L2`+`START`
   * /dev_hdd0/tmp/art_r2.txt => attached with `R2`+`START`
-* Interactive editor that allows edit/modify the patch file while in-game
+* Interactive editor that allows edit/modify the cheat list file while in-game
   * /artemis.ps3?&lt;ncl-file>
 * Web commands for remote start/stop/attach/detach Artemis patch engine
   * /artemis.ps3?attach
@@ -50,7 +50,7 @@ Among the new features added to this tools are:
   * /netstatus.ps3?start-artemis (in-game only. /artemis.ps3 is preferred)
   * /netstatus.ps3?stop-artemis
   * /netstatus.ps3?reset-artemis
-* Automatic patch file copy to /tmp for games in JB-folder, ISO or PSN format
+* Automatic cheat list file copy to /dev_hdd0/tmp for GAMES, ISO or PSN format
   * &lt;game-path> + .ncl
   * &lt;ISO-path> + .ncl
   * /dev_hdd0/tmp/artemis/&lt;title_id> + .ncl
