@@ -50,6 +50,8 @@
 - [PS3 Update database](https://ps3.aldostools.org/updates.html) - Collection of official PS3 updates for direct download
 - [PS3 Codelist database](https://ps3.aldostools.org/codelist.html) - Collection of PS3 cheat codes for Artemis patch engine.
 
+- [ps3-updatelist.txt](https://ps3.aldostools.org/ps3-updatelist.txt) - Copy it to /dev_hdd0/ps3-updatelist.txt to bypass PS3 update / [PSN Login Tutorial](https://www.psx-place.com/threads/psn-access-using-cfw-4-88.37268/#post-332979)
+
 # Libs
 
 - [libcobra](https://github.com/aldostools/webMAN-MOD/blob/master/cobra/cobra.c) - Custom version of the official [Cobra library](https://github.com/Joonie86/Cobra-7.00/tree/master/446/EXTRA) which is also used.
