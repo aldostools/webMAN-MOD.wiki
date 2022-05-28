@@ -8,21 +8,26 @@
 - [VshFpsCounter](https://github.com/TheRouletteBoi/RouLetteVshMenu/tree/standalone-fps-counter-v2) : FPS counter + system info OSD overlay by @TheRouLetteBoi 
 
 # Addons Components
+
+## Covers Packs
 - [Covers Pack for PS3 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg)
 - [Covers Pack for PSX/PS2 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg)
 
-- [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) : tool that scans content stored in exFAT/NTFS/ext2/3/4 devices and prepare the settings files needed by RAWSECISO plugin
+## Addons
+- [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) : tool that scans content stored in exFAT/NTFS/ext2/3/4 devices and prepares the settings files needed by RAWSECISO plugin
 - [ps3netsrv](https://downgit.github.io/#/home?url=https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv) : Remote content distribution server for PC and linux platforms that uses Cobra's NETISO protocol for streaming of content
-- [PKG/ROM Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) : allows the execution of PS3 applications and ROMS via RetroArch. Requires that the debug icon "★ app_home/PS3_GAME" be present on XMB
+- [PKG/ROM Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) : Executes PS3 applications and ROMS via [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152). Requires that the debug icon "★ app_home/PS3_GAME" be present on XMB
 - [PS2CONFIG](https://store.brewology.com/get/homebrew.php?id=310&fid=2178) : Database of PS2 CONFIG files needed to improve the compatibility of certain PS2 games
 - [WM Themes](https://store.brewology.com/ahomebrew.php?brewid=310) : Set of packages that customize the look of the XMB icons used by webMAN MOD
 - [Reload XMB](https://store.brewology.com/get/homebrew.php?id=310&fid=2184) : PS3 application that forces the reload of XMB icons
 - [Boot MAMBA](https://github.com/aldostools/Resources/releases/tag/Addons) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86/4.87/4.88/4.89 with Cobra disabled
 
+## Launchers
 - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) : PS3 application required to launch PS2 Classics games in .BIN.ENC format
 - [PSP Remasters Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2186) : PS3 application required to launch PSP Remaster games in ISO format
 - [PSP Minis Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2185) : PS3 application required to launch PSP Mini games in ISO format
 
+## AIO Backup Managers
 - [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) : Required to launch the emulators that run the classic games in ROM format
 - [MOVIAN](https://store.brewology.com/ahomebrew.php?brewid=196) : Required to play audio and videos in non-nantive formats like MKV
 - [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) : Optional. Use for dump ISO, download covers, advanced file management
@@ -38,6 +43,8 @@
 - [scetool](https://github.com/aldostools/webMAN-MOD/blob/master/scetool.exe) - scetool 0.3.1 by naehrwert for self encryption
 - [keys](https://github.com/aldostools/webMAN-MOD/tree/master/data) - PS3 keys used by scetool
 - [PARAM.SFO Editor](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/updater/PARAM_SFO_Editor.exe) - SFO editor by aldostools
+- [wm_custom.xml](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/updater/pkgfiles/USRDIR/xmb/wm_custom.xml) - Customize & copy it to /dev_hdd0/wm_custom.xml
+- [ps3-updatelist.txt](https://ps3.aldostools.org/ps3-updatelist.txt) - Copy it to /dev_hdd0/ps3-updatelist.txt to bypass PS3 update / [PSN Login Tutorial](https://www.psx-place.com/threads/psn-access-using-cfw-4-88.37268/#post-332979)
 
 # Online Tools
 
@@ -45,12 +52,12 @@
 - webPAD : [http://pad.aldostools.org](http://pad.aldostools.org) - Online virtual game pad
 - Resources : [https://github.com/aldostools/resources](https://github.com/aldostools/resources) - Online resources for webMAN MOD
 
+## Online Databases
+
 - [IRD database](https://ps3.aldostools.org/ird.html) - Jonnysp's collection of IRD files
 - [PS2 CONFIG database](https://ps3.aldostools.org/ps2config.html) - Collection of PS2 CONFIG files for ISO and PS2 Classics
 - [PS3 Update database](https://ps3.aldostools.org/updates.html) - Collection of official PS3 updates for direct download
-- [PS3 Codelist database](https://ps3.aldostools.org/codelist.html) - Collection of PS3 cheat codes for Artemis patch engine.
-
-- [ps3-updatelist.txt](https://ps3.aldostools.org/ps3-updatelist.txt) - Copy it to /dev_hdd0/ps3-updatelist.txt to bypass PS3 update / [PSN Login Tutorial](https://www.psx-place.com/threads/psn-access-using-cfw-4-88.37268/#post-332979)
+- [PS3 Codelist database](https://ps3.aldostools.org/codelist.html) - Collection of PS3 [cheat codes](https://github.com/bucanero/ArtemisPS3/tree/master/docs/codes) for Artemis patch engine 
 
 # Libs
 
