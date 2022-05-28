@@ -1,7 +1,7 @@
 # Integrated Plugins
-- [wm_proxy plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_proxy) : Proxy that redirects XMB menu actions to web commands
 - [sLaunch plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/slaunch) : GUI to navigate and mount the games from any place on the XMB
 - [VSH Menu plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/vsh_menu) : GUI to execute commands from any place on the XMB
+- [wm_proxy plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_proxy) : Proxy that redirects XMB menu actions to web commands
 - [RAWSECISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/rawseciso) : Proxy that handles the SCSI requests by Cobra to access the ISO images stored in exFAT/NTFS devices
 - [NETISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/netiso) : Proxy that handles the SCSI requests by Cobra to access content stored in the remote servers (ps3netsrv)
 - [Video REC plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/video_rec) : Standalone plugin that records video from games. When used, webMAN MOD is unloaded to free memory.
@@ -17,7 +17,7 @@
 - [PS2CONFIG](https://store.brewology.com/get/homebrew.php?id=310&fid=2178) : Database of PS2 CONFIG files needed to improve the compatibility of certain PS2 games
 - [WM Themes](https://store.brewology.com/ahomebrew.php?brewid=310) : Set of packages that customize the look of the XMB icons used by webMAN MOD
 - [Reload XMB](https://store.brewology.com/get/homebrew.php?id=310&fid=2184) : PS3 application that forces the reload of XMB icons
-- [Boot MAMBA](https://github.com/aldostools/webMAN-MOD/releases) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86/4.87/4.88 with Cobra disabled
+- [Boot MAMBA](https://github.com/aldostools/Resources/releases/tag/Addons) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86/4.87/4.88/4.89 with Cobra disabled
 
 - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) : PS3 application required to launch PS2 Classics games in .BIN.ENC format
 - [PSP Remasters Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2186) : PS3 application required to launch PSP Remaster games in ISO format
@@ -27,11 +27,12 @@
 - [MOVIAN](https://store.brewology.com/ahomebrew.php?brewid=196) : Required to play audio and videos in non-nantive formats like MKV
 - [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) : Optional. Use for dump ISO, download covers, advanced file management
 - [IRISMAN](https://store.brewology.com/ahomebrew.php?brewid=250) : Optional. Use for dump ISO, download covers, advanced file management
+- [Artemis](https://store.brewology.com/ahomebrew.php?brewid=291) : Optional. Use for select cheats for the built-in Artemis patch engine.
 
 # Tools 
 
 - [webMAN Installer](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater) - Custom installer for webMAN MOD components
-- [pkg_custom](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_url_launcher/pypkg) - Python PKG installer tool by CaptainCPS-X and lmn7
+- [pkg_custom.exe](https://github.com/aldostools/webMAN-MOD/raw/master/_Projects_/updater/pkg_custom.exe) / [SRC](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/pkglaunch/pypkg) - Python PKG installer tool by CaptainCPS-X and lmn7
 - [Original plugins](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/tools/original%20plugins) - Original webMAN and sMAN source code by DeanK
 - [Cobra GenPs3Iso, ps3gen & more tools](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/tools) - Additional PC tools for use with webMAN MOD
 - [scetool](https://github.com/aldostools/webMAN-MOD/blob/master/scetool.exe) - scetool 0.3.1 by naehrwert for self encryption
@@ -47,6 +48,7 @@
 - [IRD database](https://ps3.aldostools.org/ird.html) - Jonnysp's collection of IRD files
 - [PS2 CONFIG database](https://ps3.aldostools.org/ps2config.html) - Collection of PS2 CONFIG files for ISO and PS2 Classics
 - [PS3 Update database](https://ps3.aldostools.org/updates.html) - Collection of official PS3 updates for direct download
+- [PS3 Codelist database](https://ps3.aldostools.org/codelist.html) - Collection of PS3 cheat codes for Artemis patch engine.
 
 # Libs
 
