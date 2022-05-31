@@ -18,8 +18,8 @@
 - [TheRouletteBoi](https://github.com/TheRouletteBoi) for the [VshFpsCounter plugin](https://github.com/TheRouletteBoi/RouLetteVshMenu/tree/standalone-fps-counter-v2) and ps3mapi opcodes in Cobra
 - [LuanTeles](https://twitter.com/luanteles) for the help file (based on XMB offline documentation tool by [xps3riments](https://www.psx-place.com/threads/xmb-offline-documentation-tool.25353/) & [DeViL303](https://twitter.com/devil3o3))
 - [DeViL303](https://twitter.com/devil3o3) for the online covers repository, ideas, gameboot mods, Sign In blocker, XML mods
-- CaptainCPS-X for his open source Python's PKG installer & PS2 Classics Launcher / Manager
-- lmn7 for his mod that allows installation on any custom path & embedded javascript into XMBML
+- CaptainCPS-X for his open source [Python's PKG installer](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/pkglaunch/pypkg) & PS2 Classics Launcher / Manager
+- lmn7 for [pkg_custom](https://github.com/aldostools/webMAN-MOD/raw/master/_Projects_/updater/pkg_custom.exe) that allows installation on any custom path & embedded javascript into XMBML
 - Themaister/TwinAphex/Squarepusher/[Crystal](https://github.com/crystalct/RetroArch_PSX_CE) and all contributors of [RetroArch](http://https://retroarch.com) project
 - [StarmanX32](https://github.com/StarmanX32) for the code to show custom VSH Notifications icons
 - PSX-SCENE, [PSX-PLACE](https://psx-place.com), PLAYSTATIONHAX, PS3HAX & all other scene websites/users who translated & helped in the testing process
