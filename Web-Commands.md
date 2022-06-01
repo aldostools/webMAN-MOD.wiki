@@ -63,6 +63,8 @@ if/elseif/else/end - block of commands for conditional execution
   if Cobra / noCobra / Mamba / PS3HEN / Debug / DEX
   abort if exist <path>
   abort if not exist <path>
+:label
+goto label
 map <path>=<path> or map <path>,<path>
 unmap <path>
 md <path>
