@@ -50,8 +50,8 @@ Requires a physical PS2 disc to trigger the insert/eject events
 CUE/BIN, IMG/CCD, *.ISO, *.MDF<br>
 <br>
 <sub>CUE/BIN/LSD is supported on Mamba 8.4</li><br>
-(LibCrypt Subchannel Data is supported only<br>
-on native file systems: hdd0, usb, ms, sd, cf)</sub>
+(LibCrypt Subchannel Data is supported<br>
+only on native file systems:<br>hdd0, usb, ms, sd, cf)</sub>
 <td>
 /dev_hdd0/PSXISO<br>
 /dev_hdd0/PSXGAMES<br>
