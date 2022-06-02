@@ -47,7 +47,12 @@ Use /mount.ps2&lt;path> to mount the image as /dev_ps2disc<br>
 Requires a physical PS2 disc to trigger the insert/eject events
 </tr>
 <tr><td><b>PSX</b><br>
-CUE/BIN, IMG/CCD, *.ISO, *.MDF<td>
+CUE/BIN, IMG/CCD, *.ISO, *.MDF<br>
+<br>
+<sub><li>CUE/BIN/LSD is supported on Mamba 8.4</li><br>
+<ul>(LibCrypt Subchannel Data is supported only</ul>
+<ul>on native file systems: hdd0, usb, ms, sd, cf)</ul></sub>
+<td>
 /dev_hdd0/PSXISO<br>
 /dev_hdd0/PSXGAMES<br>
 <br>
