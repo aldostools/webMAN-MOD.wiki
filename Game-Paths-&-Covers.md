@@ -51,7 +51,7 @@ CUE/BIN, IMG/CCD, *.ISO, *.MDF<br>
 <br>
 <sub>CUE/BIN/LSD is supported on Mamba 8.4</li><br>
 (LibCrypt Subchannel Data is supported<br>
-only on native file systems:<br>hdd0, usb, ms, sd, cf)</sub>
+on native file systems: hdd0/usb/ms/sd/cf)</sub>
 <td>
 /dev_hdd0/PSXISO<br>
 /dev_hdd0/PSXGAMES<br>
