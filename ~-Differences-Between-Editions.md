@@ -155,7 +155,9 @@ Custom editions with specific features added or removed can be built editing [fl
 * PLAY_MUSIC
 * PHOTO_GUI
 * MOUNT_PNG
-* VISUALIZERS<td><td><td></tr>
+* VISUALIZERS
+<td valign="top">ARTEMIS PATCH ENGINE
+<td><td></tr>
 </table>
 
 `USE_INTERNAL_NET_PLUGIN` is now disabled. Requires the external plugin `/dev_hdd0/tmp/wm_res/netiso.sprx`<br>
