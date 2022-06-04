@@ -273,7 +273,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 <b>/syscall8.ps3mapi</b> - manage cobra & ps3mapi syscall modes<br>
 <b>/syscall.ps3mapi</b> - manage syscalls<br>
 
-<b>/syscall.ps3?&lt;syscall-number>|0x&lt;hex-value>|&lt;decimal-value>|&lt;string-value><br>
+<b>/syscall.ps3?&lt;[syscall-number](https://www.psdevwiki.com/ps3/LV2_Functions_and_Syscalls)>|0x&lt;hex-value>|&lt;decimal-value>|&lt;string-value><br>
 ```
 http://localhost/syscall.ps3?392|0x1004|0x07|0x036 </b> - example of beep
 http://localhost/syscall.ps3?837|CELL_FS_UTILITY:HDD1|CELL_FS_FAT|/dev_hdd1|0|0|0|0
