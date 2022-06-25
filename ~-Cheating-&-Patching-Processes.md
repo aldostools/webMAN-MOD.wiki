@@ -17,6 +17,7 @@ Among the tools included are:
 * Memory viewer & finder
   * /peek.lv1, /poke.lv1 & /find.lv1
   * /peek.lv2, /poke.lv2 & /find.lv2
+* PS3MAPI server + netcheat + ps3mapi lib dll
 * PS3MAPI web interface & commands
   * /home.ps3mapi
   * /mappath.ps3mapi
@@ -57,7 +58,8 @@ Among the new features added to this tools are:
   * &lt;ISO-path> + .ncl
     * &lt;ISO-path> + _l2.ncl
     * &lt;ISO-path> + _r2.ncl
-  * /dev_hdd0/tmp/artemis/&lt;title_id> + .ncl
+  * /dev_hdd0/tmp/artemis/&lt;title_id>_&lt;app_ver> + .ncl (e.g. BLES12345_01.00.ncl)
+  * /dev_hdd0/tmp/artemis/&lt;title_id> + .ncl (e.g. BLES12345.ncl)
   * /dev_hdd0/game/&lt;title_id>/artemis.ncl
 * Log file to see what codes where executed & written
 * Integration with webMAN debuggers and other web tools
