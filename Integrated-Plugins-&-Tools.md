@@ -58,6 +58,7 @@
 - [PS2 CONFIG database](https://ps3.aldostools.org/ps2config.html) - Collection of PS2 CONFIG files for ISO and PS2 Classics
 - [PS3 Update database](https://ps3.aldostools.org/updates.html) - Collection of official PS3 updates for direct download
 - [PS3 Codelist database](https://ps3.aldostools.org/codelist.html) - Collection of PS3 [cheat codes](https://github.com/bucanero/ArtemisPS3/tree/master/docs/codes) for Artemis patch engine 
+- [LSD/SBI database for PSX](https://ps3.aldostools.org/lsd.html) - Collection of LibCrypt Subchannel Data for PSX games
 
 # Libs
 
