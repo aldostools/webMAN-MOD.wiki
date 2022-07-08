@@ -79,14 +79,15 @@ https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv
 
 Docker container: https://github.com/shawly/docker-ps3netsrv
 
+Java / Android: https://github.com/jhonathanc/ps3netsrv-android
+
+OpenWrt<br>
+All platforms (arm, arc, mips, mipsel, i386, powerpc): https://github.com/jhonathanc/ps3netsrv/releases<br> 
+SRC: https://github.com/jhonathanc/ps3netsrv-openwrt<br>
+
 Xcode (macOS / Linux / FreeBSD 10):<br>
 https://github.com/klahjn/ps3netsrvXCODE <br>
 https://github.com/klahjn/macOSPS3NetServerGUI
-
-Java / Android: https://github.com/jhonathanc/ps3netsrv-android
-
-OpenWrt [arm cortex, mips_24kc & mipsel_24kc](https://github.com/jhonathanc/ps3netsrv-openwrt/actions/runs/2630399613): => 
-https://github.com/jhonathanc/ps3netsrv-openwrt
 
 Google Go: https://github.com/xakep666/ps3netsrv-go
 
