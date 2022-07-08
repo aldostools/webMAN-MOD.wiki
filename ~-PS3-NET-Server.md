@@ -82,7 +82,7 @@ Docker container: https://github.com/shawly/docker-ps3netsrv
 Java / Android: https://github.com/jhonathanc/ps3netsrv-android
 
 OpenWrt<br>
-All platforms (arm, arc, mips, mipsel, i386, powerpc): https://github.com/jhonathanc/ps3netsrv/releases<br> 
+All platforms (arm, arc, mips, mipsel, i386, powerpc, x86): https://github.com/jhonathanc/ps3netsrv/releases<br> 
 SRC: https://github.com/jhonathanc/ps3netsrv-openwrt<br>
 
 Xcode (macOS / Linux / FreeBSD 10):<br>
