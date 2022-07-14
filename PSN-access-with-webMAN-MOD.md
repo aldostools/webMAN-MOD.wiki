@@ -1,6 +1,9 @@
 webMAN MOD blocks the login access to PSN while the CFW syscalls are enabled.
 
-This is a safety protection implemented to prevent that the user account or the system or both are banned from PSN because the system can flagged if it's detected running CFW. Disabling the CFW syscalls reduce the chances of being flagged.
+![image](https://user-images.githubusercontent.com/974897/179066632-d2b75d21-be4f-42c7-96ec-be68b4e8ce7f.png)
+
+
+This is a safety protection implemented in conjunction with DeViL303 and Evilnat to prevent that the PSN user account or the system or both are banned from PSN because the system can be flagged if it's detected running CFW. Disabling the CFW syscalls reduce the chances of being flagged.
 
 DISCLAIMER: Online access with modified PS3 systems violates the terms of SEN/PSN service. The author of webMAN MOD discourages the access to PSN online services for cheating, get advantage or any other activity that infringe the terms implied by the EULA of the service provider.
 
