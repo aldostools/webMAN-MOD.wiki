@@ -9,7 +9,7 @@ DISCLAIMER: Online access with modified PS3 systems violates the terms of SEN/PS
 
 ## Risky Online Games
 
-Popular games like Grand Theft Auto series, Call of Duty series, Destiny and other online games are some of the known titles that perform security checks agains CFW syscalls.
+Popular games like Grand Theft Auto series, Call of Duty series, Destiny and other online games are some of the known titles that perform security checks against CFW syscalls.
 
 Additional checks may be performed in these and other games. It is uncertain what other checks are done.
 
@@ -50,6 +50,8 @@ If Mamba 8.4 or Cobra 8.3 is used, rename also the file `/dev_blind/vsh/resource
 1. Download ps3-updatelist.txt from [http://ps3.aldostools.org/ps3-updatelist.txt](http://ps3.aldostools.org/ps3-updatelist.txt)
 2. Copy the file to /dev_hdd0/ps3-updatelist.txt
 3. Log into PSN using your PSN account + Sony's generated device password
+
+If you're already on latest CFW or HFW 4.89, the ps3-updatelist.txt is not needed.
 
 ## How to Login using Device Password
 Go to [https://account.sonyentertainmentnetwork.com/login.action](https://account.sonyentertainmentnetwork.com/login.action)<br>
