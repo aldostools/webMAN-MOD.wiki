@@ -41,3 +41,39 @@ Method #3
 Delete `/dev_hdd0/tmp/wm_res/npsignin_plugin.rco` or rename it to prevent that webMAN MOD block the screen for Log In to PSN.
 
 If Mamba 8.4 or Cobra 8.3 is used, rename also the file `/dev_blind/vsh/resource/npsignin_plugin.lck`
+
+## Accessing PSN from any FW version
+
+1. Download ps3-updatelist.txt from [http://ps3.aldostools.org/ps3-updatelist.txt](http://ps3.aldostools.org/ps3-updatelist.txt)
+2. Copy the file to /dev_hdd0/ps3-updatelist.txt
+3. Log into PSN using your PSN account + Sony's generated device password
+
+## How to Login using Device Password
+Go to [https://account.sonyentertainmentnetwork.com/login.action](https://account.sonyentertainmentnetwork.com/login.action)<br>
+<br>
+Enter login & password, then and follow these steps:<br>
+
+![image](https://user-images.githubusercontent.com/974897/179063896-3bc5f56d-c946-4b56-b003-64e51981dc6e.png)
+<br>
+
+![image](https://user-images.githubusercontent.com/974897/179063930-7e4a3bdb-cb82-45a2-beeb-90c7a2977b0f.png)
+<p>
+
+![image](https://user-images.githubusercontent.com/974897/179064004-0a55170e-9723-48d0-832a-db4533b6c18e.png)
+<p>
+Disable CFW syscalls using R2+△, go to PlayStation Network > Sign In.<br>
+Enter your user name and the password that appears in this screen (4).<br>
+<br>
+NOTE: If it fails try creating a new user and enter to PlayStation Network > Sign Up > Use an Existing Account.<br>
+
+![image](https://user-images.githubusercontent.com/974897/179064057-6faa9401-4b3f-42ec-8f63-96968e7b1f3e.png)
+<p>
+Enter your login name and the generated password (step 4):<br>
+
+![image](https://user-images.githubusercontent.com/974897/179064090-48468ffd-802f-4523-b976-652ac5d4150f.png)
+<br>
+It works for CFW and HEN.<br>
+<p>
+** Remember to uncheck auto sign in when using the XMB sign in form.<br>
+
+![image](https://user-images.githubusercontent.com/974897/179064116-33308766-5ae1-47b0-b13c-71ed306776af.png)
