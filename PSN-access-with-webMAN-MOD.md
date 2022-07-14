@@ -37,3 +37,7 @@ Method #3
 4. Mount the game like step 2
 
 ## How to disable PSN access block
+
+Delete `/dev_hdd0/tmp/wm_res/npsignin_plugin.rco` or rename it to prevent that webMAN MOD block the screen for Log In to PSN.
+
+If Mamba 8.4 or Cobra 8.3 is used, rename also the file `/dev_blind/vsh/resource/npsignin_plugin.lck`
