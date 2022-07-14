@@ -39,6 +39,17 @@ Method #3
 3. Return to XMB
 4. Mount the game like step 2
 
+## Tips for safer PSN access
+
+1. Turn off Settings > System Settings > Automatic Update
+2. Uncheck the option Sign-in Automatically (Auto Sign-In) on **all** user accounts
+3. Create a new PS3 user account and use only this account for online access.<br>
+If your system is banned, you won't lose your purchased content.
+4. Make this new user the default PS3 user when the system login
+5. Logoff / Disconnect from PSN before create CFW Syscalls (or after return to XMB)
+6. Do not run homebrews while connected to PSN (this is enforced by HEN / Cobra / Mamba)
+7. Do not use cheats or game mods/menus while playing online. Keep a low profile.
+
 ## How to disable PSN access block
 
 Delete `/dev_hdd0/tmp/wm_res/npsignin_plugin.rco` or rename it to prevent that webMAN MOD block the screen for Log In to PSN.
@@ -51,7 +62,7 @@ If Mamba 8.4 or Cobra 8.3 is used, rename also the file `/dev_blind/vsh/resource
 2. Copy the file to /dev_hdd0/ps3-updatelist.txt
 3. Log into PSN using your PSN account + Sony's generated device password
 
-If you're already on latest CFW or HFW 4.89, the ps3-updatelist.txt is not needed.
+If you're already on latest CFW or HFW 4.89, the steps 1 & 2 are not needed.
 
 ## How to Login using Device Password
 Go to [https://account.sonyentertainmentnetwork.com/login.action](https://account.sonyentertainmentnetwork.com/login.action)<br>
