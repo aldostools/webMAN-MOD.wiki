@@ -7,6 +7,11 @@ This is a safety protection implemented in conjunction with DeViL303 and Evilnat
 
 DISCLAIMER: Online access with modified PS3 systems violates the terms of SEN/PSN service. The author of webMAN MOD discourages the access to PSN online services for cheating, get advantage or any other activity that infringe the terms implied by the EULA of the service provider.
 
+## Fixing Error 80710A06
+
+The SSL Connect Handshake error may occur when the SSL certificate is not supported or cannot be verified.
+In some cases it can fixed updating the clock in Settings > Date and Time Settings > Date and Time > Set via internet.
+
 ## Risky Online Games
 
 Popular games like Grand Theft Auto series, Call of Duty series, Destiny and other online games are some of the known titles that perform security checks against CFW syscalls.
