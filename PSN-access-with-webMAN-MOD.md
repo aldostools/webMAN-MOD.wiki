@@ -10,7 +10,7 @@ DISCLAIMER: Online access with modified PS3 systems violates the terms of SEN/PS
 ## Fixing Error 80710A06
 
 The SSL Connect Handshake error may occur when the SSL certificate is not supported or cannot be verified.
-In some cases it can fixed updating the clock in Settings > Date and Time Settings > Date and Time > Set via internet.
+In some cases it can be fixed updating the clock in Settings > Date and Time Settings > Date and Time > Set via internet.
 
 ## Risky Online Games
 
