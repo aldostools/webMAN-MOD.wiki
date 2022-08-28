@@ -71,6 +71,13 @@ The ISO or the folder (converted to vISO) is streamed and mounted on the PS3 as 
 <br>
 Example: If you mount the folder **/net0/PKG**, the remote packages (*.pkg) can be installed normally from the mounted /dev_bdvd using the Package Manager on XMB, although the installation speed is a bit slow.<br>
 
+# webMAN MOD Settings
+
+To scan the remote games, it's required to configure webMAN MOD with the IP address of the remote server and check the option Scan for LAN games/videos.
+![image](https://user-images.githubusercontent.com/974897/187074066-64f75722-3b60-439b-a5e4-2ac89063347c.png)
+
+Up to 5 servers can be configured. If the server is not running during the content scanning, the server will be disabled in the settings until the next reboot.
+
 # Other ports / forks
 The ps3netsrv has been ported to multiple platforms (Windows, linux, FreeBSD, MacOS, PS3, Android, Java)<br>
 
