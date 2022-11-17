@@ -16,7 +16,8 @@
 - [dnawrkshp](https://github.com/dnawrkshp) for ArtemisPS3 and NetCheat
 - [lmirel](https://github.com/lmirel) port of libraries for exFAT
 - [TheRouletteBoi](https://github.com/TheRouletteBoi) for the [VshFpsCounter plugin](https://github.com/TheRouletteBoi/RouLetteVshMenu/tree/standalone-fps-counter-v2) and ps3mapi opcodes in Cobra
-- [LuanTeles](https://twitter.com/luanteles) for the help file (based on XMB offline documentation tool by [xps3riments](https://www.psx-place.com/threads/xmb-offline-documentation-tool.25353/) & [DeViL303](https://twitter.com/devil3o3))
+- [kostirez1](https://github.com/kostirez1) fixes to FTP issues, PS3Mon, improvements to ROS patcher
+- [LuanTeles](https://github.com/luanteles) for the help file (based on XMB offline documentation tool by [xps3riments](https://www.psx-place.com/threads/xmb-offline-documentation-tool.25353/) & [DeViL303](https://twitter.com/devil3o3))
 - [DeViL303](https://twitter.com/devil3o3) for the online covers repository, ideas, gameboot mods, Sign In blocker, XML mods
 - CaptainCPS-X for his open source [Python's PKG installer](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/pkglaunch/pypkg) & PS2 Classics Launcher / Manager
 - lmn7 for [pkg_custom](https://github.com/aldostools/webMAN-MOD/raw/master/_Projects_/updater/pkg_custom.exe) that allows installation on any custom path & embedded javascript into XMBML
