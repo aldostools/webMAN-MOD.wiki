@@ -12,7 +12,7 @@ GAMES and GAMEZ folders are for PS3 games with decrypted files extracted from BD
 
 GAMEI folder is for PSN games extracted files from PKG files. Name the folders as TITLE ID or Content ID.
 ```
-prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/ext3 and exFAT devices.
+prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/ext3/ext4 and exFAT devices.
 
 <table>
 <tr><td>Content Type<td>Path</tr>
@@ -119,12 +119,12 @@ Note: This folder is read-only.<br>
 
 SPECIAL NOTES:
 - PS2 ISOs require to be encrypted as .BIN.ENC to play them on HEN. Use [PS2 Classics GUI](https://www.psx-place.com/resources/ps2-classics-gui.638/), [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [Apollo Save Tool](https://store.brewology.com/ahomebrew.php?brewid=321) to encrypt your PS2 ISO.
-- PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.42/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
-- PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.42/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.42/PSP_Remasters_Launcher.pkg)
+- PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
+- PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PSP_Remasters_Launcher.pkg)
 - ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) instaleld
-- Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.42/ps3netsrv_20220813.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
+- Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/ps3netsrv_20220813.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 - Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
-- Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use multiMAN or IRISMAN.
+- Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [IRISMAN](https://github.com/aldostools/IRISMAN/releases).
 - Subfolders are now permitted on remote ps3netsrv 20220326 or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
 
 # Artemis Game Patching Engine
