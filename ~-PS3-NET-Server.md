@@ -21,7 +21,7 @@ ps3netsrv  [rootdirectory] [port] [whitelist]
 * List local server IP addresses
 * Support up to 5 PS3 clients concurrently
 * Remote IP address filtering: Whitelist IP addresses using wildcards
-* Remote directory listing (whole directory at once or by file)
+* Remote directory listing (whole directory at once or by file) / include subdirectories
 * Streaming of ISO images (CD-ROM, CD-ROM XA, DVD, Bluray or PS3 Blurays)
 * Detection of standard & non-standard CD sector sizes: 2048, 2352, 2336, 2448, 2328, 2368, 2340
 * Multi-part ISO support (ISO images split as *.iso.0, *.iso.1, etc.)
@@ -55,6 +55,30 @@ The folders require to have that specific name (in uppercase). Other folders be 
 
 Subfolders are now permitted using ps3netsrv 20220326 or later. Older versions require single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
 
+# 3k3y/Redump Support
+
+ps3netsrv supports realtime decryption of 3k3y/redump PS3 isos. The redump iso must have to be in the "PS3ISO" folder and redump .dkeys have to be in the "REDKEY" folder (with same name as the corresponding encrypted redump iso). .dkeys can also be in the same directory with the .iso.
+
+Keep in mind webMAN has a limitation for share directories and having .dkey/.iso together can have you more quickly hit this limit.
+
+The 3k3y encrypted/decrypted ISO are detected checking the watermarks located at 0xF70 in the sectors 0 & 1 of the ISO.
+
+* Multi-part / split ISO (*.iso.0) are not supported. 
+* 3k3y (decrypted / encrypted) format is now supported (.iso).
+* Redump (encrypted) format is now supported (.iso & .dkey).
+* Decrypted isos (along with all other origional features of ps3netsvr) are still supported.
+
+# Virtual Linked Directories
+
+ps3netsrv supports listing files from other folder locations and devices attached to the server, and list them as if they are in a single directory, if the other folder locations are listed in an .INI file next to the folder. The setting file must be named as folder name + .INI. Each path should be listed in a separated line. They can be UNC paths, full path (drive letter + path) or relative path.
+
+* PS3ISO.INI
+* PSXISO.INI
+* DVDISO.INI
+* BDISO.INI
+* ROMS.INI
+
+A folder listing can include the content of sub-folders if the path contains or ends with `//`.
 
 # Supported Backup Managers
 There are 4 backup managers that support ps3netsrv protocol: multiMAN, webMAN, webMAN MOD and sMAN.<br>
