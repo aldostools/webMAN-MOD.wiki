@@ -1,7 +1,7 @@
 [ps3netsrv](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) is a server application used to stream content from a remote server to the PS3.
 
 Download: https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins
-
+.dke
 The communication is always started from the PS3. The server mounts the ISO or folder, and an ISO image is streamed to the PS3.
 
 Command line syntax:
@@ -28,6 +28,7 @@ ps3netsrv  [rootdirectory] [port] [whitelist]
 * Realtime decryption of PS3 ISO images (3k3y & redump encrypted images)
 * Realtime conversion of mounted folder to virtual ISO (vISO)
 * Merge multiple paths into a single directory (list paths in folder_name.INI)
+* List files in specified directory and all subdirectories if the path ends with `//`
 * Remote file operations (stat, open, create, read, close, delete, mkdir, rmdir)
 
 # Content Directories
@@ -35,7 +36,7 @@ You need to copy your content to the following optional folders in the shared di
 <table>
 <hr><td>Folder Name<td>Purpose<td>Contains
 <tr><td>GAMES<td>Games in folder format (files extracted from BDVD)<td>Folders
-<tr><td>PS3ISO<td>ISO images of PS3 blurays<td>ISO + Covers
+<tr><td>PS3ISO<td>ISO images of PS3 blurays<td>ISO + Covers + .dkey
 <tr><td>PSXISO<td>ISO images (CUE/BIN) of PS1 CDs.<td>ISO + Covers
 <tr><td>PS2ISO**<td>ISO images of PS2 DVDs or CDs.<td>ISO + Covers
 <tr><td>PSPISO**<td>ISO images of PSP UMDs.<td>ISO + Covers
@@ -47,6 +48,7 @@ You need to copy your content to the following optional folders in the shared di
 <tr><td>MOVIES<td>Folder to store movies (MKV, DIVX, AVI, etc.).<td>Video Files
 <tr><td>MUSIC<td>Folder to store music (MP3, WMA, WAV, etc.).<td>Audio Files
 <tr><td>PICTURE<td>Folder to store photos (JPG, PNG, GIF, etc.)<td>Image Files
+<tr><td>REDKEY<td>Redump .dkey for decryption of PS3 ISOs<td>.dkey files
 </table>
 ** These folders are supported only by webMAN MOD.
 <br><br>
@@ -57,7 +59,7 @@ Subfolders are now permitted using ps3netsrv 20220326 or later. Older versions r
 
 # 3k3y/Redump Support
 
-ps3netsrv supports realtime decryption of 3k3y/redump PS3 isos. The redump iso must have to be in the "PS3ISO" folder and redump .dkeys have to be in the "REDKEY" folder (with same name as the corresponding encrypted redump iso). .dkeys can also be in the same directory with the .iso.
+ps3netsrv supports realtime decryption of 3k3y/redump PS3 isos. The redump iso must have to be in the "PS3ISO" folder and redump .dkey files have to be in the "REDKEY" folder (with same name as the corresponding encrypted redump iso). .dkey files can also be in the same directory with the .iso.
 
 Keep in mind webMAN has a limitation for share directories and having .dkey/.iso together can have you more quickly hit this limit.
 
