@@ -126,7 +126,8 @@ Google Go: https://github.com/xakep666/ps3netsrv-go
 
 ps3netsrv modified for encrypted (3k3y/redump) isos: http://forum.redump.org/topic/14472
 
-ps3netsrv modified for multiMAN: http://deanbg.com/ps3netsrv.zip
+ps3netsrv modified by DeanK for multiMAN:<br>
+https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/ps3netsrv/bins/old/ps3netsrv-src-deank.7z
 
 Original ps3netsrv by Cobra for Linux / Windows:<br>
 https://github.com/Joonie86/Cobra-7.00/tree/master/446/PC/ps3netsrv
