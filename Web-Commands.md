@@ -60,6 +60,7 @@ if/elseif/else/end - block of commands for conditional execution
   if L1
   if R1
   if titleid <titleid / pattern>
+  if firmware <version>
   if Cobra / noCobra / Mamba / PS3HEN / Debug / DEX
   abort if exist <path>
   abort if not exist <path>
@@ -69,15 +70,16 @@ map <path>=<path> or map <path>,<path>
 unmap <path>
 md <path>
 del <path>
-copy <path>=<path> or copy <path>,<path> - skip the files that already exist with the same file size.
-fcopy <path>=<path> or fcopy <path>,<path> - replace the files with the same file size.
-move <path>=<path> or move <path>,<path>
-swap <path>=<path> or swap <path>,<path>
+copy <path>=<dest> or copy <path>,<dest> - skip the files that already exist with the same file size.
+fcopy <path>=<dest> or fcopy <path>,<dest> - replace the files with the same file size.
+cpbk <path>=<dest> or fcopy <path>,<dest> - rename source to source + .bak after copy to destination
+move <path>=<dest> or move <path>,<dest>
+swap <path1>=<path2> or swap <path1>,<dest2>
 list <path>=<output-file> or list <path>,<output-file>
 ren <path>=<path>
-wait <1-9 secs>
-wait <path> - wait for path. e.g. wait until file USB drive is mounted
-lwait <path> - long wait
+wait <1-999 secs>
+wait <path> - wait for path. e.g. wait until file USB drive is mounted (timeout 5 secs)
+lwait <path> - long wait (timeout 10 secs)
 logfile <path> - Sets the file name for the log file
 log <text> - Writes a text to the log file (use with @info tag)
 popup <text>
@@ -139,7 +141,7 @@ Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /
 <b>/games.ps3?cover=&lt;mode></b> - same as /games.ps3 but specifying the cover type<br>
 ```
 The cover modes are: icon0, online, mm, disc or none. The default is multiMAN mode.
-Use ?cover=&lt;mode> as the last parameter if other parameters are used.
+Use ?cover=<mode> as the last parameter if other parameters are used.
 ```
 <b>/reloadxmb.ps3</b> - Reloads XMB when the app is installed & show /index.ps3<br>
 <b>/refresh.ps3?xmb</b> - Scan for content and reload XMB if the app is installed<br>
@@ -319,7 +321,7 @@ If PS3MAPI is disabled all CFW syscalls are fully disabled and PS3MAPI server is
 <b>/netstatus.ps3?route=&lt;ip-address></b> - set router ip address<br>
 <b>/netstatus.ps3?mask=&lt;net-mask></b> - set network mask<br>
 <b>/netstatus.ps3?dns1=&lt;ip-address></b> - set primary dns<br>
-<b>/netstatus.ps3?dns1=&lt;ip-address></b> - set secondary dns<br>
+<b>/netstatus.ps3?dns2=&lt;ip-address></b> - set secondary dns<br>
 </details>
 
 <b>/xmb.ps3$block_servers</b> - block online servers (requires LV1 poke)<br>
@@ -389,7 +391,11 @@ Note: <path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are n
 <b>/edit.ps3?f=&lt;path>&t=&lt;text></b> - create/save a file<br>
 IMPORTANT: if the file contains too many special characters, the file could be truncated. A .bak file is created on save.<br>
 
+<b>/artemis.ps3</b> - start artermis & open codelist file<br>
 <b>/artemis.ps3/&lt;ncl-path></b> - starts Artemis patch engine & edit /dev_hdd0/tmp/art.txt (limited up to 1300 bytes or less)<br>
+<b>/artemis.ps3?f=&lt;ncl-file>&t=&lt;code></b> - start artermis & saves codelist to file<br>
+<b>/artemis.ps3?attach</b> - start artermis & attach game process<br>
+<b>/artemis.ps3?detach</b> - start artermis & detach game process<br>
 
 <b>/view.ps3/&lt;file-path></b> - View the content of SFO files. View other files in binary format (hex viewer)<br>
 <b>/view.ps3/&lt;file-path>?&lt;field>=&lt;value></b> - Change the value of a field in SFO files.<br>
@@ -458,7 +464,7 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 <b>/xmb.ps3$music</b> - macro to start play music on XMB<br>
 <b>/xmb.ps3$video</b> - macro to start play video on XMB (All videos group must be selected)<br>
 <b>/xmb.ps3$home</b> - go to webMAN Games entry on XMB (same as `L2`+`L3`+`R3`)<br>
-
+<b>/xmb.ps3$home*</b> - go to webMAN Games + reload_category game<br>
 
 ## XMB
 <details>
@@ -467,13 +473,13 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 <b>/install_ps3/&lt;pkg-path></b> - install & keep the pkg<br>
 <b>/install_ps3/&lt;folder-path></b> - install & keep all the pkg in the folder<br>
 <b>/install.ps3/&lt;pkg-path>?</b> - Navigates to installation path if it already exists. Otherwise installs the pkg.<br>
-<b>/install.ps3?url=&lt;url></b> - download, auto-install pkg and delete the pkg after installation<br>
-<b>/install_ps3?url=&lt;url></b> - download, auto-install pkg and keep the pkg in /dev_hdd0/packages<br>
+<b>/xmb.ps3/install.ps3?url=&lt;url></b> - download, auto-install pkg and delete the pkg after installation<br>
+<b>/xmb.ps3/install_ps3?url=&lt;url></b> - download, auto-install pkg and keep the pkg in /dev_hdd0/packages<br>
 
 <b>/install.ps3/&lt;p3t-path></b> - install & keep the p3t theme (a copy will be created in `/dev_hdd0/theme`)<br>
 
 <b>/install_ps3/&lt;pkg-path>?restart.ps3</b> - install & keep the pkg, then restart the console<br>
-<b>/install.ps3?url=&lt;url>?restart.ps3</b> - download, auto-install pkg, delete the pkg, then restart the console<br>
+<b>/xmb.ps3/install.ps3?url=&lt;url>?restart.ps3</b> - download, auto-install pkg, delete the pkg, then restart the console<br>
 
 <b>/install.ps3/&lt;folder-path></b> - Shows a GUI to select & install a pkg stored in the path specified<br>
 
@@ -485,8 +491,8 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 <b>/install_ps3$</b> - Shows a GUI & install all webman addons<br>
 </details>
 
-<b>/download.ps3?url=&lt;url></b> - download a file (e.g. a pkg) from the url to `/dev_hdd0/packages`<br>
-<b>/download.ps3?to=&lt;path>&url=&lt;url></b> - download any file from the url to the path specified<br>
+<b>/xmb.ps3/download.ps3?url=&lt;url></b> - download a file (e.g. a pkg) from the url to `/dev_hdd0/packages`<br>
+<b>/xmb.ps3/download.ps3?to=&lt;path>&url=&lt;url></b> - download any file from the url to the path specified<br>
 
 <b>/browser.ps3?&lt;url></b> - open url on PS3 web browser<br>
 <b>/browser.ps3/&lt;path></b> - open local path on ps3 web browser (e.g. /browser.ps3/dev_hdd0)<br>
@@ -633,6 +639,8 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 
 <b>/xmb.ps3$xregistry(&lt;id>) show</b> - value by id from xregistry.sys<br>
 <b>/xmb.ps3$xregistry(&lt;id>)=&lt;value></b> - update value by id in xregistry.sys<br>
+<b>/xmb.ps3$xregistry(&lt;key path>) show</b> - value by key path in xregistry.sys<br>
+<b>/xmb.ps3$xregistry(&lt;key path>)=&lt;value></b> - update value by key path in xregistry.sys<br>
 
 <details>
 <summary>LV1 & LV2 peek, poke, find commands</summary>
