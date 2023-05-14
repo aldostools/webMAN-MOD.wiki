@@ -152,6 +152,7 @@
 - Patch LV1, LV2, process memory or in binary files. Can be chained with search for text or binary strings and patterns.
 - Dump full RAM, LV1, LV2, VSH, RSX or a process memory range.
 - Support for remote view & update XRegistry settings
+- Apply payload from file to game process using /payload.ps3mapi
 - Remote syscalls calls
 
 ### Screen & video capture
