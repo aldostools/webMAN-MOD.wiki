@@ -1,5 +1,7 @@
 [ps3netsrv](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) is a server application used to stream content from a remote server to the PS3.
 
+It can work on wired and wireless LAN. For better results, it is recommended to use a [direct connection via ethernet cable RJ45](https://www.psx-place.com/threads/pkg-linker-tutorial-how-to-connect-pc-to-ps3-together-directly-via-ethernet-cable-rj45.17036/) between the PS3 and the server or a wired connection of the PS3 and the server to the router. Powerline network adapters are reported to have good results when the console is not close to the router.
+
 Download: https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins
 .dke
 The communication is always started from the PS3. The server mounts the ISO or folder, and an ISO image is streamed to the PS3.
