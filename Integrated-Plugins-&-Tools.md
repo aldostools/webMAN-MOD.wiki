@@ -15,12 +15,12 @@
 
 ## Addons
 - [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) : tool that scans content stored in exFAT/NTFS/ext2/3/4 devices and prepares the settings files needed by RAWSECISO plugin
-- [ps3netsrv](https://downgit.github.io/#/home?url=https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv) : Remote content distribution server for PC and linux platforms that uses Cobra's NETISO protocol for streaming of content
+- [ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) : Remote content distribution server for PC and linux platforms that uses Cobra's NETISO protocol for streaming of content
 - [PKG/ROM Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) : Executes PS3 applications and ROMS via [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152). Requires that the debug icon "★ app_home/PS3_GAME" be present on XMB
 - [PS2CONFIG](https://store.brewology.com/get/homebrew.php?id=310&fid=2178) : Database of PS2 CONFIG files needed to improve the compatibility of certain PS2 games
 - [WM Themes](https://store.brewology.com/ahomebrew.php?brewid=310) : Set of packages that customize the look of the XMB icons used by webMAN MOD
 - [Reload XMB](https://store.brewology.com/get/homebrew.php?id=310&fid=2184) : PS3 application that forces the reload of XMB icons
-- [Boot MAMBA](https://github.com/aldostools/Resources/releases/tag/Addons) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86/4.87/4.88/4.89 with Cobra disabled
+- [Boot MAMBA](https://github.com/aldostools/Resources/releases/tag/Addons) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86/4.87/4.88/4.89/4.90 with Cobra disabled
 
 ## Launchers
 - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) : PS3 application required to launch PS2 Classics games in .BIN.ENC format
@@ -59,8 +59,10 @@
 - [PS3 Update database](https://ps3.aldostools.org/updates.html) - Collection of official PS3 updates for direct download
 - [PS3 Codelist database](https://ps3.aldostools.org/codelist.html) - Collection of PS3 [cheat codes](https://github.com/bucanero/ArtemisPS3/tree/master/docs/codes) for Artemis patch engine 
 - [LSD/SBI database for PSX](https://ps3.aldostools.org/lsd.html) - Collection of LibCrypt Subchannel Data for PSX games
+- [DKEY database](https://ps3.aldostools.org/dkey.html) - Redump's Decryption Keys for PS3 Disc Images (.dkey)
 
-# Libs
+
+## Libraries
 
 - [libcobra](https://github.com/aldostools/webMAN-MOD/blob/master/cobra/cobra.c) - Custom version of the official [Cobra library](https://github.com/Joonie86/Cobra-7.00/tree/master/446/EXTRA) which is also used.
 - [libntfs for SPRX](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libs/libntfs-master) - Port of the [NTFS library for PS3](https://github.com/Estwald/libntfs_ext) by @freddy38510, @bguerville, @Zarh, deank, @Joonie86 for use on PS3 SPRX.
