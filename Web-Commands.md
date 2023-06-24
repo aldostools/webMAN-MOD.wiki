@@ -692,6 +692,7 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 ## Notifications & system info
 <b>/popup.ps3</b> - display systeminfo. ( same as `SELECT` + `START` )<br>
 <b>/popup.ps3/&lt;text></b> - display popup message<br>
+<b>/popup.ps3$&lt;text></b> - display persistent popup message<br>
 <b>/popup.ps3?&lt;msg>&snd=&lt;id></b> - show message with play sound alert (id=0-9)<br>
 <b>/popup.ps3?&lt;msg>&icon=&lt;id></b> - show message with RCO icon (id=0-50)<br>
 <b>/popup.ps3?&lt;msg>&icon=&lt;0-50>&snd=&lt;0-9></b> - show message with RCO icon & sound<br>
@@ -702,6 +703,10 @@ Button icons: ~0 = Circle, ~1 = Cross, ~2 = Square, ~3 = Triangle, ~> = Select, 
 <b>/popup.ps3=&lt;text></b> - Returns text in raw mode (e.g. /popup.ps3=&lt;H1 style=color:red>Hello)<br>
 <b>/popup.ps3?&lt;rsc_msg>&rco=&lt;plugin_name></b> - Show text from RCO<br>
 <b>/popup.ps3?&lt;rsc_msg>&rco=&lt;plugin_name>&icon=&lt;id></b> - Show text + icon from RCO<br>
+
+<b>/popup.ps3$</b> - show persistent info ON<br>
+<b>/popup.ps3*</b> - turn off persistent notification<br>
+<b>/popup.ps3?</b> - show webman version<br>
 
 <b>/popup.ps3@&lt;text></b> - display a message using VshFpsCounter plugin<br>
 This command refreshes the text persistently every 3 seconds. Use the `@info` tag to monitor system information.<br>
