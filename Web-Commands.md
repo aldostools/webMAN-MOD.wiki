@@ -505,8 +505,8 @@ col = game / video / friend / psn / network / music / photo / tv
 
 NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 ```
-<b>/xmb.ps3$&lt;cmd></b> - execute explore_plugin XMB command<br>
-<b>/xmb.ps3*&lt;cmd></b> - execute xmb_plugin command<br>
+<b>/xmb.ps3$&lt;cmd></b> - execute [explore_plugin XMB command](https://www.psdevwiki.com/ps3/Explore_plugin#Example_XMB_Commands:)<br>
+<b>/xmb.ps3*&lt;cmd></b> - execute [xmb_plugin command](http://www.psdevwiki.com/ps3/Xmb_plugin#Function_23)<br>
 
 <b>/xmb.ps3$vsh_menu</b> - Toggle VSH Menu<br>
 <b>/xmb.ps3$slaunch</b> - Toggle sLaunch Menu<br>
