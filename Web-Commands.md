@@ -133,6 +133,7 @@ Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /
 <b>/sman.ps3</b> - Show web interface using sMAN's GUI<br>
 
 <b>/refresh.ps3</b> - rescan the games and refresh XML (restart VSH, return to XMB or restart the console to see the changes)<br>
+<b>/refresh.ps3$</b> - rescan the games and refresh XML showing persistent notification about the scan progress<br>
 <b>/index.ps3?html</b> - rescan the games and refresh list in the HTML grid<br>
 <b>/index.ps3?launchpad- rescan the games and refresh list in the LaunchPad list (XMB)<br>
 
