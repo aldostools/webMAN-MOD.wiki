@@ -1,7 +1,7 @@
 - All the documentation on *[http://www.psdevwiki.com](http://www.psdevwiki.com)*, and to all the devs who contributed
 - Cobra Team, for their work on Cobra payload and sharing the source code in public (thanks to the request of [STLcardsWS](http://psx-place.com))
 - [DeanK](http://multiman.deanbg.com) as the original creator of webMAN, sMAN, sLaunch, multiMAN / mmCM and many other contributions to the scene
-- [Estwald](https://github.com/Estwald) for NTFS library, rawseciso, fake iso, Mamba payload, etc.
+- [Estwald](https://github.com/Estwald) for NTFS library, rawseciso, fake iso, Mamba payload, Iris Manager, etc.
 - Aldo Vargas ([aldostools](https://github.com/aldostools)) for all his works on this project!
 - [Zar](https://github.com/zarh) & [m@tsumot0](https://github.com/matsumot0) for starting the modding project
 - NzV for PS3 Manager API (aka PS3MAPI), Mamba/PRX Loader & Mamba improvements
@@ -27,7 +27,7 @@
 - [shawly](https://github.com/shawly) for the Docker container for ps3netsrv
 - [NvrBst](http://forum.redump.org/topic/14472) for his mod of ps3netsrv for encrypted (3k3y/redump) isos
 
-Special thanks to [Joonie](https://github.com/joonie86), Habib & Rebug Team, @flatz, user, @haxxxen, Rancid-O, @EvilNat, KW, [esc0rtd3w](http://github.com/ps3xploit], naehrwert, MiralaTijera, [zecoxao](https://github.com/zecoxao), DEX357, UFC3
+Special thanks to [Joonie](https://github.com/joonie86), Habib & Rebug Team, @flatz, user, @haxxxen, Rancid-O, @EvilNat, KW, [esc0rtd3w](http://github.com/ps3xploit), naehrwert, MiralaTijera, [zecoxao](https://github.com/zecoxao), DEX357, UFC3
 
 Thanks also to kozarovv, mrjaredbeta, agrippa, nifengyuexia and all other contributors & testers of [PS2 CONFIGs](http://ps3.aldostools.org/ps2config.html).
 
