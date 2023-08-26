@@ -575,6 +575,14 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 <b>/psn_icons.ps3</b> - show current setting or next random rco<br>
 <b>/psn_icons.ps3?next</b> - set next id<br>
 <b>/psn_icons.ps3?prev</b> - set previous id<br>
+
+<b>/clock.ps3?&lt;#></b> - map custom /dev_hdd0/tmp/system_plugin/&lt;#>.rco to system_plugin.rco in dev_flash<br>
+<b>/clock.ps3?random</b> - set to use random system_plugin.rco<br>
+<b>/clock.ps3?disable</b> - disable remap & use default system_plugin.rco in /dev_flash<br>
+<b>/clock.ps3</b> - show current setting or next random system_plugin.rco<br>
+<b>/clock.ps3?next</b> - set next id<br>
+<b>/clock.ps3?prev</b> - set previous id<br>
+
 ```
 <#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.
 
