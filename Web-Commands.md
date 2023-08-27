@@ -40,7 +40,7 @@ Use `$USERID$` in the paths as placeholder to copy/rename/delete files in the cu
 
 The following commands are supported by webMAN's batch script files (text files with extension .bat) and the startup script commands: /dev_hdd0/boot_init.txt (runs when the plugin is loaded) and /dev_hdd0/autoexec.bat (runs after ftp/http servers)<br>
 <br>
-Note: The batch script files can be launched manually or via combo with /play.ps3<path>.bat
+Note: The batch script files can be launched manually or via combo with /play.ps3&lt;path>.bat
 
 The following script are executed automatically on events:
 <table>
@@ -346,10 +346,11 @@ If PS3MAPI is disabled all CFW syscalls are fully disabled and PS3MAPI server is
 
 NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy_ps3 always overwrites.
 ```
-<b>/copy.ps3/net0/***PS3***/&lt;anyfolder></b> - Create a Bluray ISO in hdd0 from a remote folder<br>
-<b>/copy.ps3/net0/***PS3***/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a Bluray ISO from a remote folder<br>
-<b>/copy.ps3/net0/***DVD***/&lt;anyfolder></b> - Create a DVD ISO in hdd0 from a remote folder<br>
-<b>/copy.ps3/net0/***DVD***/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a DVD ISO from a remote folder<br>
+
+<b>/copy.ps3/net0/`***PS3***`/&lt;anyfolder></b> - Create a Bluray ISO in hdd0 from a remote folder<br>
+<b>/copy.ps3/net0/`***PS3***`/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a Bluray ISO from a remote folder<br>
+<b>/copy.ps3/net0/`***DVD***`/&lt;anyfolder></b> - Create a DVD ISO in hdd0 from a remote folder<br>
+<b>/copy.ps3/net0/`***DVD***`/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a DVD ISO from a remote folder<br>
 
 <b>/cpy.ps3/&lt;path></b> - store path for copy operation using /paste.ps3<br>
 <b>/cut.ps3/&lt;path></b> - store path for move operation using /paste.ps3<br>
