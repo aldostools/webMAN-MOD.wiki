@@ -12,17 +12,23 @@ GAMES and GAMEZ folders are for PS3 games with decrypted files extracted from BD
 
 GAMEI folder is for PSN games extracted files from PKG files. Name the folders as TITLE ID or Content ID.
 ```
+
 prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/ext3/ext4 and exFAT devices.
 
 <table>
-<tr><td>Content Type<td>Path</tr>
+<tr><td>Content Type<td>Path<td>Video Tutorial</tr>
 <tr><td><b>PS3</b><br>
 *.ISO<br>
 *.ISO.# (split-ISO)<br>
 <td>/dev_hdd0/PS3ISO<br>
 /dev_usb***/PS3ISO<br>
 /ntfs*/PS3ISO<br>
-/net*/PS3ISO</tr>
+/net*/PS3ISO
+<td>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/iSt6VpxE2c8)](https://youtu.be/iSt6VpxE2c8)
+
+</tr>
 <tr><td><b>PS3</b><br>
 JB folders
 <td>/dev_hdd0/GAMES<br>
@@ -40,7 +46,12 @@ HEN: *.BIN.ENC only<td>
 <br>
 /dev_usb***/PS2ISO (this copy the content to hdd0)<br>
 /ntfs*/PS2ISO (this copy the content to hdd0)<br>
-/net*/PS2ISO (this copy the content to hdd0)</tr>
+/net*/PS2ISO (this copy the content to hdd0)
+<tr>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/YDxw6ukKIbo)](https://youtu.be/YDxw6ukKIbo)
+
+</tr>
 <tr><td><b>PS2 SingStar discs</b><br>**Requires full edition<td>
 /dev_hdd0/PS2DISC<br>/dev_usb***/PS2DISC<br>Extract the PS2 discs as folders in /PS2DISC<br>
 Use /mount.ps2&lt;path> to mount the image as /dev_ps2disc<br>
@@ -103,7 +114,13 @@ Note: This folder is read-only.<br>
 /ntfs*/packages<br>
 /ntfs*/Packages<br>
 /ntfs*/PKG<br>
-/net*/PKG</tr>
+/net*/PKG
+<td>
+How to Install PS3 PKG Files from exFAT & NTFS USB Drives with Large 4 GB+ PKG Support!
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/wOxQBuoefQg)](https://youtu.be/wOxQBuoefQg)
+
+</tr>
 <tr><td>Fake ISO (prepISO)<td>/ntfs*/VIDEO (*.mp4, *.avi)<br>
 /ntfs*/MOVIES (*.mp4, *.avi)<br>
 /ntfs*/MUSIC (*.mp3)<br>
