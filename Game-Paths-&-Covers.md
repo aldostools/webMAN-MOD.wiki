@@ -47,7 +47,7 @@ HEN: *.BIN.ENC only<td>
 /dev_usb***/PS2ISO (this copy the content to hdd0)<br>
 /ntfs*/PS2ISO (this copy the content to hdd0)<br>
 /net*/PS2ISO (this copy the content to hdd0)
-<tr>
+<td>
 
 [![](https://markdown-videos-api.jorgenkh.no/youtube/YDxw6ukKIbo)](https://youtu.be/YDxw6ukKIbo)
 
