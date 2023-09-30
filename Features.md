@@ -58,10 +58,10 @@
 - Automatic launch of game when mounted from XMB keeping pressed the X button
 - Automatic focus to category column & disc icon based on content type
 - Support for multiCD PSXISO games stored as ISO in HDD0 / USB FAT32. Eject/Insert a USB0 device to mount the next CD
+- It can mount PSX games with CD sector sizes: 2352, 2048, 2336, 2448, 2328, 2340, 2368
 - It can mount PSP games stored on exFAT/NTFS/ext2/3/4/NET devices without copy the file to the internal HDD (1.47.27) - Requires prepISO 1.27 or later
 - It can mount PS2 Classics games on PS2 Classic Launcher (`.BIN.ENC`)
-- It can mount PSX games with CD sector sizes: 2352, 2048, 2336, 2448, 2328, 2340, 2368
-- Automatic CONFIG creation for PS2ISOs and PS2 Classic using config database from ManaGunZ or the database of CONFIG created by the installer
+- Automatic CONFIG creation for PS2ISOs and PS2 Classic using config database from ManaGunZ or the database of PS2CONFIG created by the installer
 - Automatic patching of black listed PS2 demos (SCED***** & SLED*****, PS2 SOCOM games)
 - Scanning & launch of package files extracted to GAMEI folder on USB FAT32 & NET host. Folders' name can be title_id or content_id
 - Support for launch SELF applications via PKG/ROM Launcher or through the XMB icon: `★ app_home/PS3_GAME`
@@ -81,6 +81,7 @@
 - Enable selection of emulator for PS1 and PS2 on B/C consoles (`L2` = ps*_emu, `R2` = ps*_netemu, R1 = toggle emulator during mount process)
 - PS2 Launcher / PSP Launchers can be integrated into webMAN Games menu for easy access
 - Auto install / auto select PSP emulator for PSP games using decrypted MINIS.EDAT / MINIS2.EDAT
+- Support external `ps1_bios.bin` to improve PS1 games compatibility (select it through /setup.ps3)
 
 ### File management & navigation
 - Improvements on File Manager (file & folder icons, links to navigate faster, mount ISO, mount `net0/` or `net1/`, preview images, file truncation, copy/paste/delete files & folders)
