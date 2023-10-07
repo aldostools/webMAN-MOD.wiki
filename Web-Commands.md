@@ -214,6 +214,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 <tr><td>[PS2]<td>PS2 game extracted into a folder in /PS2DISC (needs a physical PS2 disc for disc swap)</tr>
 <tr><td>[netemu]<td>Mount ps2/psx game using ps1_netemu or ps2_netemu</tr>
 <tr><td>[psn]<td>Auto-map /dev_hdd0/game/[GAME_ID] to /dev_bdvd/PS3_GAME (if the folder does not exist)</tr>
+<tr><td>[bios]<td>Use external ps1_bios.bin on PS1 emulators</tr>
 </table>
 <b>/mount.ps3/&lt;dev-name>&name=CELL_FS_&lt;device>&fs=CELL_FS_&lt;file_system></b> - mounts new device<br>
 
