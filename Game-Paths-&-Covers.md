@@ -57,7 +57,7 @@ HEN: *.BIN.ENC only<td>
 Use /mount.ps2&lt;path> to mount the image as /dev_ps2disc<br>
 Requires a physical PS2 disc to trigger the insert/eject events
 </tr>
-<tr><td><b>PSX</b><br>
+<tr><td><b>PSX</b> (aka PS1, PSOne)<br>
 CUE/BIN, IMG/CCD, *.ISO, *.MDF<br>
 <br>
 <sub>CUE/BIN/LSD is supported on Mamba 8.4</li><br>
@@ -137,8 +137,10 @@ How to Install PS3 PKG Files from exFAT & NTFS USB Drives with Large 4 GB+ PKG S
 SPECIAL NOTES:
 - PS2 ISOs require to be encrypted as .BIN.ENC to play them on HEN. Use [PS2 Classics GUI](https://www.psx-place.com/resources/ps2-classics-gui.638/), [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [Apollo Save Tool](https://store.brewology.com/ahomebrew.php?brewid=321) to encrypt your PS2 ISO.
 - PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
+- PS1 games are mounted by default with ps1_emu.self. Use ps1_netemu option in /setup.ps3 or press R2 while mounting to select /ps1_netemu.self. PS1 Classics require to unmap the swapped PS1 emulators using /remap.ps3 or unchecking the ps1_netemu option and rebooting.
+- PS1 games now can use the external bios from /dev_hdd0/tmp/wm_res/ps1_bios.bin. The default external bios is PSXONPSP660.BIN, but the file can be replaced renaming the official PSX bios SCPH1001.bin, SCPH7002.bin, etc. to ps1_bios.bin
 - PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PSP_Remasters_Launcher.pkg)
-- ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) instaleld
+- ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) installed
 - Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/ps3netsrv_20220813.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 - Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
 - Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [IRISMAN](https://github.com/aldostools/IRISMAN/releases).
