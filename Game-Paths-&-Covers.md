@@ -171,6 +171,8 @@ The ISO must be MODE2/2352. Other unofficial sector sizes supported are: 2048, 2
 
 For PS2 Classics, the extension must be .BIN.ENC (all caps).
 
+PSX or PS2 disc images using multi .BIN files (or .BIN + .MP3) must be converted to single .BIN/.ISO image + .CUE file. If only the .BIN or .ISO exists (without a CUE file), only the data track (track 01) will be used. Some games fail when the audio tracks are unavailable.
+
 The ISO files stored in exFAT / NTFS need the file .ntfs[***] stored in: `/dev_hdd0/tmp/wmtmp`<br>
 These files are created by webMAN MOD (only for PS3ISO, PSXISO, BDISO, DVDISO) or prepISO (all supported folders).
 
