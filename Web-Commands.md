@@ -13,7 +13,7 @@ As a way to reduce considerably the time and effort needed to type the URLs and 
 Additionally DeViL303 found that just entering 0 in the PS3 browser acts as alias for http://localhost
 
 Here are various examples of short paths:
-```
+
 0/res = http://localhost/dev_blind/vsh/resource
 0/mod = http://localhost/dev_blind/vsh/module
 0/xmb = http://localhost/dev_blind/vsh/resource/explore/xmb
@@ -214,7 +214,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 <tr><td>[PS2]<td>PS2 game extracted into a folder in /PS2DISC (needs a physical PS2 disc for disc swap)</tr>
 <tr><td>[netemu]<td>Mount ps2/psx game using ps1_netemu or ps2_netemu</tr>
 <tr><td>[psn]<td>Auto-map /dev_hdd0/game/[GAME_ID] to /dev_bdvd/PS3_GAME (if the folder does not exist)</tr>
-<tr><td>[bios]<td>Use external ps1_bios.bin on PS1 emulators</tr>
+<tr><td>[bios]<td>Use external `/dev_hdd0/tmp/wm_res/ps1_bios.bin` on PS1 emulators</tr>
 <tr><td>[PAL]<td>Forces PAL video mode on PS1 games NTSC (requires Cobra 8.4 or later)</tr>
 <tr><td>[NTSC]<td>Forces NTSC video mode on PS1 games PAL (requires Cobra 8.4 or later)</tr>
 </table>
@@ -354,6 +354,8 @@ NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy
 <b>/copy.ps3/net0/`***PS3***`/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a Bluray ISO from a remote folder<br>
 <b>/copy.ps3/net0/`***DVD***`/&lt;anyfolder></b> - Create a DVD ISO in hdd0 from a remote folder<br>
 <b>/copy.ps3/net0/`***DVD***`/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a DVD ISO from a remote folder<br>
+
+TIP: Use `/copy.ps3/net0/PS3ISO/filename.iso` to make a local *decrypted backup* of the remote ISO images encrypted with redump or 3k3y keys.
 
 <b>/cpy.ps3/&lt;path></b> - store path for copy operation using /paste.ps3<br>
 <b>/cut.ps3/&lt;path></b> - store path for move operation using /paste.ps3<br>
