@@ -13,7 +13,7 @@ As a way to reduce considerably the time and effort needed to type the URLs and 
 Additionally DeViL303 found that just entering 0 in the PS3 browser acts as alias for http://localhost
 
 Here are various examples of short paths:
-
+```
 0/res = http://localhost/dev_blind/vsh/resource
 0/mod = http://localhost/dev_blind/vsh/module
 0/xmb = http://localhost/dev_blind/vsh/resource/explore/xmb
