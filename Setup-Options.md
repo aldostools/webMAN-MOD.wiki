@@ -4,6 +4,8 @@ Access `0/setup.ps3` from the PS3 Internet browser to configure the plugin setti
 
 From a remote PC, smarphone or tablet access `http://ps3-ip-address/setup.ps3`
 
+This page can be accessed from XMB > Game > webMAN MOD Setup > PS3 webMAN [Setup] or from sLaunchMOD / VSH menu.
+
 ![/setup.ps3](https://github.com/aldostools/webMAN-MOD/assets/974897/2915cf0e-c3cb-4f1c-9d72-c65af576e1bd)
 
 ## Scan for Content
@@ -31,6 +33,8 @@ Configure fan controller mode, target temperature, fan speed range (%), manual f
 
 More info: [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings)
 
+[ This section is shown expanded by default ]
+
 ## webMAN MOD Setup
 ![5](https://github.com/aldostools/webMAN-MOD/assets/974897/da6ea1b5-d8fb-4ca7-ab7e-8fb0103b4177)
 
@@ -42,6 +46,8 @@ Expand `webMAN MOD Setup` section to configure various settings related to start
 This section configures the webMAN Games menu on XMB, the covers, game title, auto-play options, cheats using Artemis engine, etc.
 
 IMPORTANT: It's highly recommended to check `Disable content scan on startup` after installation.
+
+[ This section is shown expanded by default ]
 
 ## IDPS & MEM Setup
 ![4](https://github.com/aldostools/webMAN-MOD/assets/974897/e508ef56-4d61-46f6-a961-5c204a08f4d7)
