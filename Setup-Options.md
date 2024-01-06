@@ -27,7 +27,7 @@ Next to each content type, there are additional options:
 Active up to 5 remote servers and configure the IP address and port (default 38008).
 
 ## Dynamic Fan Control
-![1](https://github.com/aldostools/webMAN-MOD/assets/974897/31331f58-485f-4447-b910-ae64ca33c910)
+![Dynamic Fan Control](https://github.com/aldostools/webMAN-MOD/assets/974897/31331f58-485f-4447-b910-ae64ca33c910)
 
 Configure fan controller mode, target temperature, fan speed range (%), manual fan speed, PS2 fan speed.
 
@@ -36,38 +36,71 @@ More info: [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Se
 [ This section is shown expanded by default ]
 
 ## webMAN MOD Setup
-![5](https://github.com/aldostools/webMAN-MOD/assets/974897/da6ea1b5-d8fb-4ca7-ab7e-8fb0103b4177)
+![webMAN MOD Setup](https://github.com/aldostools/webMAN-MOD/assets/974897/da6ea1b5-d8fb-4ca7-ab7e-8fb0103b4177)
 
 Expand `webMAN MOD Setup` section to configure various settings related to startup, sound, startup notification, apply noBD patch, disable background services, FTP password, restrict remote access to certain IP address, etc.
 
 ## webMAN Games menu
-![7](https://github.com/aldostools/webMAN-MOD/assets/974897/49002cfe-fc24-4e44-9fb7-f36f456446b5)
+![webMAN Games menu](https://github.com/aldostools/webMAN-MOD/assets/974897/49002cfe-fc24-4e44-9fb7-f36f456446b5)
 
 This section configures the webMAN Games menu on XMB, the covers, game title, auto-play options, cheats using Artemis engine, etc.
 
 IMPORTANT: It's highly recommended to check `Disable content scan on startup` after installation.
 
+* Covers: MM COVERS = Use local covers, ICON0.PNG = show PS3 default icon, DISC ICONS = show disc icons, ONLINE COVERS = show local+online covers<br>
+* Languages: XMB and web GUI language. Choose among 23 languages. Some modules are English only.
+* PARAM.SFO: Check to display game title from PARAM.SFO. Uncheck to display file name.<br>
+* Info: Select additional to information show on game lists: `Path` + `ID` + `Version` + `Tags` (ISO/PS3/PS2/PS1/HDD/NTFS/etc)<br>
+* Mount Info: 1=Show initial popup when game is mounted, 2=Show a popup when a game is mounted and on web commands<br>
+* XMB Media: Music=Play music when plugin start, Video=Play video when plugin start<br>
+* sMAN GUI: Check for sMAN GUI (blue+gray). Uncheck for original webMAN GUI (black+white)<br>
+* Artemis: Enable internal Artemis cheats engine<br>
+<br>
 [ This section is shown expanded by default ]
 
 ## IDPS & MEM Setup
-![4](https://github.com/aldostools/webMAN-MOD/assets/974897/e508ef56-4d61-46f6-a961-5c204a08f4d7)
+![IDPS & MEM Setup](https://github.com/aldostools/webMAN-MOD/assets/974897/e508ef56-4d61-46f6-a961-5c204a08f4d7)
 
 This section configures spoofing of IDPS & PSID, disable CFW syscalls at system startup, selects the extended content profile, memory usage during content scanning and folder listing, BD & DVD regions, video recording settings.
 
+Profile: selects the current extended content profile 1-4. This extends the scanning to GAMES_1, PS3ISO_1, PSXISO_1, ROMS_1, etc. for profile 1.<br>
+Use combo `SELECT`+`L3` (+`R2`=profile1, +`L2`=profile2, +`R1`=profile3, +`L1`=profile4) to scan the additional content. Reload XMB to see the changes.
+
 There are links to reset wmconfig.bin to the default values, clear `wmtmp` folder, delete history, rebuild system, access recovery menu, 
 
+More information about [webMAN memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage)
+
+Home lets define the path of a default application to mount in app_home when a game is unmounted.<br>
+`R2`+`START` will open the application, the web command or the URL defined as Home
+
 ## XMB/In-Game PAD Shortcuts
-![3](https://github.com/aldostools/webMAN-MOD/assets/974897/3ef660c6-c4d2-4848-83ed-ea96eea38101)
+![XMB/In-Game PAD Shortcuts](https://github.com/aldostools/webMAN-MOD/assets/974897/3ef660c6-c4d2-4848-83ed-ea96eea38101)
 
 This section lets disable specific PAD shortcuts that could cause conflicts with other applications.
 
 * PS3 DISC = Disable syscalls when a physical PS3 game disc is mounted 
 * CCAPI = Option to disable old CCAPI syscalls 200, 201, 202, 203, 204 (obsolete)
-* PS3MAPI = Enable or disable PS3MAPI server
+* PS3MAPI = Enable or disable PS3MAPI server. Restore CFW syscalls requires PS3MAPI enabled.
 
 Custom combo `R2`+`SQUARE` lets configure custom actions using [webMAN Commands](https://github.com/aldostools/webMAN-MOD/wiki/Web-Commands)
 
+<details>
+<summary>Predefined examples for <b>R2</b>+<b>SQUARE</b></summary><pre>
+/xmb.ps3$block_servers - Block access to PSN servers in LV2 memory
+/xmb.ps3$disable_syscalls?keep_ccapi - Disable CFW syscalls keeping syscalls 200, 201, 202, 203, 204
+/xmb.ps3$screenshot - Take screenshot of XMB
+/xmb.ps3$video - Play xmb video
+/xmb.ps3$music - Play xmb music
+/cpursx.ps3?mode - Toggle fan mode: manual / dynamic
+/klic.ps3?log - Toggle auto log of klicensees
+/refresh.ps3?xmb - Scan games (refresh XML) and reload XMB (requires app_home icon)
+/play.ps3?remoteplay - Start PS3 Remote Play for PSP/Vita
+/install_ps3/dev_hdd0/packages - Install packages in /dev_hdd0/packages (keep files)
+/beep.ps3;/move.ps3/dev_hdd0/vsh/task/*.pkg&to=/dev_hdd0/packages - Move downloaded pkg files stuck at 99% to Package Manager
+</pre>
+</details>
+
 ## Startup Delays
-![2](https://github.com/aldostools/webMAN-MOD/assets/974897/857968a8-16d0-421d-8995-eaa05b3e0558)
+![Startup Delays](https://github.com/aldostools/webMAN-MOD/assets/974897/857968a8-16d0-421d-8995-eaa05b3e0558)
 
 This section is used to extend the wait time for USB devices when the plugin is started.
