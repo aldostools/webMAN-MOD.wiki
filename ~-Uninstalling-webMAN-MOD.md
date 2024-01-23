@@ -3,7 +3,7 @@ This option will delete the plugin and the related files & folders used by webMA
 
 Alternatively the plugin can be uninstalled remotely via the web command: http://_PS3-IP-Address_/delete.ps3?uninstall
 
-TIP: Before uninstall the plugin, try reseting the settings to the default values deleting `/dev_hdd0/tmp/wm_config.bin` then reboot.
+> **TIP**: Before uninstall the plugin, try reseting the settings to the default values deleting `/dev_hdd0/tmp/wm_config.bin` then reboot.
 
 # Removing the Plugins
 To uninstall webMAN MOD manually delete the following plugins:
