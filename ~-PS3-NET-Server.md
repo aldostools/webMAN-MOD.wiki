@@ -1,10 +1,12 @@
 [ps3netsrv](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) is a server application used to stream content from a remote server to the PS3.
 
+Supports automatic decryption of encrypted PS3 ISO and folder conversion to PS3 ISO or standard ISO.
+
 It can work on wired and wireless LAN. For better results, it is recommended to use a [direct connection via ethernet cable RJ45](https://www.psx-place.com/threads/pkg-linker-tutorial-how-to-connect-pc-to-ps3-together-directly-via-ethernet-cable-rj45.17036/) between the PS3 and the server or a wired connection of the PS3 and the server to the router. Powerline network adapters are reported to have good results when the console is not close to the router.
 
+>NOTE: The communication is always started from the PS3. The server mounts the ISO or folder, and an ISO image is streamed to the PS3.
+
 Download: https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins
-.dke
-The communication is always started from the PS3. The server mounts the ISO or folder, and an ISO image is streamed to the PS3.
 
 Command line syntax:
 ````
@@ -14,6 +16,11 @@ ps3netsrv  [rootdirectory] [port] [whitelist]
 
  Whitelist: x.x.x.x, where x is 0-255 or *
  (e.g 192.168.1.* to allow only connections from 192.168.1.0-192.168.1.255)
+````
+
+ISO conversion / decryption command line syntax:
+````
+ps3netsrv  [game directory / encrypted iso] [PS3/ISO]
 ````
 
 # Features
@@ -32,6 +39,9 @@ ps3netsrv  [rootdirectory] [port] [whitelist]
 * Merge multiple paths into a single directory (list paths in folder_name.INI)
 * List files in specified directory and all subdirectories if the path ends with `//`
 * Remote file operations (stat, open, create, read, close, delete, mkdir, rmdir)
+* Convert game folder or directory to local ISO file (drag & drop the ISO or folder for easy conversion)
+* Decrypt encrypted PS3 ISO (using redump/3k3y encryption) into a new decrypted ISO
+
 
 # Content Directories
 You need to copy your content to the following optional folders in the shared directory or in the same folder of the ps3netsrv:
