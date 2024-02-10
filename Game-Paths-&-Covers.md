@@ -136,12 +136,12 @@ How to Install PS3 PKG Files from exFAT & NTFS USB Drives with Large 4 GB+ PKG S
 
 SPECIAL NOTES:
 - PS2 ISOs require to be encrypted as .BIN.ENC to play them on HEN. Use [PS2 Classics GUI](https://www.psx-place.com/resources/ps2-classics-gui.638/), [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [Apollo Save Tool](https://store.brewology.com/ahomebrew.php?brewid=321) to encrypt your PS2 ISO.
-- PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
+- PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
 - PS1 games are mounted by default with ps1_emu.self. Use ps1_netemu option in /setup.ps3 or press R2 while mounting to select /ps1_netemu.self. PS1 Classics require to unmap the swapped PS1 emulators using /remap.ps3 or unchecking the ps1_netemu option and rebooting.
 - PS1 games now can use the external bios from /dev_hdd0/tmp/wm_res/ps1_bios.bin. The default external bios is PSXONPSP660.BIN, but the file can be replaced renaming the official PSX bios SCPH1001.bin, SCPH7002.bin, etc. to ps1_bios.bin
-- PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/PSP_Remasters_Launcher.pkg)
+- PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PSP_Remasters_Launcher.pkg)
 - ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) installed
-- Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.44/ps3netsrv_20220813.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
+- Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/ps3netsrv_20240210.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 - Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
 - Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [IRISMAN](https://github.com/aldostools/IRISMAN/releases).
 - Subfolders are now permitted on remote ps3netsrv 20220326 or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
@@ -175,6 +175,9 @@ PSX or PS2 disc images using multi .BIN files (or .BIN + .MP3) must be converted
 
 The ISO files stored in exFAT / NTFS need the file .ntfs[***] stored in: `/dev_hdd0/tmp/wmtmp`<br>
 These files are created by webMAN MOD (only for PS3ISO, PSXISO, BDISO, DVDISO) or prepISO (all supported folders).
+
+PS3 ISOs encrypted with Redump/3k3y encryption require to be decrypted on using ps3netsrv 20240210 or later, or use Evilnat CFW 4.90.2 or later.
+Use a [.key / .dkey](https://ps3.aldostools.org/dkey.html) file to decrypt the ISO on-the-fly.
 
 # PS2 Config
 
