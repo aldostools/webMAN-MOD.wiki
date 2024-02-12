@@ -32,8 +32,7 @@ Among the tools included are:
 
 # Artermis
 
-Since build 1.47.41, the full edition includes a modified version of Artemis patch engine based on [ArtemisPS3 fork by bucanero]
-(https://bucanero.github.io/ArtemisPS3/). ArtemisPS3 was originally created by Lazy Bastard & [Dnawrkshp](https://github.com/Dnawrkshp/ArtemisPS3).
+Since build 1.47.41, the full edition includes a modified version of Artemis patch engine based on [ArtemisPS3 fork by bucanero](https://bucanero.github.io/ArtemisPS3/). ArtemisPS3 was originally created by Lazy Bastard & [Dnawrkshp](https://github.com/Dnawrkshp/ArtemisPS3).
 
 ## New Features
 
