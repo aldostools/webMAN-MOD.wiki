@@ -110,14 +110,14 @@ The script requires a blank line at the end of the file. Otherwise the last line
 (until 2 wildcards can be used for file search)<br>
 
 <b>/&lt;folder-name></b> - Shortcut to /dev_hdd0/game/&lt;folder> or /dev_hdd0/&lt;folder><br>
-(first search in path of current page, "home url" found in /setup.ps3 and in /dev_hdd0/xmlhost/game_plugin)<br>
+(first search in path of current page, "home url" found in [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#idps--mem-setup) and in /dev_hdd0/xmlhost/game_plugin)<br>
 ```
 Both ftp and web services and many web commands support short path aliases. e.g:<br>
 Use ftp://192.168.xx.xx/res to mount /dev_blind & access /dev_blind/vsh/resource<br>
 Use ftp://192.168.xx.xx/tmp to go to folder /dev_hdd0/tmp<br>
 Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /BLES80608, etc.<br>
 ```
-<b>/setup.ps3</b> - webMAN MOD settings<br>
+<b>/setup.ps3</b> - [webMAN MOD settings](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)<br>
 <b>/setup.ps3?</b> - reset settings<br>
 
 <b>/index.ps3</b> - list games in an HTML grid<br>
@@ -261,7 +261,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 
 <b>/app_home.ps3?&lt;path></b> - sets a path to ★ app_home/PS3_GAME or ★ PlayStation<br>
 
-<b>/net0</b> - remote shared folder of ps3netsrv (also /net1 to /net4)<br>
+<b>/net0</b> - remote shared folder of [ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) (also /net1 to /net4)<br>
 <b>/dev_hdd1</b> - mounts /dev_hdd1<br>
 <b>/dev_ntfs0</b> - mounts ntfs device<br>
 
