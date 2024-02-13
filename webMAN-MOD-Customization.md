@@ -78,7 +78,7 @@ If you plan to customize the images, I suggest to create your own theme pkg.
 ## Custom Skin
 webMAN MOD includes 2 GUI skins: webMAN (original) & sMAN GUI (default)
 
-Use ``/setup.ps3`` to choose the GUI that you find more convenient.
+Use [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#webman-games-menu) to choose the GUI that you find more convenient.
 
 The CSS and templates for sMAN GUI can be found in: /dev_hdd0/xmlhost/game_plugin
 
@@ -99,7 +99,7 @@ A list of the possible combos is listed in [this section](https://github.com/ald
 Create your own web page with your favorite games and common web commands.
 Set it as default home page on PS3 browser or bookmark it on the PC or smart phone.
 
-In ``/setup.ps3`` there is a place to enter that home URL and show it as a button on webMAN's GUI.
+In [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#idps--mem-setup) there is a place to enter that home URL and show it as a button on webMAN's GUI.
 
 
 ## Random XMB resources
