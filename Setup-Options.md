@@ -22,16 +22,16 @@ Next to each content type, there are additional options:
 * ps1_bios.bin = Use the external /dev_hdd0/tmp/wm_res/ps1_bios.bin instead of the default /dev_flash/ps1emu/ps1_rom.bin
 * Show PSP Launcher = lists the PSP Launcher in the PSP sub-folder for easier access
 * Show Video sub-folder = lists the RetroXMB videos in Bluray & DVD folder
-* wm_ignore.txt = configure the file names to ignore
+* wm_ignore.txt = configure the file names to ignore during the scanning for content
 
-Active up to 5 remote servers and configure the IP address and port (default 38008).
+Activate up to 5 remote servers and configure the IP address and port (default 38008). For more information on ps3netsrv visit [PS3 NET Server](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) section
 
 ## Dynamic Fan Control
 ![Dynamic Fan Control](https://github.com/aldostools/webMAN-MOD/assets/974897/31331f58-485f-4447-b910-ae64ca33c910)
 
 Configure fan controller mode, target temperature, fan speed range (%), manual fan speed, PS2 fan speed.
 
-More info: [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings)
+For more information visit: [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings)
 
 [ This section is shown expanded by default ]
 
@@ -45,7 +45,7 @@ Expand `webMAN MOD Setup` section to configure various settings related to start
 
 This section configures the webMAN Games menu on XMB, the covers, game title, auto-play options, cheats using Artemis engine, etc.
 
-IMPORTANT: It's highly recommended to check `Disable content scan on startup` after installation.
+⚠️IMPORTANT: It's highly recommended to check `Disable content scan on startup` after installation.
 
 * Covers: MM COVERS = Use local covers, ICON0.PNG = show PS3 default icon, DISC ICONS = show disc icons, ONLINE COVERS = show local+online covers<br>
 * Languages: XMB and web GUI language. Choose among 23 languages. Some modules are English only.
@@ -66,7 +66,7 @@ This section configures spoofing of IDPS & PSID, disable CFW syscalls at system 
 Profile: selects the current extended content profile 1-4. This extends the scanning to GAMES_1, PS3ISO_1, PSXISO_1, ROMS_1, etc. for profile 1.<br>
 Use combo `SELECT`+`L3` (+`R2`=profile1, +`L2`=profile2, +`R1`=profile3, +`L1`=profile4) to scan the additional content. Reload XMB to see the changes.
 
-There are links to reset wmconfig.bin to the default values, clear `wmtmp` folder, delete history, rebuild system, access recovery menu, 
+There are links to reset `/dev_htmp/tmp/wm_config.bin` to the default values, clear `wmtmp` folder, delete history, rebuild system, access recovery menu (NOR only) or toggle noBD mode.
 
 More information about [webMAN memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage)
 
