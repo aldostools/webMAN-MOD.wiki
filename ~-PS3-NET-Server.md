@@ -4,12 +4,12 @@ Supports automatic decryption of encrypted PS3 ISO and folder conversion to PS3 
 
 It can work on wired and wireless LAN. For better results, it is recommended to use a [direct connection via ethernet cable RJ45](https://www.psx-place.com/threads/pkg-linker-tutorial-how-to-connect-pc-to-ps3-together-directly-via-ethernet-cable-rj45.17036/) between the PS3 and the server or a wired connection of the PS3 and the server to the router. Powerline network adapters are reported to have good results when the console is not close to the router.
 
->NOTE: The communication is always started from the PS3. The server mounts the ISO or folder, and an ISO image is streamed to the PS3.
+>NOTE: The communication to ps3netsrv is always started from the PS3. The server mounts the ISO images directly; the folders are converted in memory to a virtual ISO. An ISO image is always streamed to the PS3 as /dev_bdvd.
 
 Download: https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins
 
 Command line syntax:
-````
+```syntax
 ps3netsrv  [rootdirectory] [port] [whitelist]
 
  Default port: 38008
@@ -19,26 +19,26 @@ ps3netsrv  [rootdirectory] [port] [whitelist]
 ````
 
 ISO conversion / decryption command line syntax:
-````
+```syntax
 ps3netsrv  [game directory / encrypted iso] [PS3/ISO]
 ````
 
 # Features
+* Support up to 5 PS3 clients concurrently
 * Configurable shared root directory (uses ps3netsrv path if the root directory is omitted)
 * Configurable port (38008 is used by default if port is omitted)
 * Start without command line parameters if GAMES, PS3ISO, PSXISO folders are found in ps3netsrv folder
 * List local server IP addresses
-* Support up to 5 PS3 clients concurrently
 * Remote IP address filtering: Whitelist IP addresses using wildcards
+* Remote file operations (stat, open, create, read, close, delete, mkdir, rmdir)
 * Remote directory listing (whole directory at once or by file) / include subdirectories
+* List files in specified directory and all subdirectories if the path ends with //
+* Merge multiple paths into a single directory (list paths in folder_name.INI)
 * Streaming of ISO images (CD-ROM, CD-ROM XA, DVD, Bluray or PS3 Blurays)
 * Detection of standard & non-standard CD sector sizes: 2048, 2352, 2336, 2448, 2328, 2368, 2340
 * Multi-part ISO support (ISO images split as *.iso.0, *.iso.1, etc.)
 * Realtime decryption of PS3 ISO images (3k3y & redump encrypted images)
 * Realtime conversion of mounted folder to virtual ISO (vISO)
-* Merge multiple paths into a single directory (list paths in folder_name.INI)
-* List files in specified directory and all subdirectories if the path ends with `//`
-* Remote file operations (stat, open, create, read, close, delete, mkdir, rmdir)
 * Convert game folder or directory to local ISO file (drag & drop the ISO or folder for easy conversion)
 * Decrypt encrypted PS3 ISO (using redump/3k3y encryption) into a new decrypted ISO
 
@@ -67,7 +67,7 @@ You need to copy your content to the following optional folders in the shared di
 The folders are converted to ISO on demand by ps3netsrv when they are mounted.<br>
 The folders require to have that specific name (in uppercase). Other folders be streamed too.
 
-Subfolders are now permitted using ps3netsrv 20220326 or later. Older versions require single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
+Subfolders are now permitted using ps3netsrv 20220326 or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
 
 # 3k3y/Redump Support
 
@@ -77,10 +77,10 @@ Keep in mind webMAN has a limitation for share directories and having .key/.iso 
 
 The 3k3y encrypted/decrypted ISO are detected checking the watermarks located at 0xF70 in the sectors 0 & 1 of the ISO.
 
-* Multi-part / split ISO (*.iso.0) are not supported. 
 * 3k3y (decrypted / encrypted) format is now supported (.iso).
 * Redump (encrypted) format is now supported (.iso & .dkey or .iso & .key). Keys can be in binary or hex format. 
-* Decrypted isos (along with all other origional features of ps3netsvr) are still supported.
+* Decrypted ISOs (along with all other origional features of ps3netsvr) are still supported.
+* Multi-part / split ISO (*.iso.0) are supported only as decrypted disc images.
 
 # Virtual Linked Directories
 
@@ -93,6 +93,8 @@ ps3netsrv supports listing files from other folder locations and devices attache
 * ROMS.INI
 
 A folder listing can include the content of sub-folders if the path contains or ends with `//`.
+
+>⚠️NOTE: "Scan remote directories" may cause scanning issues on some platforms. The option can be disabled in /setup.ps3
 
 # Supported Backup Managers
 There are 4 backup managers that support ps3netsrv protocol: multiMAN, webMAN, webMAN MOD and sMAN.<br>
@@ -112,9 +114,11 @@ Example: If you mount the folder **/net0/PKG**, the remote packages (*.pkg) can 
 # webMAN MOD Settings
 
 To scan the remote games, it's required to configure webMAN MOD with the IP address of the remote server and check the option Scan for LAN games/videos.
-![image](https://user-images.githubusercontent.com/974897/187074066-64f75722-3b60-439b-a5e4-2ac89063347c.png)
+![image](https://github.com/aldostools/webMAN-MOD/assets/974897/13fa4f12-2700-44ab-a385-85b3dce7903c)
 
 Up to 5 servers can be configured. If the server is not running during the content scanning, the server will be disabled in the settings until the next reboot.
+
+>⚠️NOTE: ps3netsrv must be running before start webMAN MOD. If ps3netsrv times out during the content scanning, the scan option for that remote server  will be auto-disabled until the next reboot.
 
 # Other ports / forks
 The ps3netsrv has been ported to multiple platforms (Windows, linux, FreeBSD, MacOS, PS3, Android, Java)<br>
