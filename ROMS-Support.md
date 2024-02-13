@@ -1,7 +1,7 @@
 # Configuration
 ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed. PKGLAUNCHER is installed automatically in the recent versions.
 
-The ROMS setting must be check-marked in the section "Scan for Content" of /setup.ps3
+The ROMS setting must be check-marked in the section "Scan for Content" of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
 
 ROMS are supported on internal hdd0, FAT32 USB devices, on ps3netsrv & using prepISO (ntfs/ext2/exFAT)
 
