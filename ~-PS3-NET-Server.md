@@ -113,10 +113,13 @@ Example: If you mount the folder **/net0/PKG**, the remote packages (*.pkg) can 
 
 # webMAN MOD Settings
 
-To scan the remote games, it's required to configure webMAN MOD with the IP address of the remote server and check the option Scan for LAN games/videos.
-![image](https://github.com/aldostools/webMAN-MOD/assets/974897/13fa4f12-2700-44ab-a385-85b3dce7903c)
+To scan the remote games, it's required to configure webMAN MOD with the IP address and port of the remote server and activate the game/video streaming in the section `Scan for content` of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options).
+
+![image](https://github.com/aldostools/webMAN-MOD/assets/974897/03eac0dc-94eb-4aab-9104-a8410c85cd8b)
 
 Activate up to 5 remote servers and configure the IP address and port (default 38008). The remote server will be ignored if the setting is not activated.
+
+Each server is mapped to the virtual paths `/net0`, `/net1`, `/net2`, `/net3` and `/net4` respectively.
 
 >⚠️NOTE: ps3netsrv must be running before start webMAN MOD. If ps3netsrv times out during the content scanning, the scan option for that remote server  will be auto-disabled until the next reboot.
 
