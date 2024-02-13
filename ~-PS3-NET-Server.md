@@ -84,7 +84,7 @@ The 3k3y encrypted/decrypted ISO are detected checking the watermarks located at
 
 # Virtual Linked Directories
 
-ps3netsrv supports listing files from other folder locations and devices attached to the server, and list them as if they are in a single directory, if the other folder locations are listed in an .INI file next to the folder. The setting file must be named as folder name + .INI. Each path should be listed in a separated line. They can be UNC paths, full path (drive letter + path) or relative path.
+ps3netsrv supports listing files from other folder locations and devices attached to the server, and list them as if they are in a single directory, if the full path of the other folder locations are listed in an .INI file next to the folder. The setting file must be named as folder name + .INI. Each path should be listed within the .INI file in a separated line. They can be UNC paths, full path (drive letter + path) or relative path.
 
 * PS3ISO.INI
 * PSXISO.INI
@@ -94,7 +94,7 @@ ps3netsrv supports listing files from other folder locations and devices attache
 
 A folder listing can include the content of sub-folders if the path contains or ends with `//`.
 
->⚠️NOTE: "Scan remote directories" may cause scanning issues on some platforms. The option can be disabled in /setup.ps3
+>⚠️NOTE: "Scan remote directories" may cause scanning issues on some platforms. The option can be disabled in [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
 
 # Supported Backup Managers
 There are 4 backup managers that support ps3netsrv protocol: multiMAN, webMAN, webMAN MOD and sMAN.<br>
@@ -116,7 +116,7 @@ Example: If you mount the folder **/net0/PKG**, the remote packages (*.pkg) can 
 To scan the remote games, it's required to configure webMAN MOD with the IP address of the remote server and check the option Scan for LAN games/videos.
 ![image](https://github.com/aldostools/webMAN-MOD/assets/974897/13fa4f12-2700-44ab-a385-85b3dce7903c)
 
-Up to 5 servers can be configured. If the server is not running during the content scanning, the server will be disabled in the settings until the next reboot.
+Activate up to 5 remote servers and configure the IP address and port (default 38008). The remote server will be ignored if the setting is not activated.
 
 >⚠️NOTE: ps3netsrv must be running before start webMAN MOD. If ps3netsrv times out during the content scanning, the scan option for that remote server  will be auto-disabled until the next reboot.
 
