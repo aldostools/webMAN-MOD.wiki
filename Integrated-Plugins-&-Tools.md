@@ -3,7 +3,7 @@
 - [VSH Menu plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/vsh_menu) : GUI to execute commands from any place on the XMB
 - [wm_proxy plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/wm_proxy) : Proxy that redirects XMB menu actions to web commands
 - [RAWSECISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/rawseciso) : Proxy that handles the SCSI requests by Cobra to access the ISO images stored in exFAT/NTFS devices
-- [NETISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/netiso) : Proxy that handles the SCSI requests by Cobra to access content stored in the remote servers (ps3netsrv)
+- [NETISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/netiso) : Proxy that handles the SCSI requests by Cobra to access content stored in the remote servers ([ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server))
 - [Video REC plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/video_rec) : Standalone plugin that records video from games. When used, webMAN MOD is unloaded to free memory.
 - [VshFpsCounter](https://github.com/TheRouletteBoi/RouLetteVshMenu/tree/standalone-fps-counter-v2) : FPS counter + system info OSD overlay by @TheRouLetteBoi 
 
@@ -20,7 +20,7 @@
 - [PS2CONFIG](https://store.brewology.com/get/homebrew.php?id=310&fid=2178) : Database of PS2 CONFIG files needed to improve the compatibility of certain PS2 games
 - [WM Themes](https://store.brewology.com/ahomebrew.php?brewid=310) : Set of packages that customize the look of the XMB icons used by webMAN MOD
 - [Reload XMB](https://store.brewology.com/get/homebrew.php?id=310&fid=2184) : PS3 application that forces the reload of XMB icons
-- [Boot MAMBA](https://github.com/aldostools/Resources/releases/tag/Addons) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86/4.87/4.88/4.89/4.90 with Cobra disabled
+- [Boot MAMBA](https://github.com/aldostools/Resources/releases/tag/Addons) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86 or Evilnat CFW 4.87/4.88/4.89/4.90 with Cobra disabled
 
 ## Launchers
 - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) : PS3 application required to launch PS2 Classics games in .BIN.ENC format
