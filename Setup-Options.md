@@ -71,7 +71,9 @@ There are links to reset `/dev_htmp/tmp/wm_config.bin` to the default values, cl
 More information about [webMAN memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage)
 
 Home lets define the path of a default application to mount in app_home when a game is unmounted.<br>
-`R2`+`START` will open the application, the web command or the URL defined as Home
+Home path can be used also to define the default search in path used by the web command `/<folder-name>`<br>
+
+`R2`+`START` will open the application, the web command or the URL defined in the Home path (e.g. /dev_hdd0/game/IRISMAN00)
 
 ## XMB/In-Game PAD Shortcuts
 ![XMB/In-Game PAD Shortcuts](https://github.com/aldostools/webMAN-MOD/assets/974897/3ef660c6-c4d2-4848-83ed-ea96eea38101)
