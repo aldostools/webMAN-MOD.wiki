@@ -6,7 +6,8 @@ It can work on wired and wireless LAN. For better results, it is recommended to 
 
 >NOTE: The communication to ps3netsrv is always started from the PS3. The server mounts the ISO images directly; the folders are converted in memory to a virtual ISO. An ISO image is always streamed to the PS3 as /dev_bdvd.
 
-Download: https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins
+Download: [ps3netsrv 20240210a](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/ps3netsrv_20240210.zip) / [Other platforms](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins)
+<hr>
 
 Command line syntax:
 ```syntax
@@ -48,9 +49,9 @@ You need to copy your content to the following optional folders in the shared di
 <table>
 <hr><td>Folder Name<td>Purpose<td>Contains
 <tr><td>GAMES<td>Games in folder format (files extracted from BDVD)<td>Folders
-<tr><td>PS3ISO<td>ISO images of PS3 blurays<td>ISO + Covers<br>ISO + Covers + .key<br>ISO + Covers + .dkey
-<tr><td>PSXISO<td>ISO images (CUE/BIN) of PS1 CDs.<td>ISO + Covers
-<tr><td>PS2ISO**<td>ISO images of PS2 DVDs or CDs.<td>ISO + Covers
+<tr><td>PS3ISO<td>ISO images of PS3 blurays<td>ISO + <a href="https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg">Covers</a><br>ISO + <a href="https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg">Covers</a> + <a href="https://github.com/aldostools/Resources/blob/main/REDUMP_KEY.7z">.key</a><br>ISO + <a href="https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg">Covers</a> + <a href="https://github.com/aldostools/Resources/blob/main/REDUMP_DKEY.7z">.dkey</a>
+<tr><td>PSXISO<td>ISO images (CUE/BIN) of PS1 CDs.<td>ISO + <a href="https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg">Covers</a>
+<tr><td>PS2ISO**<td>ISO images of PS2 DVDs or CDs.<td>ISO + <a href="https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg">Covers</a>
 <tr><td>PSPISO**<td>ISO images of PSP UMDs.<td>ISO + Covers
 <tr><td>BDISO<td>ISO images of video blurays (decrypted).<td>ISO + Covers
 <tr><td>DVDISO<td>ISO images of DVDs.<td>ISO + Covers
@@ -60,20 +61,22 @@ You need to copy your content to the following optional folders in the shared di
 <tr><td>MOVIES<td>Folder to store movies (MKV, DIVX, AVI, etc.).<td>Video Files
 <tr><td>MUSIC<td>Folder to store music (MP3, WMA, WAV, etc.).<td>Audio Files
 <tr><td>PICTURE<td>Folder to store photos (JPG, PNG, GIF, etc.)<td>Image Files
-<tr><td>REDKEY<td>Redump .key or .dkey for decryption of PS3 ISOs<td>.key files<br>.dkey files
+<tr><td>REDKEY<td>Redump .key or .dkey for decryption of PS3 ISOs<td><a href="https://github.com/aldostools/Resources/blob/main/REDUMP_KEY.7z">.key</a> files<br><a href="https://github.com/aldostools/Resources/blob/main/REDUMP_DKEY.7z">.dkey</a> files
 </table>
 ** These folders are supported only by webMAN MOD.
 <br><br>
-The folders are converted to ISO on demand by ps3netsrv when they are mounted.<br>
-The folders require to have that specific name (in uppercase). Other folders be streamed too.
-
-Subfolders are now permitted using ps3netsrv 20220326 or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
+<li>The folders require to have that specific name (in uppercase). Other folders can be streamed too.<br>
+<li>Subfolders are now permitted using ps3netsrv 20220326 or later.<br>
+<ul><i>Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.</i></ul>
+<li>The folders are always converted on demand to a virtual ISO in memory when they are mounted.<br>
+<li>Drag & drop a folder over <a href="https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/ps3netsrv_20240210.zip">ps3netsrv 20240210a</a> (or later) to create a local data disc ISO or a PS3 ISO image if a PS3_GAME/PARAM.SFO is found.<br>
+<br>
 
 # 3k3y/Redump Support
 
-ps3netsrv supports realtime decryption of 3k3y/redump PS3 isos. The redump iso must have to be in the "PS3ISO" folder and Redump .key or .dkey files have to be in the same folder of the PS3 ISO or in the "REDKEY" folder (with same name as the corresponding encrypted redump iso).
+ps3netsrv supports realtime decryption of 3k3y/redump PS3 isos. The Redump ISO must have to be in the "PS3ISO" folder and Redump [.key](https://github.com/aldostools/Resources/blob/main/REDUMP_KEY.7z) or [.dkey](https://github.com/aldostools/Resources/blob/main/REDUMP_DKEY.7z) files have to be in the same folder of the PS3 ISO or in the "REDKEY" folder (with same name as the corresponding encrypted redump iso).
 
-Keep in mind webMAN has a limitation for share directories and having .key/.iso or .dkey/.iso together can have you more quickly hit this limit.
+Keep in mind webMAN has a limitation for share directories and having [.key/.iso](https://ps3.aldostools.org/dkey.html) or [.dkey/.iso](https://ps3.aldostools.org/dkey.html) together can have you more quickly hit this limit.
 
 The 3k3y encrypted/decrypted ISO are detected checking the watermarks located at 0xF70 in the sectors 0 & 1 of the ISO.
 
@@ -81,6 +84,8 @@ The 3k3y encrypted/decrypted ISO are detected checking the watermarks located at
 * Redump (encrypted) format is now supported (.iso & .dkey or .iso & .key). Keys can be in binary or hex format. 
 * Decrypted ISOs (along with all other origional features of ps3netsvr) are still supported.
 * Multi-part / split ISO (*.iso.0) are supported only as decrypted disc images.
+
+Drag & drop the encrypted PS3 ISO over [ps3netsrv 20240210a](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/ps3netsrv_20240210.zip) (or later) to decrypt the ISO locally in the same folder of the source file.
 
 # Virtual Linked Directories
 
