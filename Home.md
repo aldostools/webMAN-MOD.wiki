@@ -42,6 +42,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
   * [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings) (Optional)
   * [Plugin Memory Usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) (Optional)
 * [Setup Game Paths & Covers](https://github.com/aldostools/webMAN-MOD/wiki/Game-Paths-&-Covers) - Use prepISO or `SELECT`+`L3` to refresh the game list.
+* [Setup PS3 NET Server](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) (Optional)
 
 ### Additional Addons (Optional)
 * [Apollo Save Tool](https://store.brewology.com/get/homebrew.php?id=321&fid=2369) - Use for Save Data management & PS2 Classics creation
