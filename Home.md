@@ -23,11 +23,37 @@ DeanK with his vast experience in GUI & Cobra API, initially developed 2 plugins
 Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https://github.com/zarh) developed a fork localized to [23 languages](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/pkgfiles/USRDIR/lang) and including IDPS/PSID spoofing. It was named webMAN-MOD. [aldostools](https://github.com/aldostools) joined the team adding new features -some of them make use of the new features in Cobra payload- and merging the contributions from other developers until the software product that we have today.
 
 # Quick installation Tutorial
-[![](https://markdown-videos-api.jorgenkh.no/youtube/TsJZNmthn8Q)](https://youtu.be/TsJZNmthn8Q)
+* Download webMAN MOD Installer and the optional Add-Ons from [Github](https://github.com/aldostools/webMAN-MOD/releases) or [Brewology](https://store.brewology.com/ahomebrew.php?brewid=310)
+  - [webMAN MOD Installer](https://store.brewology.com/get/homebrew.php?id=310&fid=2351) (required)
+  - [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) (optional) - Used to scan content in external HDD formatted in exFAT or NTFS
+  - [PSP Remasters Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2186) / [PSP Minis Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2185) (optional) - Used to launch PSP games in ISO format
+  - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) (optional) - Used to launch encrypted PS2 games on HEN/CFW
+  - [PS2 CONFIG Database](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2CONFIG.pkg) (optional) - Needed for auto-configure PS2 games on HEN only
+  - [Covers Pack for PS3 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg) (optional)
+  - [Covers Pack for PSX/PS2 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg) (optional)
+* Copy the package files to the root of a pendrive or USB storage formatted in FAT32 MBR
+* Install the packages from Package Manager > Install Packages > Standard
+* Complete the installation running webMAN MOD Installer 
+  - Keep pressing `L1` until reboot to install full edition
+  - Keep pressing `X` until reboot to install lite edition
 
-Additional configurations:
-* [Setup webMAN MOD Options](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
-* [Setup Game Paths & Covers](https://github.com/aldostools/webMAN-MOD/wiki/Game-Paths-&-Covers)
+### Additional configurations
+* [Setup webMAN MOD Options](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options) - Disable scan for content at startup then save.
+  * [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings) (Optional)
+  * [Plugin Memory Usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) (Optional)
+* [Setup Game Paths & Covers](https://github.com/aldostools/webMAN-MOD/wiki/Game-Paths-&-Covers) - Use prepISO or `SELECT`+`L3` to refresh the game list.
+
+### Additional Addons (Optional)
+* [Apollo Save Tool](https://store.brewology.com/get/homebrew.php?id=321&fid=2369) - Use for Save Data management & PS2 Classics creation
+* [Artemis](https://store.brewology.com/ahomebrew.php?brewid=291) - Use for select cheats for the built-in Artemis patch engine.
+- [IRISMAN](https://store.brewology.com/ahomebrew.php?brewid=250) - Use for dump ISO, download covers, advanced file management
+* [Movian](https://github.com/aldostools/Resources/releases/download/Addons/movianM7-deank-playstation3.pkg) - Use to play music & videos.
+- [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) - Use for dump ISO, download covers, advanced file management, PS2 Classics creation
+* [RetroArch CE](https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_CE.pkg) - Used to play ROMS
+
+### webMAN MOD Customization Addons (Optional)
+* [webMAN MOD Themes](https://github.com/aldostools/Resources/releases/tag/Themes) - Change icons in webMAN Games menu
+* [XMB Randomizers](https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers) - Change XMB style (lines, themes, sounds, etc)
 
 # Supported FW versions
 - Support on all custom firmwares with [Cobra](https://github.com/Evilnat/Cobra-PS3/tree/master/8.4) feature enabled (ver 4.46-[4.90 CEX](https://www.brewology.com/?p=4704), DEX & DECR)
@@ -81,7 +107,7 @@ Download one or 2 previous versions (e.g. .38, .37, .34, etc.) just in case the 
 NOTE: The latest builds are constantly updated every time a new commit is published. It's recommended to update only if you need a new feature or have issues with your current build.
 
 If the issue is still present in the previous builds, the issue could be caused by other elements:<br>
-1- It could be a bad configuration or corrupted. Try deleting `/dev_hdd0/tmp/wm_config.bin` and configure it again in `/setup.ps3`<br>
+1- It could be a bad configuration or corrupted. Try deleting `/dev_hdd0/tmp/wm_config.bin` and configure it again in [`/setup.ps3`]](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)<br>
 2- Other plugins or mods could be preventing the proper operation of webMAN MOD<br>
 Remove any other plugins from `/dev_hdd0/boot_plugins.txt` and test again without them loaded.<br>
 3- Mods to the system files done by users or homebrews often cause issues (a fresh FW update is usually suggested)<br>
