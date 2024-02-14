@@ -35,7 +35,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 * Install the packages from Package Manager > Install Packages > Standard
 * Complete the installation running webMAN MOD Installer (find the icon under Games column on XMB)
   - Keep pressing `L1` until reboot to install full edition
-  - Keep pressing `X` until reboot to install lite edition
+  - Keep pressing ` ✖ ` until reboot to install lite edition
 * After installation webMAN MOD Installer can be deleted (Optional)
 
 ### Additional configurations
@@ -59,7 +59,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 
 # Supported FW versions
 - Support on all custom firmwares with [Cobra](https://github.com/Evilnat/Cobra-PS3/tree/master/8.4) feature enabled (ver 4.46-[4.90 CEX](https://www.brewology.com/?p=4704), DEX & DECR)
-- Support on Evilnat firmware (ver 4.87.2-4.90 CEX, DEX, PEX, D-PEX)
+- Support on [Evilnat firmware](https://www.brewology.com/?p=4704) (ver 4.87.2-4.90 CEX, DEX, PEX, D-PEX)
 - Support on [REBUG firmware](https://mega.nz/folder/BVkghApB#A1D4MvJinaOCLoqUfxsFGw) with Cobra feature disabled (ver 4.84.2-4.86.1 CEX, DEX & DECR) 
 - Support on REBUG firmware with [Mamba](https://github.com/aldostools/mamba) loaded via boot_plugins_nocobra_kernel.txt (ver 4.86.1 CEX & 4.84.2 DEX) 
 - Support on [PS3HEN](https://www.brewology.com/?p=4576) on 4.82-4.84 OFW CEX & DEX and 4.84-4.90 HFW
@@ -70,7 +70,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 **IMPORTANT**: To support firmware 4.70 and lower, must recompile the project without LAST_FIRMWARE_ONLY in flags.h.
 
 - All PS3 Models (including all fat, Slim 20xx, 21xx, 25xx, 3xxx & SuperSlims 4xxx) are supported via [PS3HEN payload](http://ps3xploit.me)
-- All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3toolset.com) or the old [PS3Xploit Flash Writer](https://github.com/ps3xploit/flash-writer)<br>
+- All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3toolset.com) or PS3Xploit Flash Writer [[4.85](https://github.com/ps3xploit/flash-writer)] | [[4.90](https://aldostools.github.io/flashwriter)]<br>
   These include all fat, Slim 20xx, 21xx and certain 25xx models (which require [Minimum Version Checker](https://www.psx-place.com/resources/minverchk-minimum-version-checker.610/) or [BGToolset](http://ps3toolset.com) to confirm).<br>
   See *[http://www.psdevwiki.com/ps3/SKU_Models](http://www.psdevwiki.com/ps3/SKU_Models)* for CFW compatibility.
 
