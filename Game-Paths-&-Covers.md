@@ -4,7 +4,7 @@ The following table lists the standard paths scanned by webMAN MOD for listing t
 
 The ISO folders support a single level of subdirectories, including subfolders on NET folders. Read special notes bellow.
 
-> IMPORTANT: The number of games listed per category (PS3, PS2, PS1, etc.) is limited by the plugin memory configuration. Approximately 100 games per each 64KB allocated. Check the [plugin memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) section for more details about the different memory profiles in /setup.ps3
+> IMPORTANT: The number of games listed per category (PS3, PS2, PS1, etc.) is limited by the plugin memory configuration. Approximately 100 games per each 64KB allocated. Check the [plugin memory usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) section for more details about the different memory profiles in [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#idps--mem-setups)
 
 /dev_ms, /dev_cf, /dev_sd are also supported on phat models where it says /dev_usb***
 ```
@@ -74,7 +74,12 @@ on native file systems: hdd0/usb/ms/sd/cf)</sub>
 /ntfs*/PSXGAMES<br>
 <br>
 /net*/PSXISO<br>
-/net*/PSXGAMES</tr>
+/net*/PSXGAMES
+<td>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/VuKTm34xh6A)](https://youtu.be/VuKTm34xh6A)
+
+</tr>
 <tr><td><b>PSP</b><br>
 *.ISO only<td>
 /dev_hdd0/PSPISO<br>
@@ -137,19 +142,19 @@ How to Install PS3 PKG Files from exFAT & NTFS USB Drives with Large 4 GB+ PKG S
 SPECIAL NOTES:
 - PS2 ISOs require to be encrypted as .BIN.ENC to play them on HEN. Use [PS2 Classics GUI](https://www.psx-place.com/resources/ps2-classics-gui.638/), [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [Apollo Save Tool](https://store.brewology.com/ahomebrew.php?brewid=321) to encrypt your PS2 ISO.
 - PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
-- PS1 games are mounted by default with ps1_emu.self. Use ps1_netemu option in /setup.ps3 or press R2 while mounting to select /ps1_netemu.self. PS1 Classics require to unmap the swapped PS1 emulators using /remap.ps3 or unchecking the ps1_netemu option and rebooting.
-- PS1 games now can use the external bios from /dev_hdd0/tmp/wm_res/ps1_bios.bin. The default external bios is PSXONPSP660.BIN, but the file can be replaced renaming the official PSX bios SCPH1001.bin, SCPH7002.bin, etc. to ps1_bios.bin
+- PS1 games are mounted by default with `ps1_emu.self`. Use the option **ps1_netemu** within `Scan for Content` section of [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#scan-for-content) or press `R2` while mounting to play PS1 games with `ps1_netemu.self`. PS1 Classics require to unmap the swapped PS1 emulators using /remap.ps3 or unchecking the option **ps1_netemu** and rebooting.
+- PS1 games now can use the external bios from `/dev_hdd0/tmp/wm_res/ps1_bios.bin`. The default external bios is PSXONPSP660.BIN, but the file can be replaced renaming the official PSX bios SCPH1001.bin, SCPH7002.bin, etc. to ps1_bios.bin
 - PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PSP_Remasters_Launcher.pkg)
 - ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) installed
 - Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/ps3netsrv_20240210.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 - Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
 - Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [IRISMAN](https://github.com/aldostools/IRISMAN/releases).
-- Subfolders are now permitted on remote ps3netsrv 20220326 or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
+- Subfolders are now permitted on remote [ps3netsrv 20220326](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
 
 # Artemis Game Patching Engine
 
 Since build 1.47.41 the Artemis game patching engine is included in the full edition.
-To use the option the Artemis setting must be enabled in /setup.ps3
+To use the option the Artemis setting must be enabled in [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#webman-games-menu)
 
 The cheats or codelist file must be placed into the same folder of the ISO or in /GAMES or /GAMEZ
 The `.ncl` file must be named like the game folder with .ncl appended or like the ISO with the file extension replaced.
@@ -166,18 +171,25 @@ The ISO file name should include the extension .ISO or .iso (.BIN, .IMG and .MDF
 For split or multi-part ISOs, the files must be 4GB or smaller. The extension must be: .ISO.# or .iso.# (where # is 0-63).
 All parts are recommended to have the same size, except the last part.
 
-For PSX games it is recommended to include the .CUE or .CCD file for information about the audio tracks.
-The ISO must be MODE2/2352. Other unofficial sector sizes supported are: 2048, 2336, 2448, 2328, 2340, 2368.
+For PS1 games (PSXISO) it is required to include the .CUE or .CCD file for information about the audio tracks.
+The ISO must be in MODE2/2352. Other unofficial sector sizes supported are: 2048, 2336, 2448, 2328, 2340, 2368.
 
-For PS2 Classics, the extension must be .BIN.ENC (all caps).
+PS2 disc images (PS2ISO) are non-encrypted ISO files copied to `/dev_hdd0/PS2ISO`. webMAN MOD can list these games from other devices, but the file always will be copied to the internal HDD when the game is mounted. PS2 games in ISO format only work on PS3 with Custom Firmware installed.
 
-PSX or PS2 disc images using multi .BIN files (or .BIN + .MP3) must be converted to single .BIN/.ISO image + .CUE file. If only the .BIN or .ISO exists (without a CUE file), only the data track (track 01) will be used. Some games fail when the audio tracks are unavailable.
+For PS2 Classics, the encrypted disc image the file extension must be .BIN.ENC (all caps). They should be placed also in `/dev_hdd0/PS2ISO`. These games require require to started with the `PS2 Classics Launcher`.
+
+PS1 or PS2 disc images using multi .BIN files (or .BIN + .MP3) must be converted to single .BIN/.ISO image + .CUE file. If only the .BIN or .ISO exists (without a CUE file), only the data track (track 01) will be used. Some games fail when the audio tracks are unavailable.
+
+PSP games (PSPISO) require to started with the `PSP Mini Launcher` or `PSP Remaster Launcher`.
 
 The ISO files stored in exFAT / NTFS need the file .ntfs[***] stored in: `/dev_hdd0/tmp/wmtmp`<br>
-These files are created by webMAN MOD (only for PS3ISO, PSXISO, BDISO, DVDISO) or prepISO (all supported folders).
+These files are created by webMAN MOD full/standard editions (only for PS3ISO, PSXISO, BDISO, DVDISO) or prepISO (all supported folders).
 
-PS3 ISOs encrypted with Redump/3k3y encryption require to be decrypted on using ps3netsrv 20240210 or later, or use Evilnat CFW 4.90.2 or later.
+PS3 ISOs encrypted with Redump/3k3y encryption require to be decrypted on using [ps3netsrv 20240210](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) or later, or use Evilnat CFW 4.90.2 or later.
 Use a [.key / .dkey](https://ps3.aldostools.org/dkey.html) file to decrypt the ISO on-the-fly.
+
+DVDISO or BDISO can be used to play multimedia content or store files (Data Disc). PKG files stored in exFAT/NTFS are listed as fake BDISO.
+
 
 # PS2 Config
 
@@ -191,7 +203,7 @@ If the file name of the PS2 ISO contains the game id enclosed in brackets, webMA
 ```
 Notice that there is a space before the square bracket or the parenthesis. The game ID must be upper case.
 
-You can disable this feature unchecking the option `Auto CONFIG` found hidden in `Scan for Content` of `/setup.ps3`
+You can disable this feature unchecking the option `Auto CONFIG` found hidden in `Scan for Content` of [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#scan-for-content)
 
 You can setup the CONFIG manually downloading the file from [https://ps3.aldostools.org/ps2config.html](https://ps3.aldostools.org/ps2config.html) and copying it to the same folder of the ISO with the same file name + `.CONFIG` (in caps). e.g.
 ```
@@ -269,7 +281,7 @@ For custom locations the user can define it in COVERS_PATH of the language file.
 
 The file name format is BLES12345.JPG or BLES12345.PNG (uppercase)
 
-webMAN MOD also can list the covers from an online server hosted FREE of cost to the community by @DeViL303. To use this feature select ONLINE COVERS in `/setup.ps3`
+webMAN MOD also can list the covers from an online server hosted FREE of cost to the community by @DeViL303. To use this feature select ONLINE COVERS in [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#webman-games-menu)
 
 It is highly recommended to install multiMAN's cover pack for faster response and reduce server traffic.
 
