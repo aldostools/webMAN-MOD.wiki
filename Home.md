@@ -25,20 +25,21 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 # Quick installation Tutorial
 * Download webMAN MOD Installer and the optional Add-Ons from [Github](https://github.com/aldostools/webMAN-MOD/releases) or [Brewology](https://store.brewology.com/ahomebrew.php?brewid=310)
   - **[webMAN MOD Installer](https://store.brewology.com/get/homebrew.php?id=310&fid=2351)** (required)
-  - [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) (optional) - Used to scan content in external HDD formatted in exFAT or NTFS
-  - [PSP Remasters Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2186) / [PSP Minis Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2185) (optional) - Used to launch PSP games in ISO format
-  - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) (optional) - Used to launch encrypted PS2 games on HEN/CFW
-  - [PS2 CONFIG Database](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2CONFIG.pkg) (optional) - Needed for auto-configure PS2 games on HEN only
+  - [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) (Optional) - Used to scan content in external HDD formatted in exFAT or NTFS
+  - [PSP Remasters Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2186) / [PSP Minis Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2185) (Optional) - Used to launch PSP games in ISO format
+  - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) (Optional) - Used to launch encrypted PS2 games on HEN/CFW
+  - [PS2 CONFIG Database](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2CONFIG.pkg) (Optional) - Needed for auto-configure PS2 games on HEN only
   - [Covers Pack for PS3 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg) (optional)
   - [Covers Pack for PSX/PS2 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg) (optional)
 * Copy the package files to the root of a pendrive or USB storage formatted in FAT32 MBR
 * Install the packages from Package Manager > Install Packages > Standard
-* Complete the installation running webMAN MOD Installer 
+* Complete the installation running webMAN MOD Installer (find the icon under Games column on XMB)
   - Keep pressing `L1` until reboot to install full edition
   - Keep pressing `X` until reboot to install lite edition
+* After installation webMAN MOD Installer can be deleted (Optional)
 
 ### Additional configurations
-* [Setup webMAN MOD Options](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options) - Disable scan for content at startup then save.
+* [Setup webMAN MOD Options](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options) - ⚠️Disable scan for content at startup then save.
   * [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings) (Optional)
   * [Setup PS3 NET Server](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) (Optional)
   * [Plugin Memory Usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) (Optional)
