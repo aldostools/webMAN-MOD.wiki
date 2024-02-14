@@ -144,7 +144,7 @@ SPECIAL NOTES:
 - PS2 encrypted games require to be launched through the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2_Classics_Launcher.pkg) (aka PS2 Classics Placeholder).
 - PS1 games are mounted by default with `ps1_emu.self`. Use the option **ps1_netemu** within `Scan for Content` section of [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#scan-for-content) or press `R2` while mounting to play PS1 games with `ps1_netemu.self`. PS1 Classics require to unmap the swapped PS1 emulators using /remap.ps3 or unchecking the option **ps1_netemu** and rebooting.
 - PS1 games now can use the external bios from `/dev_hdd0/tmp/wm_res/ps1_bios.bin`. The default external bios is PSXONPSP660.BIN, but the file can be replaced renaming the official PSX bios SCPH1001.bin, SCPH7002.bin, etc. to ps1_bios.bin
-- PSP games require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PSP_Remasters_Launcher.pkg)
+- PSP games (PSPISO) require to be launched through the [PSP minis Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PSP_Minis_Launcher.pkg) or [PSP Remaster Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PSP_Remasters_Launcher.pkg)
 - ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) installed
 - Remote ISOs and folder games require [ps3netsrv](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/ps3netsrv_20240210.zip) ([other platforms available](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv#docker-container))
 - Extracted GAMES and GAMEI files stored on /dev_usb*** cannot be greater than 4GB due a FAT32 limitation.
@@ -176,11 +176,9 @@ The ISO must be in MODE2/2352. Other unofficial sector sizes supported are: 2048
 
 PS2 disc images (PS2ISO) are non-encrypted ISO files copied to `/dev_hdd0/PS2ISO`. webMAN MOD can list these games from other devices, but the file always will be copied to the internal HDD when the game is mounted. PS2 games in ISO format only work on PS3 with Custom Firmware installed.
 
-For PS2 Classics, the encrypted disc image the file extension must be .BIN.ENC (all caps). They should be placed also in `/dev_hdd0/PS2ISO`. These games require require to started with the `PS2 Classics Launcher`.
+For PS2 Classics, the encrypted disc image the file extension must be .BIN.ENC (all caps). They should be placed also in `/dev_hdd0/PS2ISO`. These games require require to started with the [PS2 Classics Launcher](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2_Classics_Launcher.pkg).
 
 PS1 or PS2 disc images using multi .BIN files (or .BIN + .MP3) must be converted to single .BIN/.ISO image + .CUE file. If only the .BIN or .ISO exists (without a CUE file), only the data track (track 01) will be used. Some games fail when the audio tracks are unavailable.
-
-PSP games (PSPISO) require to started with the `PSP Mini Launcher` or `PSP Remaster Launcher`.
 
 The ISO files stored in exFAT / NTFS need the file .ntfs[***] stored in: `/dev_hdd0/tmp/wmtmp`<br>
 These files are created by webMAN MOD full/standard editions (only for PS3ISO, PSXISO, BDISO, DVDISO) or prepISO (all supported folders).
