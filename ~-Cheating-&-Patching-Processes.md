@@ -71,7 +71,7 @@ More information about Artemis can be found at (https://bucanero.github.io/Artem
 
 ## Using ArtemisPS3 with webMAN MOD
 
-- Go to /setup.ps3, check the Artemis option and save the settings.
+- Go to [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options), check the Artemis option and save the settings.
 - Install and launch [ArtemisPS3](https://store.brewology.com/ahomebrew.php?brewid=291) from the XMB.
 - Configure ArtemisPS3 to use webMAN MOD. It will simply exit to XMB instead of load the internal plugins.
 - Select your codes. Press `✖` on Start in the main menu
