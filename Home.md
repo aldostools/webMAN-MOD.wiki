@@ -16,7 +16,7 @@ Many companies found this was a new niche and tried to monetize this emerging ma
 
 In 2012 the [LV0 keys](https://wololo.net/2012/10/24/ps3-blown-open-scene-chaos-lv0-keys-leaked-and-working/) were leaked, leading the access to [4.x keys](https://wololo.net/2012/11/11/ps3-4-31-isoldr-lv2ldr-keys-released-install-cfw-on-almost-any-ps3/). Soon [flat_z](https://twitter.com/flat_z/status/294371165760274432) with other developers disclosed how to create custom [PSP minis](https://wololo.net/2013/04/09/psp-games-and-homebrews-running-on-the-ps3-through-a-hack/) and [PS2 Classics](https://www.psx-place.com/threads/old-repost-ps2-classics-algorithm-published-by-flatz.37344/) for CFW. Cobra-USB/ODE lost most of their competitive advantages and retired from the market. Months later STLcardsWS -from [PSX-PLACE](https://www.psx-place.com/threads/about-cobra-v7-xx-cfw-the-dongle-less-cobrausb.2389/)- contacted the Cobra Team for an interview and asked them why not release the source code now that the product was not longer profitable. Cobra Team accepted and released a raw version of [Cobra-USB 6.0](https://github.com/Joonie86/CobraUSB/tree/master/USB). After the first source code release, U$er then was able to create a plugin system out of the source. Weeks later, the lead programmer released in November 2013 a cleaned version of the [source code of Cobra 7.0](https://github.com/Joonie86/Cobra-7.00) along with the first <a title="based on CFW 4.46 Rogero">4.46 CFW Cobra</a> *dongle-less* and as bonus included new features like a boot plugins and NTFS ISO support making use of the [NTFS library](https://github.com/Estwald/libntfs_ext) developed by [Estwald](https://github.com/Estwald) -author of Iris Manager.
 
-With many <a title="4.46 Rogero, Habib, Ferrox, MLT, Rebug">CFWs 4.46 with Cobra support</a> available and a lot of information included in the source code released, a new revolution started in PS3 scene, starting with the development of custom plugins like webMAN. Rebug Team released subsequents versions of [Cobra payload](https://github.com/Joonie86/Cobra-7.3) merging the improvements from several developers like Habib, NzV, KW, DeanK and <a title="aldostools, Joonie, Haxxxen, Evilnat, Alexander, TheRouletteBoi, Bguerville, rancid-0, OsirisX">many others</a>. Now it's maintained by [Evilnat](https://github.com/Evilnat/Cobra-PS3).
+With many variations of <a title="4.46 Rogero, Habib, Ferrox, MLT, Rebug">CFW 4.46 with Cobra support</a> available and a lot of information included in the source code released, a new revolution started in PS3 scene, starting with the development of custom plugins like webMAN. Rebug Team released subsequents versions of [Cobra payload](https://github.com/Joonie86/Cobra-7.3) merging the improvements from several developers like Habib, NzV, KW, DeanK and <a title="aldostools, Joonie, Haxxxen, Evilnat, Alexander, TheRouletteBoi, Bguerville, rancid-0, OsirisX">many others</a>. Now it's maintained by [Evilnat](https://github.com/Evilnat/Cobra-PS3).
 
 DeanK with his vast experience in GUI & Cobra API, initially developed 2 plugins: [ftp server](https://deanbg.com/ftp_server.sprx) and a [web server](https://deanbg.com/web_server.sprx) that allowed mount games directly from XMB. The idea was clever & simple: generate an XMBML menu with links to the games and the local web server would receive the request to mount the selected game. Later to reduce memory usage, both plugins were merged into one open source plugin called "webftp_server" -or best known as [webMAN](https://www.deanbg.com/webMAN_1.4x). And more recently [sMAN](https://www.deanbg.com/sMAN_1.x)
 
@@ -24,7 +24,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 
 # Quick installation Tutorial
 * Download webMAN MOD Installer and the optional Add-Ons from [Github](https://github.com/aldostools/webMAN-MOD/releases) or [Brewology](https://store.brewology.com/ahomebrew.php?brewid=310)
-  - [webMAN MOD Installer](https://store.brewology.com/get/homebrew.php?id=310&fid=2351) (required)
+  - **[webMAN MOD Installer](https://store.brewology.com/get/homebrew.php?id=310&fid=2351)** (required)
   - [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) (optional) - Used to scan content in external HDD formatted in exFAT or NTFS
   - [PSP Remasters Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2186) / [PSP Minis Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2185) (optional) - Used to launch PSP games in ISO format
   - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) (optional) - Used to launch encrypted PS2 games on HEN/CFW
@@ -40,9 +40,9 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 ### Additional configurations
 * [Setup webMAN MOD Options](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options) - Disable scan for content at startup then save.
   * [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings) (Optional)
+  * [Setup PS3 NET Server](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) (Optional)
   * [Plugin Memory Usage](https://github.com/aldostools/webMAN-MOD/wiki/~-Plugin-Memory-Usage) (Optional)
 * [Setup Game Paths & Covers](https://github.com/aldostools/webMAN-MOD/wiki/Game-Paths-&-Covers) - Use prepISO or `SELECT`+`L3` to refresh the game list.
-* [Setup PS3 NET Server](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) (Optional)
 
 ### Additional Addons (Optional)
 * [Apollo Save Tool](https://store.brewology.com/get/homebrew.php?id=321&fid=2369) - Use for Save Data management & PS2 Classics creation
