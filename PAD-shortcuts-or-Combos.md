@@ -38,7 +38,7 @@ List Games for Extended Content Profile &lt;n> = 0, 1, 2, 3, 4, 5:<br>
 
 Note: If webMAN Games menu was accessed, you'll need to restart the console or reload XMB to see the changes.<br>
 
-The Extended Content Profile 5 shows the content of all the profiles. There is not a combo for it. Use `/setup.ps3`
+The Extended Content Profile 5 shows the content of all the profiles. There is not a combo for it. Use [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
 <hr>
 
 <b>`L2` + `L3` + `R3`</b> = Go to webMAN Games entry on XMB<br>
@@ -118,7 +118,7 @@ Hold <b>`L2` + `R2`</b> when system starts to prevent auto-mount last game on st
 
 <b>`L2` + `R2` + `L1` + `◯`</b> = Open System Info `/cpursx.ps3`<br>
 
-<b>`L2` + `R2` + `L1` + `R1` + `◯`</b> = Open Setup `/setup.ps3`<br>
+<b>`L2` + `R2` + `L1` + `R1` + `◯`</b> = Open Setup [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)<br>
 
 
 <H2>Quit & Restart</H2>
