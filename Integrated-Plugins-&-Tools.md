@@ -33,6 +33,7 @@
 - [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) : Optional. Use for dump ISO, download covers, advanced file management
 - [IRISMAN](https://store.brewology.com/ahomebrew.php?brewid=250) : Optional. Use for dump ISO, download covers, advanced file management
 - [Artemis](https://store.brewology.com/ahomebrew.php?brewid=291) : Optional. Use for select cheats for the built-in Artemis patch engine.
+- [Apollo Save Tool](https://store.brewology.com/get/homebrew.php?id=321&fid=2369) : Optional. Use for Save Data management & PS2 Classics creation
 
 # Tools 
 
