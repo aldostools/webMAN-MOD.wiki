@@ -22,6 +22,13 @@ DeanK with his vast experience in GUI & Cobra API, initially developed 2 plugins
 
 Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https://github.com/zarh) developed a fork localized to [23 languages](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/pkgfiles/USRDIR/lang) and including IDPS/PSID spoofing. It was named webMAN-MOD. [aldostools](https://github.com/aldostools) joined the team adding new features -some of them make use of the new features in Cobra payload- and merging the contributions from other developers until the software product that we have today.
 
+# Quick installation Tutorial
+[![](https://markdown-videos-api.jorgenkh.no/youtube/TsJZNmthn8Q)](https://youtu.be/TsJZNmthn8Q)
+
+Additional configurations:
+* [Setup webMAN MOD Options](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
+* [Setup Game Paths & Covers](https://github.com/aldostools/webMAN-MOD/wiki/Game-Paths-&-Covers)
+
 # Supported FW versions
 - Support on all custom firmwares with [Cobra](https://github.com/Evilnat/Cobra-PS3/tree/master/8.4) feature enabled (ver 4.46-[4.90 CEX](https://www.brewology.com/?p=4704), DEX & DECR)
 - Support on Evilnat firmware (ver 4.87.2-4.90 CEX, DEX, PEX, D-PEX)
