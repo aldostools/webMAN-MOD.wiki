@@ -67,7 +67,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 - Support on classic custom firmware with Mamba/PRXLoader (ver 3.41-4.90 CEX, DEX & DECR)
 - Support on classic custom firmware with PRXLoader (ver 3.41-4.90 CEX, DEX & DECR)
 
-**IMPORTANT**: To support firmware 4.70 and lower, must recompile the project without LAST_FIRMWARE_ONLY in flags.h.
+⚠️**IMPORTANT**: To support firmware 4.70 and lower, must recompile the project without LAST_FIRMWARE_ONLY in flags.h.
 
 - All PS3 Models (including all fat, Slim 20xx, 21xx, 25xx, 3xxx & SuperSlims 4xxx) are supported via [PS3HEN payload](http://ps3xploit.me)
 - All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3toolset.com) or PS3Xploit Flash Writer [[4.85](https://github.com/ps3xploit/flash-writer)] | [[4.90](https://aldostools.github.io/flashwriter)]<br>
@@ -106,15 +106,20 @@ The first thing that you always should try when a bug is found in webMAN MOD is 
 If that doesn't fix the issue, then go to the [webMAN MOD releases](https://github.com/aldostools/webMAN-MOD/releases)
 Download one or 2 previous versions (e.g. .38, .37, .34, etc.) just in case the latest build has some issues. It is recommended to uninstall the current version before installing a previous build.
 
-NOTE: The latest builds are constantly updated every time a new commit is published. It's recommended to update only if you need a new feature or have issues with your current build.
+💡 NOTE: The latest builds are constantly updated every time a new commit is published. It's recommended to update only if you need a new feature or have issues with your current build.
 
 If the issue is still present in the previous builds, the issue could be caused by other elements:<br>
-1- It could be a bad configuration or corrupted. Try deleting `/dev_hdd0/tmp/wm_config.bin` and configure it again in [`/setup.ps3`]](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)<br>
+1- It could be a bad configuration or corrupted. Try deleting `/dev_hdd0/tmp/wm_config.bin` and configure it again in [`/setup.ps3`](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)<br>
 2- Other plugins or mods could be preventing the proper operation of webMAN MOD<br>
-Remove any other plugins from `/dev_hdd0/boot_plugins.txt` and test again without them loaded.<br>
-3- Mods to the system files done by users or homebrews often cause issues (a fresh FW update is usually suggested)<br>
+<u>Remove any other plugins</u> from `/dev_hdd0/boot_plugins.txt` and test again without them loaded.<br>
+3- Mods to the system files done by users, homebrew stores or homebrews often cause issues (a fresh FW update is usually suggested)<br>
 4- Some issues could be related with external devices (disk, USB enclosure, cable, network, power, etc) or internal failures. Test moving the games to the internal disk or try replacing the external devices.<br>
 5- Ask for help in [PSX-PLACE forums](https://www.psx-place.com/forums) or open an issue reporting the bug. Include details about your current settings, game path and operating environment (HEN / CFW, CEX / DEX, FW version, PS3 model).
+
+If the system is freezing after some event, it's recommended to enable Cobra/HEN debug mode to capture the system log messages using [socat](http://www.dest-unreach.org/socat/).
+```
+socat -u udp-recv:18194 stdout
+```
 
 # Donations
 
