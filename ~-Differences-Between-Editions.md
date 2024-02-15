@@ -164,3 +164,11 @@ Custom editions with specific features added or removed can be built editing [fl
 `USE_INTERNAL_NTFS_PLUGIN` is now disabled. Requires the external plugin `/dev_hdd0/tmp/wm_res/raw_iso.sprx`
 
 For more info about the meaning of these features, refer to the [flags folder](https://github.com/aldostools/webMAN-MOD/tree/master/flags) in the project.
+
+# What Edition Should I Install?
+
+The full edition. It has all the features. If you need to free some memory, use `L1`+`R1`+`△` to switch to Lite edition which is also installed.
+
+By default webMAN MOD installs the standard edtion (Rebug/Cobra/PS3MAPI) except if you press `L1` to install the full edition or if the full edition was already installed.
+
+The online updater in `webMAN Games` > `webMAN Setup` > `Update menu` always installs the full edition.
