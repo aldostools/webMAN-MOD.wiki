@@ -1,9 +1,9 @@
 # webMAN MOD Editions
 webMAN MOD includes 4 editions of the plugin:
-* Rebug/Cobra/PS3MAPI Edition - The standard version installed by default. Includes the main features.
-* Full Edition - Includes all the standard features, plus advanced features. The online updater installs this.
-* Lite Edition - Includes only the basic features. Uses a reduced memory footprint.
-* Non-Cobra Edition - Only supports game backups in folder format. Use the versions above if Mamba is used.
+* **Rebug/Cobra/PS3MAPI Edition** - The standard version installed by default. Includes the main features.
+* **Full Edition** - Includes all the standard features, plus advanced features. The online updater always installs this.
+* **Lite Edition** - Includes only the basic features. Uses a reduced memory footprint.
+* **Non-Cobra Edition** - Only supports game backups in folder format. Use the versions above if Mamba is used.
 
 In summary: Lite Edition is English only, has no DECR support, supports CEX/DEX 4.82 & later, no scanning for remote games, no debugger, no ps3mapi GUI, limited web commands, exFAT/NTFS games supported only through prepISO. The memory footprint of the Lite Edition is about 400KB smaller than Full / Standard edition.
 
@@ -167,8 +167,8 @@ For more info about the meaning of these features, refer to the [flags folder](h
 
 # What Edition Should I Install?
 
-The full edition. It has all the features. If you need to free some memory, use `L1`+`R1`+`△` to switch to Lite edition which is also installed.
+**The full edition.** It has all the features. If you need to free some memory, use `L1`+`R1`+`△` to switch to Lite edition which is also installed. From Lite edition press the same combo to load again the full/standard edition without restart.
 
-By default webMAN MOD installs the standard edtion (Rebug/Cobra/PS3MAPI) except if you press `L1` to install the full edition or if the full edition was already installed.
+By default webMAN MOD installs the standard edition (Rebug/Cobra/PS3MAPI) except if you press `L1` to install the full edition or if the full edition was already installed.
 
 The online updater in `webMAN Games` > `webMAN Setup` > `Update menu` always installs the full edition.
