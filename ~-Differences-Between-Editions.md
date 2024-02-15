@@ -171,4 +171,4 @@ For more info about the meaning of these features, refer to the [flags folder](h
 
 By default webMAN MOD installs the standard edition (Rebug/Cobra/PS3MAPI) except if you press `L1` to install the full edition or if the full edition was already installed.
 
-The online updater in `webMAN Games` > `webMAN Setup` > `Update menu` always installs the full edition.
+The online updater in `webMAN Games` > `webMAN Setup` > `Update webMAN MOD` always installs the full edition.
