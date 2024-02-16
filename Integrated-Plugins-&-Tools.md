@@ -5,7 +5,7 @@
 - [RAWSECISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/rawseciso) : Proxy that handles the SCSI requests by Cobra to access the ISO images stored in exFAT/NTFS devices
 - [NETISO plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/netiso) : Proxy that handles the SCSI requests by Cobra to access content stored in the remote servers ([ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server))
 - [Video REC plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/video_rec) : Standalone plugin that records video from games. When used, webMAN MOD is unloaded to free memory.
-- [VshFpsCounter](https://github.com/TheRouletteBoi/RouLetteVshMenu/tree/standalone-fps-counter-v2) : FPS counter + system info OSD overlay by @TheRouLetteBoi 
+- [VshFpsCounter](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/VshFpsCounter) : FPS counter + system info OSD overlay by [TheRouLetteBoi](https://github.com/TheRouletteBoi/RouLetteVshMenu/releases/tag/fps-counter-2.7)
 
 # Addons Components
 
@@ -60,7 +60,7 @@
 - [PS3 Update database](https://ps3.aldostools.org/updates.html) - Collection of official PS3 updates for direct download
 - [PS3 Codelist database](https://ps3.aldostools.org/codelist.html) - Collection of PS3 [cheat codes](https://github.com/bucanero/ArtemisPS3/tree/master/docs/codes) for Artemis patch engine 
 - [LSD/SBI database for PSX](https://ps3.aldostools.org/lsd.html) - Collection of LibCrypt Subchannel Data for PSX games
-- [DKEY database](https://ps3.aldostools.org/dkey.html) - Redump's Decryption Keys for PS3 Disc Images (.dkey)
+- [DKEY database](https://ps3.aldostools.org/dkey.html) - Redump's Decryption Keys for PS3 Disc Images (.key/.dkey)
 
 
 ## Libraries
