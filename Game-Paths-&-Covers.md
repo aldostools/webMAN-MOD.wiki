@@ -23,8 +23,9 @@ prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/
 *.ISO.# (split-ISO)<br>
 <td>/dev_hdd0/PS3ISO<br>
 /dev_usb***/PS3ISO<br>
+/dev_hdd0/video<br>
 /ntfs*/PS3ISO<br>
-/net*/PS3ISO
+/net*/PS3ISO<br>
 <td>
 
 [![](https://markdown-videos-api.jorgenkh.no/youtube/iSt6VpxE2c8)](https://youtu.be/iSt6VpxE2c8)
@@ -33,10 +34,11 @@ prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/
 <tr><td><b>PS3</b><br>
 JB folders
 <td>/dev_hdd0/GAMES<br>
-/dev_hdd0/GAMEZ<br>
+/dev_hdd0/GAMEZ => voids /dev_hdd0/game<br>
 <br>
 /dev_usb***/GAMES<br>
 /dev_usb***/GAMEZ<br>
+/dev_usb***/GAMES_DUP<br>
 <br>
 /net*/GAMES<br>
 /net*/GAMEZ</tr>
@@ -47,7 +49,13 @@ HEN: *.BIN.ENC only<td>
 <br>
 /dev_usb***/PS2ISO (this copy the content to hdd0)<br>
 /ntfs*/PS2ISO (this copy the content to hdd0)<br>
-/net*/PS2ISO (this copy the content to hdd0)
+/net*/PS2ISO (this copy the content to hdd0)<br>
+<br>
+<u>OPL (Open-PS2-Loader) compatible:</u> (copied to hdd0)<br>
+/dev_usb***/CD<br>
+/dev_usb***/DVD<br>
+/ntfs*/CD<br>
+/ntfs*/DVD<br>
 <td>
 
 [![](https://markdown-videos-api.jorgenkh.no/youtube/YDxw6ukKIbo)](https://youtu.be/YDxw6ukKIbo)
@@ -225,7 +233,7 @@ e.g. If the VIDEO folder is detected, the Video column is selected after mount t
 
 
 # Covers
-A huge covers pack for webMAN MOD is available [here](https://www.psx-place.com/threads/multiman-cover-pack-v7-30.23748/) thanks to @DeViL303:
+~~A huge covers pack for webMAN MOD is available [here](https://www.psx-place.com/threads/multiman-cover-pack-v7-30.23748/) thanks to @DeViL303:~~
 
 UPDATE:
 * [Covers pack for PS3 Games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg)
