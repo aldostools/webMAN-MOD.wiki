@@ -46,8 +46,8 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 * [Setup Game Paths & Covers](https://github.com/aldostools/webMAN-MOD/wiki/Game-Paths-&-Covers) - Use prepISO or `SELECT`+`L3` to refresh the game list.
 
 ### Additional Addons (Optional)
-* [Apollo Save Tool](https://store.brewology.com/get/homebrew.php?id=321&fid=2369) - Use for Save Data management & PS2 Classics creation
-* [Artemis](https://store.brewology.com/ahomebrew.php?brewid=291) - Use for select cheats for the built-in Artemis patch engine.
+* [Apollo Save Tool PS3](https://store.brewology.com/get/homebrew.php?id=321&fid=2369) - Use for Save Data management & PS2 Classics creation
+* [Artemis PS3](https://github.com/aldostools/Resources/releases/download/Addons/ArtemisPS3-GUI-wMM.pkg) - Use for select cheats for the built-in Artemis patch engine.
 - [IRISMAN](https://store.brewology.com/ahomebrew.php?brewid=250) - Use for dump ISO, download covers, advanced file management
 * [Movian](https://github.com/aldostools/Resources/releases/download/Addons/movianM7-deank-playstation3.pkg) - Use to play music & videos.
 - [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) - Use for dump ISO, download covers, advanced file management, PS2 Classics creation
