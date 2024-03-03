@@ -34,7 +34,7 @@
 - Install packages from any folder using web command: `/install.ps3<path>`
 
 ### Localization & Regional settings
-- Translated into 23 languages
+- Translated into <a href="https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/updater/pkgfiles/USRDIR/lang" title="English, French, Italian, German, Spanish, Portuguese, Danish, Dutch, Bulgarian, Hungarian, Czech, Polish, Turkish, Russian, Slovak, Croatian, Arabic, Greek, Japanese, Korean, Chinese, Indonesian">23 languages</a> + custom language
 - Support for change BD/DVD region
 - Game listing using localized title in PARAM.SFO
 
@@ -68,10 +68,10 @@
 - Integrated external gameDATA allows installation of packages & game data on external USB drives
 - Integrated prepNTFS allows to scan PS3ISO, PSXISO, BDISO & DVDISO on NTFS devices without need to run prepISO/prepNTFS
 - Support for *.ntfs[BDFILE]* (fake ISO created by IRISMAN or prepISO/prepNTFS) - Used to play AVI/MP4 movies or install large packages stored on NTFS
-- Support to mount exFAT/NTFS games using raw_iso.sprx (rawseciso by Estwald) - Supports fake ISO
+- Support to mount exFAT/NTFS/ext2/3/4 games using raw_iso.sprx (rawseciso by Estwald) - Supports fake ISO
 - Option to mount ISO also in `app_home/PS3_GAME` icon
 - Support last_game.txt / autoboot on nonCobra edition
-- Auto install PKG mounted from exFAT/ext/NTFS (reduce steps needed to install a PKG)
+- Auto install PKG mounted from exFAT/NTFS/ext2/3/4 (reduce steps needed to install a PKG)
 - Experimental support for mount ISOs compressed in zip & 7-zip archives.
 - Gameboot per system emulator. Requires Multi Gameboot MOD by DeViL303. Supports 20 Gameboots animations.
 - Artemis game patching engine is included since build 1.47.41. The codelist .ncl is auto-copied when the game is started.
@@ -91,7 +91,7 @@
 - Support for MD5 hash verification of files stored on PS3 (internal HDD & USB FAT32 only)
 - Support edition of small text files (up to 1,300 bytes) via web
 - Folder size statistics & change permissions
-- Hex File Viewer (internal HDD/FAT32/NTFS/exFAT/ext2/3/4)
+- Hex File Viewer (internal HDD/FAT32/NTFS)
 - Experimental support for zip & unzip (rar, 7z, bz2, tgz, tar can be extracted). Requires `PKGLAUNCH` & `app_home/PS3_GAME` icon.
 - Unlock up to 8% more space on internal HDD using /unlockhdd.ps3 Thanks to 3141card (picard)
 
@@ -136,7 +136,7 @@
 ### Safety & security features
 - Improved temperature monitoring (max & min fan speed, auto#2 mode, improved algorithm for dynamic fan control)
 - Increased security: ADMIN mode blocks access to critical functions like /setup.ps3, /delete.ps3; Password for FTP server access; limit remote access to specific IP
-- dev_bdvd/PS3_UPDATE is redirected to prevent an accidental update if a game disc is inserted in the drive
+- /dev_bdvd/PS3_UPDATE is redirected to prevent an accidental update if a game disc is inserted in the drive
 - Extended Content Profile Grouping (v1.33.07) - common files + individual content (4 profiles)
 - Safe upload mode prevents a brick/semi-brick if power fails during ftp uploads to /dev_blind.
 - System update redirected to /dev_hdd0/ps3-updatelist.txt using internal proxy (allows to bypass FW version check on PSN login)
