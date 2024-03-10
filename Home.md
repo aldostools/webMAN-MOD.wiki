@@ -58,8 +58,8 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 * [XMB Randomizers](https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers) - Change XMB style (lines, themes, sounds, etc)
 
 # Supported FW versions
-- Support on all custom firmwares with [Cobra](https://github.com/Evilnat/Cobra-PS3/tree/master/8.4) feature enabled (ver 4.46-[4.91 CEX](https://www.brewology.com/?p=4704), DEX & DECR)
-- Support on [Evilnat firmware](https://www.brewology.com/?p=4704) (ver 4.87.2-4.91 CEX, DEX, PEX, D-PEX)
+- Support on all custom firmwares with [Cobra](https://github.com/Evilnat/Cobra-PS3/tree/master/8.4) feature enabled (ver 4.46-[4.91 CEX](https://www.brewology.com/?p=4745), DEX & DECR)
+- Support on [Evilnat firmware](https://www.brewology.com/?p=4745) (ver 4.87.2-4.91 CEX, DEX, PEX, D-PEX)
 - Support on [REBUG firmware](https://mega.nz/folder/BVkghApB#A1D4MvJinaOCLoqUfxsFGw) with Cobra feature disabled (ver 4.84.2-4.86.1 CEX, DEX & DECR) 
 - Support on REBUG firmware with [Mamba](https://github.com/aldostools/mamba) loaded via boot_plugins_nocobra_kernel.txt (ver 4.86.1 CEX & 4.84.2 DEX) 
 - Support on [PS3HEN](https://www.brewology.com/?p=4576) on 4.82-4.84 OFW CEX & DEX and 4.84-4.91 HFW
