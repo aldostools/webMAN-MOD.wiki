@@ -18,7 +18,7 @@ prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/
 
 <table>
 <tr><td>Content Type<td>Path<td>Video Tutorial</tr>
-<tr><td><b>PS3</b><br>
+<tr><td><b>PS3 ISO</b><br>
 *.ISO<br>
 *.ISO.# (split-ISO)<br>
 <td>/dev_hdd0/PS3ISO<br>
@@ -31,7 +31,7 @@ prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/
 [![](https://markdown-videos-api.jorgenkh.no/youtube/iSt6VpxE2c8)](https://youtu.be/iSt6VpxE2c8)
 
 </tr>
-<tr><td><b>PS3</b><br>
+<tr><td><b>PS3 GAME</b><br>
 JB folders
 <td>/dev_hdd0/GAMES<br>
 /dev_hdd0/GAMEZ => voids /dev_hdd0/game<br>
@@ -42,9 +42,9 @@ JB folders
 <br>
 /net*/GAMES<br>
 /net*/GAMEZ</tr>
-<tr><td><b>PS2</b><br>
-CFW: *.ISO, *.BIN.ENC<br>
-HEN: *.BIN.ENC only<td>
+<tr><td><b>PS2 ISO</b><br>
+*.ISO + *.CONFIG<br>
+CFW only<td>
 /dev_hdd0/PS2ISO<br>
 <br>
 /dev_usb***/PS2ISO (this copy the content to hdd0)<br>
@@ -59,6 +59,21 @@ HEN: *.BIN.ENC only<td>
 <td>
 
 [![](https://markdown-videos-api.jorgenkh.no/youtube/YDxw6ukKIbo)](https://youtu.be/YDxw6ukKIbo)
+
+</tr>
+<tr><td><b>PS2 Classics</b><br>
+*.BIN.ENC<br>
+<br>
+Play on HEN & CFW<br>
+Require PS2 Classics Launcher<td>
+/dev_hdd0/PS2ISO<br>
+<br>
+/dev_usb***/PS2ISO (this copy the content to hdd0)<br>
+/ntfs*/PS2ISO (this copy the content to hdd0)<br>
+/net*/PS2ISO (this copy the content to hdd0)<br>
+<td>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/T5MeNI7OAu4)](https://youtu.be/T5MeNI7OAu4)
 
 </tr>
 <tr><td><b>PS2 SingStar discs</b><br>**Requires full edition<td>
@@ -89,7 +104,7 @@ on native file systems: hdd0/usb/ms/sd/cf)</sub>
 [![](https://markdown-videos-api.jorgenkh.no/youtube/VuKTm34xh6A)](https://youtu.be/VuKTm34xh6A)
 
 </tr>
-<tr><td><b>PSP</b><br>
+<tr><td><b>PSP ISO</b><br>
 *.ISO only<td>
 /dev_hdd0/PSPISO<br>
 /dev_usb***/PSPISO<br>
@@ -113,7 +128,7 @@ on native file systems: hdd0/usb/ms/sd/cf)</sub>
 <br>
 /ntfs*/BDISO<br>
 /net*/BDISO</tr>
-<tr><td>PSN games<br>
+<tr><td><b>PSN games</b><br>
 (app_home/PS3_GAME icon is required)<td>
 /dev_hdd0/game<br>
 /dev_usb***/GAMEI<br>
@@ -135,16 +150,21 @@ How to Install PS3 PKG Files from exFAT & NTFS USB Drives with Large 4 GB+ PKG S
 [![](https://markdown-videos-api.jorgenkh.no/youtube/wOxQBuoefQg)](https://youtu.be/wOxQBuoefQg)
 
 </tr>
-<tr><td>Fake ISO (prepISO)<td>/ntfs*/VIDEO (*.mp4, *.avi)<br>
+<tr><td><b>Fake ISO</b> (prepISO)
+<td>/ntfs*/VIDEO (*.mp4, *.avi)<br>
 /ntfs*/MOVIES (*.mp4, *.avi)<br>
 /ntfs*/MUSIC (*.mp3)<br>
 /ntfs*/THEME (*.p3t)<br>
 /ntfs*/UPDATE (*.PUP)<br>
 /ntfs*/BDFILE (*.*)</tr>
-<tr><td>ROMS<td>
+<tr><td><b>ROMS</b><td>
 /dev_hdd0/ROMS<br>
 /dev_usb***/ROMS<br>
 <a href="https://github.com/aldostools/webMAN-MOD/wiki/ROMS-Support">See supported ROMS paths</a><br>
+<td>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/w69yiIGluo4)](https://youtu.be/w69yiIGluo4&t=480s)
+
 </tr>
 <table>
 
