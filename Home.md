@@ -62,7 +62,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 - Support on [Evilnat firmware](https://www.brewology.com/?p=4745) (ver 4.87.2-4.91 CEX, DEX, PEX, D-PEX)
 - Support on [REBUG firmware](https://mega.nz/folder/BVkghApB#A1D4MvJinaOCLoqUfxsFGw) with Cobra feature disabled (ver 4.84.2-4.86.1 CEX, DEX & DECR) 
 - Support on REBUG firmware with [Mamba](https://github.com/aldostools/mamba) loaded via boot_plugins_nocobra_kernel.txt (ver 4.86.1 CEX & 4.84.2 DEX) 
-- Support on [PS3HEN](https://www.brewology.com/?p=4576) on 4.82-4.84 OFW CEX & DEX and 4.84-4.91 HFW
+- Support on [PS3HEN](https://www.brewology.com/?p=4767) on 4.82-4.84 OFW CEX & DEX and 4.84-4.91 HFW
 - Support on classic custom firmware with [Mamba](https://github.com/aldostools/mamba) loaded via [IRISMAN](https://github.com/aldostools/IRISMAN/releases) (ver 3.41-4.91 CEX, DEX & DECR)
 - Support on classic custom firmware with Mamba/PRXLoader (ver 3.41-4.91 CEX, DEX & DECR)
 - Support on classic custom firmware with PRXLoader (ver 3.41-4.91 CEX, DEX & DECR)
