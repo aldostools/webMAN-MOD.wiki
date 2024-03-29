@@ -824,7 +824,7 @@ analogR_up, analogR_down, analogR_left, analogR_right
 PS3MAPI server is a real time modding (RTM) and basic debugging tool that lets access memory and control processes from another device.
 It can run on HEN or CFW offering similar features to other APIs and additional functions. However its performance is not the best compared to CCAPI or TMAPI.
 
-To enable PS3MAPI in `XMB/In-Game PAD Shortcuts` settings of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#xmbin-game-pad-shortcuts)
+Enable PS3MAPI server in `XMB/In-Game PAD Shortcuts` settings of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#xmbin-game-pad-shortcuts)
 
 ````HTML
 /<web command>
