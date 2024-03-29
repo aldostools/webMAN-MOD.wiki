@@ -819,3 +819,68 @@ analogR_up, analogR_down, analogR_left, analogR_right
 <b>/rebuild.ps3</b> - rebuild database<br>
 <b>/recovery.ps3</b> - enter into pseudo recovery mode (only works on NOR-FLASH PS3 consoles)<br>
 
+# PS3MAPI server commands
+
+PS3MAPI server is a real time modding (RTM) and basic debugging tool that lets access memory and control processes from another device.
+It can run on HEN or CFW offering similar features to other APIs and additional functions. However its performance is not the best compared to CCAPI or TMAPI.
+
+To enable PS3MAPI in `XMB/In-Game PAD Shortcuts` settings of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#xmbin-game-pad-shortcuts)
+
+````HTML
+/<web command>
+GET /<web command>
+DISCONNECT
+CORE GETVERSION
+SERVER GETVERSION
+CORE GETMINVERSION
+SERVER GETMINVERSION
+PS3 REBOOT
+PS3 SOFTREBOOT
+PS3 HARDREBOOT
+PS3 SHUTDOWN
+PS3 GETFWVERSION
+PS3 GETFWTYPE
+PS3 GETSYSINFO <id>
+PS3 NOTIFY <msg>&icon=<0-50>&snd=<0-9>
+PS3 BUZZER<0-9>
+PS3 LED <color> <mode>
+PS3 GETTEMP
+PS3 DISABLESYSCALL <sc-num>
+PS3 CHECKSYSCALL <sc-num>
+PS3 PDISABLESYSCALL8 <mode>
+PS3 PCHECKSYSCALL8
+PS3 DELHISTORY
+PS3 DELHISTORY+F
+PS3 REMOVEHOOK
+PS3 GETIDPS
+PS3 SETIDPS <part1> <part2>
+PS3 GETPSID
+PS3 SETPSID <part1> <part2>
+PROCESS GETNAME <pid>
+PROCESS GETALLPID
+PROCESS GETCURRENTPID
+MEMORY GET <pid> <offset> <size> <= Memory data is sent through data port
+MEMORY SET <pid> <offset>        <= New data is received through data port
+MEMORY PAYLOAD <pid> <payload-path>
+MEMORY PAYLOAD <pid> unload
+MEMORY PAGEALLOCATE <pid> <size> <page_size> <flags> <is_executable>
+MEMORY PAGEFREE <pid> <flags> <page_table_0> <page_table_1>
+MODULE GETNAME <pid> <prxid>
+MODULE GETFILENAME <pid> <prxid>
+MODULE UNLOAD <pid> <prx-id>
+MODULE LOAD <pid> <prx_path>
+MODULE LOADVSHPLUGS <slot> <prx-path>
+MODULE UNLOADVSHPLUGS <slot>
+MODULE GETVSHPLUGINFO <slot>
+MODULE GETSEGMENTS <pid> <prx-id>
+THREAD CREATE <pid> <page_table_0> <toc> <arg> <prio> <stack_size> <name>
+REGISTRY GET <regkey>
+REGISTRY SET <regkey> <value>
+TYPE <A/I>
+PEEKLV1 <address>
+PEEKLV2 <address>
+POKELV1 <address> <value>
+POKELV2 <address> <value>
+SYSCALL <syscall-number>|0x<hex-value>|<decimal-value>|<string-value>
+PASV
+````
