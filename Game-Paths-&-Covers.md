@@ -41,7 +41,11 @@ JB folders
 /dev_usb***/GAMES_DUP<br>
 <br>
 /net*/GAMES<br>
-/net*/GAMEZ</tr>
+/net*/GAMEZ<td>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/TsJZNmthn8Q)](https://youtu.be/TsJZNmthn8Q)
+
+</tr>
 <tr><td><b>PS2 ISO</b><br>
 *.ISO + *.CONFIG<br>
 CFW only<td>
@@ -113,21 +117,33 @@ on native file systems: hdd0/usb/ms/sd/cf)</sub>
 <br>
 /ntfs*/PSPISO (requires prepISO 1.26 or later)<br>
 <br>
-/net*/PSPISO (use latest ps3netsrv to mount it)</tr>
+/net*/PSPISO (use latest ps3netsrv to mount it)<td>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/-So7hhTOh9I)](https://youtu.be/-So7hhTOh9I)
+
+</tr>
 <tr><td><b>DVD</b><br>
 *.ISO, *.IMG, *.MDF<td>
 /dev_hdd0/DVDISO<br>
 /dev_usb***/DVDISO<br>
 <br>
 /ntfs*/DVDISO<br>
-/net*/DVDISO</tr>
+/net*/DVDISO<td>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/B40iTP2pPQc)](https://youtu.be/B40iTP2pPQc)
+
+</tr>
 <tr><td><b>BluRay</b><br>
 *.ISO, *.IMG, *.MDF<td>
 /dev_hdd0/BDISO<br>
 /dev_usb***/BDISO<br>
 <br>
 /ntfs*/BDISO<br>
-/net*/BDISO</tr>
+/net*/BDISO<td>
+
+[![](https://markdown-videos-api.jorgenkh.no/youtube/E3t5m6DUho8)](https://youtu.be/E3t5m6DUho8)
+
+</tr>
 <tr><td><b>PSN games</b><br>
 (app_home/PS3_GAME icon is required)<td>
 /dev_hdd0/game<br>
