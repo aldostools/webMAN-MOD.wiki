@@ -1,3 +1,9 @@
+<table>
+<tr>
+<td><img src="https://github.com/aldostools/webMAN-MOD/assets/974897/082c3060-3301-4999-bd6a-1d8d1c42f0ef">
+<td width=30%>💡 Print this cheat sheet and<br>place it near the PS3 console<p>You can find it in <a href="https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#xmbin-game-pad-shortcuts">/setup.ps3</a><p><p><p>✅ = Combos used often
+</table>
+
 <H2>General Combos</H2>
 
 <b>`SELECT` + `START`</b> = System information: Temperature, FW version, Payload, IP, Free HDD, Free RAM<br>
