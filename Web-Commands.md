@@ -287,6 +287,7 @@ http://localhost/syscall.ps3?838|/dev_hdd1|0|1 </b> - example of unmount hdd1
 ```
 <b>/xmb.ps3$disable_syscalls</b> - disable CFW syscalls<br>
 <b>/xmb.ps3$disable_syscalls?ccapi</b> - disable CFW syscalls (keeping ccapi syscalls)<br>
+<b>/syscall.ps3mapi?sce=1</b> - re-enable CFW syscalls if it's allowed<br>
 
 If PS3MAPI is enabled in XMB/In-Game PAD Shortcuts section, syscall 8 remains enabled (fake disabled) and games can be mounted.<br>
 If PS3MAPI is disabled all CFW syscalls are fully disabled and PS3MAPI server is not loaded.<br>
@@ -371,7 +372,7 @@ Note: <path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are n
 <b>/delete.ps3?history</b> - delete history files<br>
 <b>/delete.ps3?wmconfig</b> - delete /dev_hdd0/tmp/wmconfig.bin<br>
 <b>/delete.ps3?wmtmp</b> - delete /dev_hdd0/tmp/wmtmp<br>
-<b>/delete.ps3?reset</b> - delete /dev_hdd0/tmp/wmtmp and /dev_hdd0/tmp/wmconfig.bin<br>
+<b>/delete.ps3?wmreset</b> - delete /dev_hdd0/tmp/wmtmp and /dev_hdd0/tmp/wmconfig.bin<br>
 <b>/delete.ps3?uninstall</b> - delete files & folders installed by webMAN MOD<br>
 
 <b>/trunc.ps3/&lt;file-path></b> - truncate the content of a file<br>
@@ -811,6 +812,7 @@ analogR_up, analogR_down, analogR_left, analogR_right
 
 <b>/wait.ps3?&lt;secs></b> - wait n seconds. Can be used in a multi-commands request.<br>
 <b>/wait.ps3/&lt;path></b> - wait for a path or file. Maximum wait is 60 seconds.<br>
+<b>/wait.ps3?xmb</b> - wait for XMB. Maximum wait is 30 seconds.<br>
 
 <b>/cpursx_ps3</b> - show cpu/rsx temperature only<br>
 
