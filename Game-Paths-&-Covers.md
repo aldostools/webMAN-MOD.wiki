@@ -1,7 +1,7 @@
 # Game Paths
 
 The following table lists the standard paths scanned by webMAN MOD for listing the different content types supported.
-![image](https://github.com/aldostools/webMAN-MOD/assets/974897/776e1516-ba04-486e-8ece-eb84ddfb8fdb)
+![image](https://github.com/aldostools/webMAN-MOD/assets/974897/33971f67-c4f5-43a1-aad9-7a0cf3848748)
 
 The ISO folders support a single level of subdirectories, including subfolders on NET folders. Read special notes bellow.
 
