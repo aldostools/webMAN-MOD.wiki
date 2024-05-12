@@ -196,6 +196,7 @@ Use ?cover=<mode> as the last parameter if other parameters are used.
 
 <b>/mount.ps3?&lt;uri></b> - open an url in the PS3 browser (e.g. used to open page in autoboot)<br>
 <b>/mount_ps3/&lt;path></b> - mount path or ISO as /dev_bdvd and close response page (mount from XMB)<br>
+<b>/mount.ps3/&lt;path>?gm=&lt;num></b> - Specify which folder PS3_GMxx to mount in /app_home for multi-game ISO<br>
 *mount_ps3 also bypasses the check that prevents the mounting files in-game<br>
 
 Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel auto-play<br>
