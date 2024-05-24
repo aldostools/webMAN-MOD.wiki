@@ -172,6 +172,16 @@ Each core in RetroArch defines the allowed file extensions in the `info` files.
 
 PKGLAUNCH maps the emulator core based in the folder name. If the folder is not detected, a core will be mapped based on the file extension.
 
+# ROMS Alias
+Since version 1.47.46e it's possible to show a custom game name read from `gamelist.txt` placed in the same folder of the ROMS.
+This feature is useful for emulators that use romsets with specific names like FBA or MAME.
+
+This is an example of gamelist.txt. Add one game per line:
+
+romfile1.ext [description 1]
+romfile2.ext [description 2]
+romfile3.ext [description 3]
+
 # Covers & Media Files
 Since version 1.47.27 the ROMS support the display of the following custom media files when mounted:
 ```
