@@ -267,6 +267,20 @@ webMAN MOD detects when a DVDISO or BDISO contains a multimedia folder and selec
 **The detection is done in this order when the ISO has multiple folders.<br>
 e.g. If the VIDEO folder is detected, the Video column is selected after mount the ISO.
 
+## ROMS
+
+The ROMS files should be placed in a sub-folder per emulator or system under /ROMS folder. webMAN MOD looks for specific folder names.
+
+Check the [List of supported ROMS paths](https://github.com/aldostools/webMAN-MOD/wiki/ROMS-Support).
+
+Since version 1.47.46e it's possible to show a name is read from `gamelist.txt` placed in the same folder of the ROMS. 
+
+This is an example of `gamelist.txt`. Add one game per line:
+```
+romfile1.ext [description 1]
+romfile2.ext [description 2]
+romfile3.ext [description 3]
+```
 
 # Covers
 ~~A huge covers pack for webMAN MOD is available [here](https://www.psx-place.com/threads/multiman-cover-pack-v7-30.23748/) thanks to @DeViL303:~~
