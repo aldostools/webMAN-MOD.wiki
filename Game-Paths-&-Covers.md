@@ -273,7 +273,7 @@ The ROMS files should be placed in a sub-folder per emulator or system under /RO
 
 Check the [List of supported ROMS paths](https://github.com/aldostools/webMAN-MOD/wiki/ROMS-Support).
 
-Since version 1.47.46e it's possible to show a name is read from `gamelist.txt` placed in the same folder of the ROMS. 
+Since version 1.47.46e it's possible to show a custom game name read from `gamelist.txt` placed in the same folder of the ROMS.
 
 This is an example of `gamelist.txt`. Add one game per line:
 ```
