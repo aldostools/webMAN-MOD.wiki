@@ -267,11 +267,14 @@ webMAN MOD detects when a DVDISO or BDISO contains a multimedia folder and selec
 **The detection is done in this order when the ISO has multiple folders.<br>
 e.g. If the VIDEO folder is detected, the Video column is selected after mount the ISO.
 
-## ROMS
+# ROMS
 
-The ROMS files should be placed in a sub-folder per emulator or system under /ROMS folder. webMAN MOD looks for specific folder names.
+The ROMS files should be placed in sub-folders per emulator or system under /ROMS folder. webMAN MOD looks for specific folder names.
 
 Check the [List of supported ROMS paths](https://github.com/aldostools/webMAN-MOD/wiki/ROMS-Support).
+
+Make sure you have the scan devices and the ROMS option checked in [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#scan-for-content)
+![Scan for Content](https://github.com/aldostools/webMAN-MOD/assets/974897/0caf179b-81e1-42d8-9c48-2646a635576d)a
 
 Since version 1.47.46e it's possible to show a custom game name read from `gamelist.txt` placed in the same folder of the ROMS.
 
@@ -283,9 +286,7 @@ romfile3.ext [description 3]
 ```
 
 # Covers
-~~A huge covers pack for webMAN MOD is available [here](https://www.psx-place.com/threads/multiman-cover-pack-v7-30.23748/) thanks to @DeViL303:~~
 
-UPDATE:
 * [Covers pack for PS3 Games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg)
 * [Covers pack for PSX/PS2 Games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg)
 
