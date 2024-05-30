@@ -11,8 +11,21 @@ This page can be accessed from XMB > Game > webMAN MOD Setup > PS3 webMAN [Setup
 ## Scan for Content
 
 Expand the section `Scan for Content` to configure the USB ports and the content type allowed to be scanned.
-![Scan for Content](https://github.com/aldostools/webMAN-MOD/assets/974897/0caf179b-81e1-42d8-9c48-2646a635576d)
+![Scan for Content](https://github.com/aldostools/webMAN-MOD/assets/974897/191087aa-9998-4b0d-8430-efd8c41a6d7c)
 
+* /dev_hdd0/game scans PSN games stored in /dev_hdd0/game and list them is the folder PLAYSTATION®3
+* /dev_usb000 to /dev_usb007 scan for content in the selected USB devices formatted in FAT32. /dev_usb006 and /dev_usb007 are dynamic paths.
+* /dev_ntfs scans PS3, PS1, DVD and BD ISOs in NTFS drives (full/standard editions only). Uncheck and use prepISO for better results.
+
+```
+* PLAYSTATION®3 scan games in /GAMES, /GAMEZ and /PS3ISO.
+* PLAYSTATION®2 scan games in /PS2ISO in ISO or encrypted ISO (BIN.ENC) format. The external games are copied to internal HDD when mounted.
+* PLAYSTATION® scan CUE/BIN, CCD/IMG or ISO games in /PSXISO and /PSXGAMES
+* PLAYSTATION®PORTABLE scan ISO games in /PSPISO and /PSXGAMES (CSO/ZSO are not supported)
+* Blu-Ray™ scan data ISO or BD ISO images in /BDISO 
+* DVD Video scan DVD ISO images in /DVDISO. They are listed in Blu-ray™ and DVD menu.
+* ROMS scan the retro games in /ROMS [sub-directories](https://github.com/aldostools/webMAN-MOD/wiki/ROMS-Support).
+```
 Next to each content type, there are additional options:
 * /app_home = Add `★ app_home/PS3_GAME` or `★ PlayStation®3` on HEN. The option when enabled also mounts PS3 ISO on app_home.
 * GAMEI = Scan GAMEI folder. This option allows to mount extracted PSN packages from USB devices and ps3netsrv
@@ -38,7 +51,11 @@ For more information visit: [Fan Settings](https://github.com/aldostools/webMAN-
 ## webMAN MOD Setup
 ![webMAN MOD Setup](https://github.com/aldostools/webMAN-MOD/assets/974897/da6ea1b5-d8fb-4ca7-ab7e-8fb0103b4177)
 
-Expand `webMAN MOD Setup` section to configure various settings related to startup, sound, startup notification, apply noBD patch, disable background services, FTP password, restrict remote access to certain IP address, etc.
+Expand `webMAN MOD Setup` section to configure various settings related to startup, notification sounds, startup notification, apply noBD patch, disable background services, FTP password, restrict remote access to certain IP address, etc.
+
+* Disable FTP Service prevents the start of FTP server when the plugin loads. The default port 21 and inactivity timeout can be changed.
+* Disable NET Service prevents the start of the internal PS3NETSRV in port 38008
+* Disable remote access to FTP/WWW services prevents the access from remote addresses except the IP specified. Pwd specifies the FTP/Admin password.
 
 ## webMAN Games menu
 ![webMAN Games menu](https://github.com/aldostools/webMAN-MOD/assets/974897/49002cfe-fc24-4e44-9fb7-f36f456446b5)
