@@ -261,6 +261,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 <b>/unmap.ps3?src=/&lt;path></b> - unmap a remapped file/folder<br>
 
 <b>/app_home.ps3?&lt;path></b> - sets a path to ★ app_home/PS3_GAME or ★ PlayStation<br>
+<b>/app_home.ps3</b> - resets ★ app_home/PS3_GAME to the default mappings (same as `SELECT`+`🞅`)<br>
 
 <b>/net0</b> - remote shared folder of [ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) (also /net1 to /net4)<br>
 <b>/dev_hdd1</b> - mounts /dev_hdd1<br>
