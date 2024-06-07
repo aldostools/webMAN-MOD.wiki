@@ -125,7 +125,7 @@ Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /
 <b>/index.ps3?&lt;path></b> - list games stored on the specified path (e.g. /dev_hdd0/GAMES)<br>
 <b>/index.ps3?&lt;path>?&lt;text>  search game by path and name<br>
 
-<b>/games.ps3</b> - list games in the slider (mobile GUI)<br>
+<b>/games.ps3</b> - list games in the Coverflow slider (mobile GUI or DeViL303's GUI for PS3)<br>
 <b>/games.ps3?&lt;text></b> - list games containing the text<br>
 <b>/games.ps3?&lt;path></b> - list games stored on the path (e.g. /dev_hdd0/GAMES)<br>
 <b>/games.ps3?usr=&lt;n></b> - list games for extended content profile &lt;n> = 0, 1, 2, 3, 4, 5<br>
