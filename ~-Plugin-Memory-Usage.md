@@ -1,4 +1,7 @@
-Plugin Memory Usage allocated during scanning of XML (grouped content):
+webMAN Memory Usage sets the amount of memory allocated grouping of content in "webMAN Games" during scanning of games.
+
+In [Setup](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#idps--mem-setup) expand IDPS & MEM Setup.<br>
+![image](https://github.com/aldostools/webMAN-MOD/assets/974897/5d66e0a4-7333-45ab-939d-08d1b582dc02)
 
 => This is the memory allocated to each group when 3072KB [MC] is selected:
 * <b>PSX = 512KB</b> or 768KB if MAX PSX+ is selected (approx. +800 games)
@@ -37,8 +40,8 @@ TIP: The container ``4 - bg`` is recommended (this is the default setting since 
 
 ## How to change the Plugin Memory Usage
 
-1. Go to webMAN Setup, then select PS3 webMAN [Setup]<br>
-Or open http://0/setup.ps3 in the PS3 Internet browser
+1. Go to webMAN Setup, then select **PS3 webMAN [Setup]**<br>
+Or open [http://0/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options) in the PS3 Internet browser
 2. Expand the section **IDPS & MEM Setup**
 3. Click on the drop down list "webMAN memory usage [***KB]"
 4. Select the memory profile and save the settings.<br>
