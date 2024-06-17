@@ -2,8 +2,12 @@
 ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed. PKGLAUNCHER is installed automatically in the recent versions.
 
 The ROMS setting must be check-marked in the section "Scan for Content" of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
+![image](https://github.com/aldostools/webMAN-MOD/assets/974897/65069396-9852-4437-b2ec-735700ddb388)
+
 
 ROMS are supported on internal hdd0, FAT32 USB devices, on ps3netsrv & using prepISO (ntfs/ext2/exFAT)
+![image](https://github.com/aldostools/webMAN-MOD/assets/974897/244e2950-18d4-4680-af16-9ac60b263f52)
+
 
 _Notes:_
 - Some cores are only available on [RetroArch CE](https://store.brewology.com/ahomebrew.php?brewid=152).
@@ -177,25 +181,30 @@ Since version 1.47.46e it's possible to show a custom game name read from `gamel
 This feature is useful for emulators that use romsets with specific names like FBA or MAME.
 
 This is an example of gamelist.txt. Add one game per line:
-
+```
 romfile1.ext [description 1]
 romfile2.ext [description 2]
 romfile3.ext [description 3]
+```
 
 # Covers & Media Files
 Since version 1.47.27 the ROMS support the display of the following custom media files when mounted:
-```
-The current covers of ROMS in PNG format will be used as ICON0.PNG (JPG will show the default icon)
-<rom-full-path-without-file-extension>.png or <rom-full-path-without-file-extension>.PNG
-<rom-full-path-without-file-extension>.PIC1.PNG will be used as screen background (HD)
-<rom-full-path-without-file-extension>.PIC0.PNG will be used as screen background (SD)
-<rom-full-path-without-file-extension>.SND0.AT3 will be used background music on XMB
-<rom-full-path-without-file-extension>.ICON1.PAM will be used animated icon
-```
+
+The current covers of ROMS in PNG format will be used as ICON0.PNG (JPG will show the default icon)<br>
+`<rom-full-path-without-file-extension>`.PNG or `<rom-full-path-without-file-extension>`.png (320x176)<br>
+`<rom-full-path-without-file-extension>`.PIC1.PNG will be used as screen background [HD] (1920x1080)<br>
+`<rom-full-path-without-file-extension>`.PIC0.PNG will be used as overlay picture [HD only] (1000x560)<br>
+`<rom-full-path-without-file-extension>`.PIC2.PNG will be used as overlay picture [SD only] (310x250)<br>
+`<rom-full-path-without-file-extension>`.ICON1.PAM will be used for animated icon (320x176)<br>
+`<rom-full-path-without-file-extension>`.SND0.AT3 will be used for background music on XMB<br>
+
+Note: ICON1.PAM + SND0.AT3 should not exceed 2.4MB
 
 # Multi Gameboot Mod
 webMAN MOD supports custom gameboot per system when a ROM is mounted.
 This feature uses the `custom_render_plugin.rco` from DeViL303's [Multi Gameboot Mod](https://www.psx-place.com/threads/ps3-xmb-mod-now-have-individual-gameboots-for-each-emulator-system-homebrew-launched.33240/)
+
+[![20 Gameboots Animations](https://i.ytimg.com/vi/nYwdPTvZruk/mqdefault.jpg)](https://youtu.be/nYwdPTvZruk)
 
 This Mod is included in [Ultimate Toolbox by DeViL303](https://store.brewology.com/ahomebrew.php?brewid=326).
 
@@ -208,3 +217,4 @@ The following media files are copied to PKGLAUNCH when a game is mounted:
 ```
 
 *** is the 3 letter code of the emulator: rom, sns, nes, gba, gby, gen, neo, mam, fba, pce, ata, cmd, ids.
+
