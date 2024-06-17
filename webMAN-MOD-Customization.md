@@ -65,11 +65,13 @@ The menu options in webMAN Setup are found in `/dev_hdd0/game/XMBMANPLS/USRDIR/F
 </table>
 
 ## Custom Themes & Icons
-webMAN MOD comes with 4 themes packages available in /dev_hdd0/tmp/wm_res:
-[wm_theme_standard.pkg](https://store.brewology.com/get/homebrew.php?id=310&fid=2182) by deank / Berion
-[wm_theme_rebugification.pkg](https://store.brewology.com/get/homebrew.php?id=310&fid=2179) by Berion
-[wm_theme_metalification.pkg](https://store.brewology.com/get/homebrew.php?id=310&fid=2180) by Berion
-[wm_theme_flowerification.pkg](https://store.brewology.com/get/homebrew.php?id=310&fid=2181) by @aldostools
+webMAN MOD comes with 4 themes packages available in /dev_hdd0/tmp/wm_res:<br>
+[wm_theme_colorful.pkg](https://github.com/aldostools/Resources/releases/download/Themes/wm_theme_colorful.pkg) by @aldostools<br>
+[wm_theme_standard.pkg](https://github.com/aldostools/Resources/releases/download/Themes/wm_theme_standard.pkg) by deank / Berion<br>
+[wm_theme_rebugification.pkg](https://github.com/aldostools/Resources/releases/download/Themes/wm_theme_rebugification.pkg) by Berion<br>
+[wm_theme_metalification.pkg](https://github.com/aldostools/Resources/releases/download/Themes/wm_theme_metalification.pkg) by Berion<br>
+[wm_theme_flowerification.pkg](https://github.com/aldostools/Resources/releases/download/Themes/wm_theme_flowerification.pkg) by @aldostools<br>
+[wm_theme_OtakuBoy.pkg](https://github.com/aldostools/Resources/releases/download/Themes/wm_theme_OtakuBoy.pkg) by H3N7R1K<br>
 
 These themes update the icons in ``/dev_hdd0/tmp/wm_icons`` and ``/dev_hdd0/game/XMBMANPLS/USRDIR/IMAGES``
 
@@ -128,5 +130,5 @@ This feature requires the installation of [Multi Gameboot Mod v1.12](https://www
 
 [Multi Gameboot Mod package](https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_multi_gameboot_req_dev_blind_enabled.pkg) can be downloaded from [Resources](https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers)
 
-<div><a href="https://www.youtube.com/watch?v=nYwdPTvZruk"><img src="https://img.youtube.com/vi/nYwdPTvZruk/0.jpg" alt="20 Gameboot Animations Added for Different Disc types and Emulators"></a></div>
+<div><a href="https://www.youtube.com/watch?v=nYwdPTvZruk"><img src="https://img.youtube.com/vi/nYwdPTvZruk/mqdefault.jpg" alt="20 Gameboot Animations Added for Different Disc types and Emulators"></a></div>
 
