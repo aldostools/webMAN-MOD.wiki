@@ -144,7 +144,8 @@ Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /
 The cover modes are: icon0, online, mm, disc or none. The default is multiMAN mode.
 Use ?cover=<mode> as the last parameter if other parameters are used.
 ```
-<b>/reloadxmb.ps3</b> - Reloads XMB when the app is installed & show /index.ps3<br>
+<b>/reloadxmb.ps3</b> - Reloads XMB by logging out the user & logging in again. From version 1.46.47f and later.<br>
+<b>/reloadxmb.ps3?</b> - Reloads XMB when the app RELOADXMB is installed & show /index.ps3<br>
 <b>/refresh.ps3?xmb</b> - Scan for content and reload XMB if the app is installed<br>
 (The app /dev_hdd0/game/RELOADXMB/USRDIR/EBOOT.BIN must exist / install Reload_XMB.pkg)<br>
 
@@ -782,6 +783,10 @@ Example: `/pad.ps3?down_l1_l2_r1_r2_l3_hold`  &lt;= Use this QA combo on Network
 <b>/pad.ps3?cross=swap</b> - Swaps the behavior of `✖` and `◯` (PS3 is rebooted)<br>
 <b>/pad.ps3?circle=enter</b> - Sets `◯` as enter, `✖` as cancel  (PS3 is rebooted)<br>
 <b>/pad.ps3?circle=swap</b> - Swaps the behavior of `✖` and `◯` (PS3 is rebooted)<br>
+
+Since 1.47.46f wait & multi-pad commands are supported by a single call to /pad.ps3. For wait use: `|<seconds>|`
+
+Example: `/pad.ps3?cross|1|cross|5|circle` <= press `✖`, waits 1 second, press`✖` again, waits 5 seconds, press `◯`
 
 <b>/combo.ps3?&lt;button></b> - simulate press buttons without produce the pad event (used to call combos)<br>
 ```
