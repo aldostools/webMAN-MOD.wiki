@@ -42,6 +42,8 @@ The following commands are supported by webMAN's batch script files (text files 
 <br>
 Note: The batch script files can be launched manually or via combo with /play.ps3&lt;path>.bat
 
+Since `1.47.46h` the batch scripts support multiple script commands in one line separated by semi-color (;).
+
 The following script are executed automatically on events:
 <table>
 <tr><td><b>Script</b><td><b>Event</b></tr>
@@ -54,7 +56,9 @@ The following script are executed automatically on events:
 
 Script commands:
 ```
-if/elseif/else/end - block of commands for conditional execution
+# remmark
+
+if / elseif / else / end 🢤 block of commands for conditional execution
   if exist <path>
   if not exist <path>
   if L1
@@ -62,29 +66,42 @@ if/elseif/else/end - block of commands for conditional execution
   if titleid <titleid / pattern>
   if firmware <version>
   if Cobra / noCobra / Mamba / PS3HEN / Debug / DEX
+  if login / logout
+  if xmb / ingame
+  if count <value>
+  if copying/mounting
   abort if exist <path>
   abort if not exist <path>
+
+while <if-condition> / loop 🢤 nested loops are not supported
+continue / break 🢤 change loop flow
+
 :label
 goto label
-map <path>=<path> or map <path>,<path>
+
+map <path>=<path> / map <path>,<path>
 unmap <path>
+
 md <path>
 del <path>
-copy <path>=<dest> or copy <path>,<dest> - skip the files that already exist with the same file size.
-fcopy <path>=<dest> or fcopy <path>,<dest> - replace the files with the same file size.
-cpbk <path>=<dest> or fcopy <path>,<dest> - rename source to source + .bak after copy to destination
-move <path>=<dest> or move <path>,<dest>
-swap <path1>=<path2> or swap <path1>,<dest2>
-list <path>=<output-file> or list <path>,<output-file>
-ren <path>=<path>
+ren <path>=<dest> 🢤 rename source to destination path
+move <path>=<dest> / move <path>,<dest> 🢤 move files from from source path to destination path
+copy <path>=<dest> / copy <path>,<dest> 🢤 skip the files that already exist with the same file size.
+fcopy <path>=<dest> / fcopy <path>,<dest> 🢤 replace the files with the same file size.
+cpbk <path>=<dest> / fcopy <path>,<dest> 🢤 rename source to source + .bak after copy to destination path
+swap <path1>=<path2> / swap <path1>,<dest2>
+list <path>=<output-file> / list <path>,<output-file> 🢤 search files. Output: /dev_hdd0/tmp/wmtmp/filelist.txt
+
 wait <1-999 secs>
-wait <path> - wait for path. e.g. wait until file USB drive is mounted (timeout 5 secs)
-lwait <path> - long wait (timeout 10 secs)
-logfile <path> - Sets the file name for the log file
-log <text> - Writes a text to the log file (use with @info tag)
-popup <text>
+wait <path> 🢤 wait for path. e.g. wait until file USB drive is mounted (timeout 5 secs)
+lwait <path> 🢤 long wait (timeout 30 secs)
+
+logfile <path> 🢤 Sets the file name for the log file
+log <text> 🢤 Writes a text to the log file (use with @info tag)
+
+popup <text> 🢤 show popup notification
 beep1 / beep2 / beep3 / beep4 / ... / beep9
-mute coldboot - mutes the cold boot sound
+mute coldboot 🢤 mutes the cold boot sound
 ```
 
 All web commands can be used in the script:
