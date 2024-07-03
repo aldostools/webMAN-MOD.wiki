@@ -42,12 +42,12 @@ The following commands are supported by webMAN's batch script files (text files 
 <br>
 Note: The batch script files can be launched manually or via combo with /play.ps3&lt;path>.bat
 
-Since `1.47.46h` the batch scripts support multiple script commands in one line separated by semi-color (;).
+Since `1.47.46h` the batch scripts support loops & multiple script commands in one line separated by semi-color (;).
 ```SQL
 # Example of multi commands in one line
 while count 3
-  if login; popup 'User is logged‎‎‎‎‎‎‎‎‎ in'; end
-  if logout; popup 'User is logged out'; beep5; end
+  if login; popup 'User is logged‎‎‎‎‎‎‎‎‎ in'; continue; end
+  if logout; popup 'User is logged out'; break; end
 loop
 ```
 
