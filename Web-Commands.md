@@ -43,6 +43,13 @@ The following commands are supported by webMAN's batch script files (text files 
 Note: The batch script files can be launched manually or via combo with /play.ps3&lt;path>.bat
 
 Since `1.47.46h` the batch scripts support multiple script commands in one line separated by semi-color (;).
+```SQL
+# Example of multi commands in one line
+while count 3
+  if login; popup 'User is logged‎‎‎‎‎‎‎‎‎ in'; end
+  if logout; popup 'User is logged out'; beep5; end
+loop
+```
 
 The following script are executed automatically on events:
 <table>
@@ -55,7 +62,7 @@ The following script are executed automatically on events:
 </table>
 
 Script commands:
-```
+```S
 # remmark
 
 if / elseif / else / end 🢤 block of commands for conditional execution
@@ -85,7 +92,7 @@ unmap <path>
 md <path>
 del <path>
 ren <path>=<dest> 🢤 rename source to destination path
-move <path>=<dest> / move <path>,<dest> 🢤 move files from from source path to destination path
+move <path>=<dest> / move <path>,<dest> 🢤 move files from source path to destination path
 copy <path>=<dest> / copy <path>,<dest> 🢤 skip the files that already exist with the same file size.
 fcopy <path>=<dest> / fcopy <path>,<dest> 🢤 replace the files with the same file size.
 cpbk <path>=<dest> / fcopy <path>,<dest> 🢤 rename source to source + .bak after copy to destination path
