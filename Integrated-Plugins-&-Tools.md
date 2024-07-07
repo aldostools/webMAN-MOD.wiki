@@ -15,7 +15,7 @@
 
 ## Addons
 - [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) : tool that scans content stored in exFAT/NTFS/ext2/3/4 devices and prepares the settings files needed by RAWSECISO plugin
-- [ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) : Remote content distribution server for [Windows/linux](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/ps3netsrv_20240210.zip) and [other platforms](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) that uses Cobra's NETISO protocol for streaming of content
+- [ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) : Remote content distribution server for [Windows/linux](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.46/ps3netsrv_20240707.zip) and [other platforms](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) that uses Cobra's NETISO protocol for streaming of content
 - [PKG/ROM Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) : Executes PS3 applications and ROMS via [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152). Requires that the debug icon "★ app_home/PS3_GAME" be present on XMB
 - [PS2CONFIG](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2CONFIG.pkg) : Database of PS2 CONFIG files needed to improve the compatibility of certain PS2 games
 - [WM Themes](https://github.com/aldostools/Resources/releases/tag/Themes) : Set of packages that customize the look of the XMB icons used by webMAN MOD
