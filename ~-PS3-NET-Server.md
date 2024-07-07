@@ -101,6 +101,13 @@ A folder listing can include the content of sub-folders if the path contains or 
 
 >⚠️NOTE: "Scan remote directories" may cause scanning issues on some platforms. The option can be disabled in [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
 
+# MakeISO
+
+This is a tool based on ps3netsrv that lets create PS3ISO or DATA ISO by dragging the folders onto the application tool.
+<img src="https://github.com/aldostools/webMAN-MOD/assets/974897/8db12310-e14f-43a9-877f-dc2529689782" width=40%>
+
+The tool is included in the same directory of ps3netsrv. It's available for Windows & Linux.
+
 # Supported Backup Managers
 There are 4 backup managers that support ps3netsrv protocol: multiMAN, webMAN, webMAN MOD and sMAN.<br>
 You can find them on https://store.brewology.com/whatsnew.php
