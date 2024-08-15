@@ -274,7 +274,7 @@ The ROMS files should be placed in sub-folders per emulator or system under /ROM
 Check the [List of supported ROMS paths](https://github.com/aldostools/webMAN-MOD/wiki/ROMS-Support).
 
 Make sure you have the scan devices and the ROMS option checked in [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#scan-for-content)
-![Scan for Content](https://github.com/aldostools/webMAN-MOD/assets/974897/0caf179b-81e1-42d8-9c48-2646a635576d)a
+![Scan for Content](https://github.com/aldostools/webMAN-MOD/assets/974897/0caf179b-81e1-42d8-9c48-2646a635576d)
 
 Since version 1.47.46e it's possible to show a custom game name read from `gamelist.txt` placed in the same folder of the ROMS.
 
