@@ -1,4 +1,4 @@
-# webMAN MOD
+# webMAN MOD ![Current](https://img.shields.io/github/v/release/aldostools/webMAN-MOD?label=Current%20Release)
 
 webMAN MOD is a homebrew plugin for PlayStation®3 forked from the original webMAN/sMAN by DeanK with many features added.
 
@@ -123,5 +123,5 @@ socat -u udp-recv:18194 stdout
 
 # Donations
 
-💡 If you like webMAN MOD, then feel free to contribute with a *small donation*, I'd really appreciate it!
-   [https://www.paypal.me/aldostools](https://www.paypal.me/aldostools) (Funds are mainly to cover the high server costs)
+💡 If you like webMAN MOD, then feel free to contribute with a *small donation*, I'd really appreciate it!<br>
+   Donate @ [paypal.me/aldostools](https://www.paypal.me/aldostools) or buy me a coffee @ [ko-fi.com/aldostools](https://ko-fi.com/aldostools)
