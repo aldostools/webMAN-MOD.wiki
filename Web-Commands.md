@@ -784,13 +784,18 @@ This command refreshes the text persistently every 3 seconds. Use the `@info` ta
 <tr><td>@info22<td>IP Address</tr>
 <tr><td>@info23<td>User home directory</tr>
 <tr><td>@info24<td>Current version of webMAN MOD</tr>
+<tr><td>@info25<td>Blu-ray drive vendor and product identification</tr>
 </table>
 
 Tags with ids from 100-125 returns the same information without a label prefix<br>
 </details>
 </ul>
 <b>/notify.ps3mapi</b> - show an on-screen notification<br>
-
+<br>
+<b>/bdinfo.ps3</b> - Display blu-ray drive vendor and product identification<br>
+<b>/bdinfo.ps3/&lt;file-path></b> - Dump blu-ray drive vendor and product identification to file<br>
+<b>/bdinfo.ps3?0x&lt;device-id></b> - Send SCSI command INQUIRY to specific SCSI device<br>
+<br>
 <b>/chat.ps3</b> - chat in local network (this feature is not longer available on distributed binaries)<br>
 
 ## Gamepad Emulation
