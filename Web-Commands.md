@@ -766,7 +766,6 @@ This command refreshes the text persistently every 3 seconds. Use the `@info` ta
 <tr><td>@info5<td>display free disk space on /dev_ntfs0:</tr>
 <tr><td>@info6<td>Free memory</tr>
 <tr><td>@info7<td>Memory usage</tr>
-<tr><td>@info6<td>Free memory</tr>
 <tr><td>@info8<td>Syscall status</tr>
 <tr><td>@info9<td>CPU & RSX Temperature information + % fan speed</tr>
 <tr><td>@info10<td>Fan Mode</tr>
