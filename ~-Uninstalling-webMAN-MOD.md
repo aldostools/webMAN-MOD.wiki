@@ -45,6 +45,8 @@ Delete the following configuration folders used by webMAN MOD:
 /dev_hdd0/tmp/wm_lang
 /dev_hdd0/tmp/wm_icons
 /dev_hdd0/tmp/wm_combo
+/dev_hdd0/tmp/wm_ingame
+/dev_hdd0/tmp/extract
 /dev_hdd0/xmlhost/game_plugin
 /dev_hdd0/plugins/images
 ````
@@ -54,18 +56,25 @@ The following configuration files can be deleted if they exist:
 ````
 /dev_hdd0/boot_init.txt
 /dev_hdd0/autoexec.bat
+/dev_hdd0/ingame.bat
+/dev_hdd0/onxmb.bat
 /dev_hdd0/tmp/wm_config.bin
 /dev_hdd0/tmp/wm_noscan
 /dev_hdd0/tmp/wm_request
 /dev_hdd0/tmp/wm_netdisabled
 /dev_hdd0/tmp/wm_vsh_menu.cfg
 /dev_hdd0/tmp/log.txt
+/dev_hdd0/tmp/art.txt
+/dev_hdd0/tmp/art_l2.txt
+/dev_hdd0/tmp/art_r2.txt
+/dev_hdd0/tmp/art.log
 /dev_hdd0/classic_ps2
 ````
 
 # Customization Folders
 The following folders are used by webMAN MOD for XMB customization:
 ````
+/dev_hdd0/tmp/gameboot
 /dev_hdd0/tmp/coldboot
 /dev_hdd0/tmp/lines
 /dev_hdd0/tmp/impose
@@ -79,6 +88,7 @@ The following folders are used by webMAN MOD for XMB customization:
 # Related Applications
 The following applications can be deleted optionally from XMB (or the folder path)
 ````
+/dev_hdd0/game/BLES80616 <= prepISO
 /dev_hdd0/game/RELOADXMB <= Reload XMB
 /dev_hdd0/game/PKGLAUNCH <= ROMS/PKG Launcher
 /dev_hdd0/game/PS2CONFIG <= PS2 Configs Database
