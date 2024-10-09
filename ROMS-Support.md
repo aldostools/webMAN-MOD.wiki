@@ -13,6 +13,7 @@ _Notes:_
 - Some cores are only available on [RetroArch CE](https://store.brewology.com/ahomebrew.php?brewid=152).
 - NOT all cores play well on the PS3 (large majority play at full speed)
 - ROMS subfolders can be all uppercase, lowercase or first letter capitalized. i.e. `/ROMS/SNES`, `/ROMS/snes` or `/ROMS/Snes`
+- Since build 1.47.47, `/dev_hdd0/tmp/wm_res/roms_path.txt` can be used to specify which ROMS paths are allowed
 
 # ROMS Paths
 <table>
