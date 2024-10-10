@@ -321,7 +321,8 @@ The file name format for PS1 and PS2 is SLUS_123.45_COV.JPG or .PNG (uppercase)
 /dev_hdd0/game/BLES80608/USRDIR/covers/
 ```
 
-Other locations for covers files in <TITLE ID>.JPG or .PNG format can be:
+Other locations for covers files in `<TITLE ID>.JPG` or `.PNG` format can be:
+IMPORTANT: .JPG or .PNG extensions for TITLE ID files must be in uppercase.
 ```
 /dev_hdd0//game/BLES80608/USRDIR/covers
 /dev_hdd0/tmp/game_repo/main/covers
@@ -348,7 +349,7 @@ The cover file for `PS1, PS2, PS3, PSP, DVD, BD, ROMS, NTFS` must have the same 
 ```
 <path>/<filename of ISO>.png
 <path>/<filename of ISO>.jpg
-<path>/<TITLE ID of ISO>.JPG or PNG
+<path>/<TITLE ID of ISO>.JPG or .PNG (uppercase only)
 /dev_hdd0/tmp/wmtmp/<filename of ISO>.jpg or .png
 /dev_hdd0/tmp/wmtmp/<filename of ISO>.JPG or .PNG
 /dev_hdd0/tmp/wmtmp/covers/<filename of ISO>.jpg or .png
