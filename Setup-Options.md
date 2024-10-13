@@ -49,13 +49,15 @@ For more information visit: [Fan Settings](https://github.com/aldostools/webMAN-
 [ This section is shown expanded by default ]
 
 ## webMAN MOD Setup
-![webMAN MOD Setup](https://github.com/aldostools/webMAN-MOD/assets/974897/da6ea1b5-d8fb-4ca7-ab7e-8fb0103b4177)
+![webMAN MOD Setup](https://github.com/user-attachments/assets/27fff40d-57c5-4f5b-bf39-29c605028815)
 
 Expand `webMAN MOD Setup` section to configure various settings related to startup, notification sounds, startup notification, apply noBD patch, disable background services, FTP password, restrict remote access to certain IP address, etc.
 
 * Disable FTP Service prevents the start of FTP server when the plugin loads. The default port 21 and inactivity timeout can be changed.
 * Disable NET Service prevents the start of the internal PS3NETSRV in port 38008
 * Disable remote access to FTP/WWW services prevents the access from remote addresses except the IP specified. Pwd specifies the FTP/Admin password.
+
+Check QR to display current URL as QR code.
 
 ## webMAN Games menu
 ![webMAN Games menu](https://github.com/aldostools/webMAN-MOD/assets/974897/49002cfe-fc24-4e44-9fb7-f36f456446b5)
