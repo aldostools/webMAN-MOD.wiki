@@ -796,6 +796,8 @@ Tags with ids from 100-125 returns the same information without a label prefix<b
 <b>/bdinfo.ps3?0x&lt;device-id></b> - Send SCSI command INQUIRY to specific SCSI device<br>
 <br>
 <b>/chat.ps3</b> - chat in local network (this feature is not longer available on distributed binaries)<br>
+<br>
+<b>/qr.ps3&lt;text></b> - Display text or URL as QR code (available since 1.47.47e)
 
 ## Gamepad Emulation
 <b>/pad.ps3?&lt;buttons></b> - press buttons on the virtual pad<br>
