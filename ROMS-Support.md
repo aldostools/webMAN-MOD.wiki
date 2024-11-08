@@ -209,6 +209,8 @@ This feature uses the `custom_render_plugin.rco` from DeViL303's [Multi Gameboot
 
 This Mod is included in [Ultimate Toolbox by DeViL303](https://store.brewology.com/ahomebrew.php?brewid=326).
 
+A multi gameboot package installer with gameboot animations per emulator for firmwares [4.84-4.88](https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_multi_gameboot_req_dev_blind_enabled.pkg) and [4.89-4.91](https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_multi_gameboot_req_dev_blind_enabled_for_4.89-4.91.pkg) can be installed manually or directly from the XMB online updater.
+
 The file `custom_render_plugin.rco` must be copied to `/dev_blind/vsh/resource`<br>
 The patched `game_ext_plugin.sprx`, the sounds and media files should be copied to `/dev_hdd0/tmp/gameboot.`<br>
 
