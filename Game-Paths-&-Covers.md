@@ -21,6 +21,8 @@ prepISO (formerly known prepNTFS) adds support for content stored in NTFS, ext2/
 <tr><td><b>PS3 ISO</b><br>
 *.ISO<br>
 *.ISO.# (split-ISO)<br>
+*.dkey<br>
+*.key<br>
 <td>/dev_hdd0/PS3ISO<br>
 /dev_usb***/PS3ISO<br>
 /dev_hdd0/video<br>
@@ -229,7 +231,7 @@ The ISO files stored in exFAT / NTFS need the file .ntfs[***] stored in: `/dev_h
 These files are created by webMAN MOD full/standard editions (only for PS3ISO, PSXISO, BDISO, DVDISO) or prepISO (all supported folders).
 
 PS3 ISOs encrypted with Redump/3k3y encryption require to be decrypted on using [ps3netsrv 20240709](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) or later, or use Evilnat CFW 4.90.2 or later.
-Use a [.key / .dkey](https://ps3.aldostools.org/dkey.html) file to decrypt the ISO on-the-fly.
+Use a [.key / .dkey](https://ps3.aldostools.org/dkey.html) file to decrypt the ISO on-the-fly. The .key / .dkey file must have the same file name of the ISO with the extension changed to `.key` or `.dkey` (lowercase)
 
 DVDISO or BDISO can be used to play multimedia content or store files (Data Disc). PKG files stored in exFAT/NTFS are listed as fake BDISO.
 
