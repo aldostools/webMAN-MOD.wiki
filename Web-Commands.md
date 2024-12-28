@@ -215,9 +215,9 @@ Use ?cover=<mode> as the last parameter if other parameters are used.
 <b>/tempc.html</b> - Web GUI for monitor temperatures in Celcius on smartphones / tablets<br>
 <b>/tempf.html</b> - Web GUI for monitor temperatures in Fahrenheit on smartphones / tablets<br>
 
-<b>/clock.ps3</b> - date to wm_config.bin date if date is earlier than 2024-12-24
-<b>/clock.ps3?2025-11-11</b> - sets specific date in ISO format
-<b>/clock.ps3?E2EA0BE8548000</b> - sets specific date in hex format (e.g. 2024-12-24)
+<b>/fixclock.ps3</b> - date to wm_config.bin date if date is earlier than 2024-12-24
+<b>/fixclock.ps3?2025-11-11</b> - sets specific date in ISO format
+<b>/fixclock.ps3?E2EA0BE8548000</b> - sets specific date in hex format (e.g. 2024-12-24)
 
 ## Mount & play
 <b>/mount.ps3/&lt;path></b> - mount path or ISO as /dev_bdvd<br>
@@ -613,12 +613,12 @@ NOTE: /xmb.ps3 is a new alias for /browser.ps3 since 1.47.34 (20210213)
 <b>/psn_icons.ps3?next</b> - set next id<br>
 <b>/psn_icons.ps3?prev</b> - set previous id<br>
 
-<b>/xmbclock.ps3?&lt;#></b> - map custom /dev_hdd0/tmp/system_plugin/&lt;#>.rco to system_plugin.rco in dev_flash<br>
-<b>/xmbclock.ps3?random</b> - set to use random system_plugin.rco<br>
-<b>/xmbclock.ps3?disable</b> - disable remap & use default system_plugin.rco in /dev_flash<br>
-<b>/xmbclock.ps3</b> - show current setting or next random system_plugin.rco<br>
-<b>/xmbclock.ps3?next</b> - set next id<br>
-<b>/xmbclock.ps3?prev</b> - set previous id<br>
+<b>/clock.ps3?&lt;#></b> - map custom /dev_hdd0/tmp/system_plugin/&lt;#>.rco to system_plugin.rco in dev_flash<br>
+<b>/clock.ps3?random</b> - set to use random system_plugin.rco<br>
+<b>/clock.ps3?disable</b> - disable remap & use default system_plugin.rco in /dev_flash<br>
+<b>/clock.ps3</b> - show current setting or next random system_plugin.rco<br>
+<b>/clock.ps3?next</b> - set next id<br>
+<b>/clock.ps3?prev</b> - set previous id<br>
 
 ```
 <#> can be a values between 1-254. If the file does not exist, the default file in /dev_flash is used.
