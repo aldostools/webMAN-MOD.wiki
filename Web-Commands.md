@@ -371,16 +371,16 @@ If PS3MAPI is disabled all CFW syscalls are fully disabled and PS3MAPI server is
 <b>/copy.ps3/&lt;path>&to=&lt;destination></b> - copy file or folder to destination path<br>
 <b>/copy.ps3/&lt;path>&to=&lt;destination>?restart.ps3</b> - copy file or folder to destination path, then restart the console<br>
 <b>/copy.ps3$abort</b> - abort a copy in progress (cancel ?restart.ps3 if the parameter was used)<br>
-
-<b>/copy_ps3/&lt;path></b> - copy bdvd to hdd, usb/bdvd file/folder to hdd or hdd file/folder to usb000<br>
-<b>/copy_ps3/&lt;path>&to=&lt;destination></b> - copy file or folder to destination path<br>
-<b>/copy_ps3/&lt;path>&to=&lt;destination>?restart.ps3</b> - copy file or folder to destination path, then restart the console<br>
+```
+NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy_ps3 always overwrites.
+If the source & destination files are in /dev_hdd0, a symbolic link is used for faster copy. To force copy use //dev_hdd0.
+```
+<b>/copy_ps3/&lt;path></b> - force copy files from bdvd to hdd, usb/bdvd file/folder to hdd or hdd file/folder to usb000<br>
+<b>/copy_ps3/&lt;path>&to=&lt;destination></b> - force copy file or folder to destination path<br>
+<b>/copy_ps3/&lt;path>&to=&lt;destination>?restart.ps3</b> - force copy file or folder to destination path, then restart the console<br>
 ```
 <path> now support wildcards like /dev_hdd0/folder/*.ext (multiple * are not supported)
-
-NOTE: /copy.ps3 does not overwrite existing files with the same file size. /copy_ps3 always overwrites.
 ```
-
 <b>/copy.ps3/net0/`***PS3***`/&lt;anyfolder></b> - Create a Bluray ISO in hdd0 from a remote folder<br>
 <b>/copy.ps3/net0/`***PS3***`/&lt;anyfolder>&to=&lt;path/file.iso></b> - Create a Bluray ISO from a remote folder<br>
 <b>/copy.ps3/net0/`***DVD***`/&lt;anyfolder></b> - Create a DVD ISO in hdd0 from a remote folder<br>
