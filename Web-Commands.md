@@ -241,6 +241,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 <tr><td>[raw]<td>Use internal rawseciso to mount the ISO (ntfs) instead of the external plugin</tr>
 <tr><td>[net]<td>Use internal netiso to mount the ISO (netiso) instead of the external plugin</tr>
 <tr><td>[PS2]<td>PS2 game extracted into a folder in /PS2DISC (needs a physical PS2 disc for disc swap)</tr>
+<tr><td>[emu]<td>Mount psx game using ps1_emu (useful if `ps1_netemu` option is checked in /setup.ps3</tr>
 <tr><td>[netemu]<td>Mount ps2/psx game using ps1_netemu or ps2_netemu</tr>
 <tr><td>[psn]<td>Auto-map /dev_hdd0/game/[GAME_ID] to /dev_bdvd/PS3_GAME (if the folder does not exist)</tr>
 <tr><td>[bios]<td>Use external `/dev_hdd0/tmp/wm_res/ps1_bios.bin` on PS1 emulators</tr>
