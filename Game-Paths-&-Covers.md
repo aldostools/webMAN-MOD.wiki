@@ -198,6 +198,26 @@ SPECIAL NOTES:
 - Extracted GAMES containing .666*** files are not supported. Convert them to ISO or use [multiMAN](https://store.brewology.com/ahomebrew.php?brewid=24) or [IRISMAN](https://github.com/aldostools/IRISMAN/releases).
 - Subfolders are now permitted on remote [ps3netsrv 20220326](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) or later. Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.
 
+# Filename Tags Used in Game Mounting
+The following tags when included the ISO filenames or game folders will be used to perform automatic tasks when the game is mounted.
+
+<table>
+<tr><td>TAG<td>Description</tr>
+<tr><td>[auto]<td>Auto-play</tr>
+<tr><td>[online]<td>Auto-disable syscalls</tr>
+<tr><td>[offline]<td>Auto-disable network</tr>
+<tr><td>[gd]<td>Auto-enable external gameDATA</tr>
+<tr><td>[raw]<td>Use internal rawseciso to mount the ISO (ntfs) instead of the external plugin</tr>
+<tr><td>[net]<td>Use internal netiso to mount the ISO (netiso) instead of the external plugin</tr>
+<tr><td>[PS2]<td>PS2 game extracted into a folder in /PS2DISC (needs a physical PS2 disc for disc swap)</tr>
+<tr><td>[emu]<td>Mount psx game using ps1_emu (useful if `ps1_netemu` option is checked in /setup.ps3</tr>
+<tr><td>[netemu]<td>Mount ps2/psx game using ps1_netemu or ps2_netemu</tr>
+<tr><td>[psn]<td>Auto-map /dev_hdd0/game/[GAME_ID] to /dev_bdvd/PS3_GAME (if the folder does not exist)</tr>
+<tr><td>[bios]<td>Use external `/dev_hdd0/tmp/wm_res/ps1_bios.bin` on PS1 emulators</tr>
+<tr><td>[PAL]<td>Forces PAL video mode on PS1 games NTSC (requires Cobra 8.4 or later)</tr>
+<tr><td>[NTSC]<td>Forces NTSC video mode on PS1 games PAL (requires Cobra 8.4 or later)</tr>
+</table>
+
 # Artemis Game Patching Engine
 
 Since build 1.47.41 the Artemis game patching engine is included in the full edition.
