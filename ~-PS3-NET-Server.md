@@ -6,7 +6,7 @@ It can work on wired and wireless LAN. For better results, it is recommended to 
 
 >NOTE: The communication to ps3netsrv is always started from the PS3. The server mounts the ISO images directly; the folders are converted in memory to a virtual ISO. An ISO image is always streamed to the PS3 as /dev_bdvd.
 
-Download: [ps3netsrv 20240709](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.46/ps3netsrv_20240709.zip) / [Other platforms](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins)
+Download: [ps3netsrv 20250126](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.47/ps3netsrv_20250126.zip) / [Other platforms](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins)
 <hr>
 
 Command line syntax:
@@ -69,7 +69,7 @@ You need to copy your content to the following optional folders in the shared di
 <li>Subfolders are now permitted using ps3netsrv 20220326 or later.<br>
 <ul><i>Older versions required single letter subfolders (A, B, C, etc.) or sub-folders with the same name of the ISO.</i></ul>
 <li>The folders are always converted on demand to a virtual ISO in memory when they are mounted.<br>
-<li>Drag & drop a folder over <a href="https://github.com/aldostools/webMAN-MOD/releases/download/1.47.46/ps3netsrv_20240709.zip">ps3netsrv 20240709</a> (or later) to create a local data disc ISO or a PS3 ISO image if a PS3_GAME/PARAM.SFO is found.<br>
+<li>Drag & drop a folder over <a href="https://github.com/aldostools/webMAN-MOD/releases/download/1.47.47/ps3netsrv_20250126.zip">ps3netsrv 20250126</a> (or later) to create a local data disc ISO or a PS3 ISO image if a PS3_GAME/PARAM.SFO is found.<br>
 <br>
 
 # 3k3y/Redump Support
@@ -85,7 +85,7 @@ The 3k3y encrypted/decrypted ISO are detected checking the watermarks located at
 * Decrypted ISOs (along with all other origional features of ps3netsvr) are still supported.
 * Multi-part / split ISO (*.iso.0) are supported only as decrypted disc images.
 
-Drag & drop the encrypted PS3 ISO over [ps3netsrv 20240709](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.46/ps3netsrv_20240709.zip) (or later) to decrypt the ISO locally in the same folder of the source file.
+Drag & drop the encrypted PS3 ISO over [ps3netsrv 20250126](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.47/ps3netsrv_20250126.zip) (or later) to decrypt the ISO locally in the same folder of the source file.
 
 # Virtual Linked Directories
 
