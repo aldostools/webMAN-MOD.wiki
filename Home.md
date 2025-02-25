@@ -8,6 +8,19 @@ The application provides extended services for PS3 console like web server, ftp 
 
 Our goal is to create an AIO plugin that includes many of the features available on the PS3 Scene in an easy and intuitive way. webMAN MOD is the result of the hard work of several users, developers and artists that collaborated with development, knowledge, resources, feedback & ideas.
 
+# What is webMAN MOD?
+webMAN MOD is a homebrew plugin for designed for jailbroken PS3 consoles running custom firmware (CFW) or HEN (Homebrew Enabler) that offers a wide range of tools to manage and play games, as well as control system features. Think of it as an all-in-one solution that integrates seamlessly with the PS3’s XMB (XrossMediaBar) menu, making it a popular choice among enthusiasts in the PS3 homebrew scene.
+
+At its core, webMAN MOD acts as a background service, allowing you to mount and launch game backups (in ISO or folder format) directly from the XMB without needing to open a separate app. It supports a variety of game types, including PS3, PS2, PS1, and PSP titles, and can handle content stored on the internal hard drive, external USB drives, or even networked devices via a server called ps3netsrv. Beyond games, it provides features like a built-in web server, FTP server, file manager, and dynamic fan control to keep your console cool during use. It also includes extras like screenshot and video recording capabilities, gamepad emulation, and support for cheats through the Artemis patch engine.
+
+What sets webMAN MOD apart from the original webMAN is the extensive work by developer Aldo Vargas (aldostools) and contributions from others in the community. They’ve added a ton of features over the years—stuff like improved file copying, support for NTFS and exFAT drives, and a more polished interface with options for custom themes and cover art display. It’s highly customizable too; you can tweak settings through a web browser by accessing your PS3’s IP address or use button combos on the XMB to trigger actions like refreshing game lists or rebooting the system.
+
+Compared to other PS3 backup managers like multiMAN or IRISMAN, webMAN MOD stands out for its speed and convenience. It runs in the background, so you don’t have to leave the XMB to load games, and it’s lightweight enough to coexist with other tools. That said, it’s more geared toward mounting and launching games rather than offering the detailed file management or disc-ripping options you’d get with multiMAN. It’s also unique in its ability to stream games over a local network, a feature that’s pretty rare in the PS3 scene.
+
+The plugin has been around for over a decade, evolving with input from a dedicated community. It supports all PS3 models— Fats, Slims, and Super Slims— as long as they’re on compatible firmware, typically 4.46 to 4.91 with Cobra or Mamba payloads enabled. For non-CFW users, it works with PS3HEN on hybrid firmware (HFW) versions like 4.84 to 4.88. Installation is straightforward: you drop a .PKG file onto your PS3, install it, and it’s ready to go, often pre-configured with sensible defaults.
+
+In short, webMAN MOD is a powerful, versatile tool that turns a jailbroken PS3 into a more flexible gaming machine. It’s not just about playing backups— it’s about giving you control over your console in a way Sony never intended, all while keeping things fast and user-friendly.
+
 # Background History
 
 Following the PS3 jailbreak in 2010, an [open source backup manager](https://github.com/moh-sakhaii/Moh-s-Open-manager) was released to the community allowing to copy and mount PS3 games directly on the jailbroken console. Several forks were released to the public; most of them with minimal changes. Among them [multiMAN](https://github.com/twinaphex/multiman-slim) and [Iris Manager](https://github.com/Estwald/irismanager-4-x) stood out among the rest due their new features, graphical interface, integrated ftp server and file manager.
