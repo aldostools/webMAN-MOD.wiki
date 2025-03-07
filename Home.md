@@ -41,7 +41,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
   - [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) (Optional) - Used to scan content in external HDD formatted in exFAT or NTFS
   - [PSP Remasters Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2186) / [PSP Minis Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2185) (Optional) - Used to launch PSP games in ISO format
   - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) (Optional) - Used to launch encrypted PS2 games on HEN/CFW
-  - [PS2 CONFIG Database](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.45/PS2CONFIG.pkg) (Optional) - Needed for auto-configure PS2 games on HEN only
+  - [PS2 CONFIG Database](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.47/PS2CONFIG.pkg) (Optional) - Needed for auto-configure PS2 games on HEN only
   - [Covers Pack for PS3 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg) (optional)
   - [Covers Pack for PSX/PS2 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg) (optional)
 * Copy the package files to the root of a pendrive or USB storage formatted in FAT32 MBR
