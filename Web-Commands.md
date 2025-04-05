@@ -871,13 +871,14 @@ Enable PS3MAPI server in `XMB/In-Game PAD Shortcuts` settings of [/setup.ps3](ht
 
 webMAN MOD 1.47.48c introduced the web command `/ps3mapi.ps3?<PS3 MAPI COMMAND>` which performs PS3MAPI command through HTTP protocol and returns the response as JSON.
 ````Python
-## Not Supported by /ps3mapi.ps3 ##
+## Supported PS3MAPI Server but NOT by /ps3mapi.ps3 ##
 /<web command>
 GET /<web command>
 DISCONNECT
+TYPE <A/I>
 PASV
 
-## Supported by /ps3mapi.ps3 ##
+## Supported by PS3MAPI Server and /ps3mapi.ps3 ##
 CORE GETVERSION
 SERVER GETVERSION
 CORE GETMINVERSION
@@ -924,7 +925,6 @@ MODULE GETSEGMENTS <pid> <prx-id>
 THREAD CREATE <pid> <page_table_0> <toc> <arg> <prio> <stack_size> <name>
 REGISTRY GET <regkey>
 REGISTRY SET <regkey> <value>
-TYPE <A/I>
 PEEKLV1 <address>
 PEEKLV2 <address>
 POKELV1 <address> <value>
