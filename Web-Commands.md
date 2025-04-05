@@ -869,10 +869,15 @@ It can run on HEN or CFW offering similar features to other APIs and additional 
 
 Enable PS3MAPI server in `XMB/In-Game PAD Shortcuts` settings of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#xmbin-game-pad-shortcuts)
 
-````HTML
+webMAN MOD 1.47.48c introduced the web command `/ps3mapi.ps3?<PS3 MAPI COMMAND>` which performs PS3MAPI command through HTTP protocol and returns the response as JSON.
+````Python
+## Not Supported by /ps3mapi.ps3 ##
 /<web command>
 GET /<web command>
 DISCONNECT
+PASV
+
+## Supported by /ps3mapi.ps3 ##
 CORE GETVERSION
 SERVER GETVERSION
 CORE GETMINVERSION
@@ -925,5 +930,4 @@ PEEKLV2 <address>
 POKELV1 <address> <value>
 POKELV2 <address> <value>
 SYSCALL <syscall-number>|0x<hex-value>|<decimal-value>|<string-value>
-PASV
 ````
