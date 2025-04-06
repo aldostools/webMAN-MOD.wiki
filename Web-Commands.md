@@ -888,6 +888,7 @@ PS3 SOFTREBOOT
 PS3 HARDREBOOT
 PS3 SHUTDOWN
 PS3 GETFWVERSION
+PS3 GETFWMINVERSION
 PS3 GETFWTYPE
 PS3 GETSYSINFO <id>
 PS3 NOTIFY <msg>&icon=<0-50>&snd=<0-9>
@@ -930,4 +931,8 @@ PEEKLV2 <address>
 POKELV1 <address> <value>
 POKELV2 <address> <value>
 SYSCALL <syscall-number>|0x<hex-value>|<decimal-value>|<string-value>
+FILE EXISTS <file-path>
+FILE ISDIR <file-path>
+FILE SIZE <file-path>
+FILE MD5 <file-path>
 ````
