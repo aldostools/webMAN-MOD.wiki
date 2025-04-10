@@ -62,7 +62,7 @@ The following script are executed automatically on events:
 </table>
 
 Script commands:
-```S
+```
 # remmark
 
 if / elseif / else / end 🢤 block of commands for conditional execution
@@ -73,7 +73,7 @@ if / elseif / else / end 🢤 block of commands for conditional execution
   if titleid <titleid / pattern>
   if firmware <version>
   if Cobra / noCobra / Mamba / PS3HEN / Debug / DEX
-  if login / logout
+  if login / logout / singleUser
   if xmb / ingame
   if count <value>
   if copying/mounting
@@ -85,6 +85,7 @@ continue / break 🢤 change loop flow
 
 :label
 goto label
+call <script-file> 🢤 local file or url to remote http server text file
 
 map <path>=<path> / map <path>,<path>
 unmap <path>
@@ -99,7 +100,7 @@ cpbk <path>=<dest> / fcopy <path>,<dest> 🢤 rename source to source + .bak aft
 swap <path1>=<path2> / swap <path1>,<dest2>
 list <path>=<output-file> / list <path>,<output-file> 🢤 search files. Output: /dev_hdd0/tmp/wmtmp/filelist.txt
 
-wait <1-999 secs>
+wait <1-255 secs>
 wait <path> 🢤 wait for path. e.g. wait until file USB drive is mounted (timeout 5 secs)
 lwait <path> 🢤 long wait (timeout 30 secs)
 
@@ -110,11 +111,10 @@ popup <text> 🢤 show popup notification
 beep1 / beep2 / beep3 / beep4 / ... / beep9
 mute coldboot 🢤 mutes the cold boot sound
 ```
-
-All web commands can be used in the script:
-```
-e.g. /mount.ps3<path>
-```
+>[!IMPORTANT]
+>All web commands can be used in the script:
+>```
+>e.g. /mount.ps3<path>
 `copy`, `fcopy`, `move`, `del`, `ren` now support wildcard like /dev_hdd0/folder/*.ext and recursive subfolders scan.
 
 The batch script should be smaller than 64KB and less than 1000 lines.
@@ -215,8 +215,9 @@ Use ?cover=<mode> as the last parameter if other parameters are used.
 <b>/tempc.html</b> - Web GUI for monitor temperatures in Celcius on smartphones / tablets<br>
 <b>/tempf.html</b> - Web GUI for monitor temperatures in Fahrenheit on smartphones / tablets<br>
 
-<b>/fixclock.ps3</b> - date to wm_config.bin date if date is earlier than 2024-12-24
+<b>/fixclock.ps3</b> - fix PS3 date/time using real time clock from [aldostools.org](http://aldostools.org/date.php)
 <b>/fixclock.ps3?2025-11-11</b> - sets specific date in ISO format
+<b>/fixclock.ps3?2025-11-11 23:59:59</b> - sets specific date/time in ISO format
 <b>/fixclock.ps3?E2EA0BE8548000</b> - sets specific date in hex format (e.g. 2024-12-24)
 
 ## Mount & play
@@ -637,6 +638,8 @@ TIP: Use L2+L3+R3 to set these visualizers or any movie as XMB background / dyna
 <b>/buzzer.ps3mapi</b> - ring the PS3 buzzer<br>
 <b>/beep.ps3?&lt;#></b> - ring the PS3 buzzer (0-9)<br>
 
+<b>/ps3mapi.ps3?&lt;PS3 MAPI COMMAND> - Execute PS3MAPI server command through HTTP protocol
+
 <b>/mappath.ps3mapi</b> - redirect path (GUI for /remap.ps3)<br>
 
 <b>/setmem.ps3mapi</b> - set value to process memory<br>
@@ -755,6 +758,9 @@ Button icons: ~0 = Circle, ~1 = Cross, ~2 = Square, ~3 = Triangle, ~> = Select, 
 <b>/popup.ps3*</b> - turn off persistent notification<br>
 <b>/popup.ps3?</b> - show webman version<br>
 
+<b>/popup.ps3?&lt;url> show message from a remote http server text file
+e.g. Latest version is x.xx&icon=38&snd=5
+
 <b>/popup.ps3@&lt;text></b> - display a message using VshFpsCounter plugin<br>
 This command refreshes the text persistently every 3 seconds. Use the `@info` tag to monitor system information.<br>
 <ul>
@@ -867,7 +873,8 @@ analogR_up, analogR_down, analogR_left, analogR_right
 PS3MAPI server is a real time modding (RTM) and basic debugging tool that lets access memory and control processes from another device.
 It can run on HEN or CFW offering similar features to other APIs and additional functions. However its performance is not the best compared to CCAPI or TMAPI.
 
-Enable PS3MAPI server in `XMB/In-Game PAD Shortcuts` settings of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#xmbin-game-pad-shortcuts)
+> [!NOTE]
+> Enable PS3MAPI server in `XMB/In-Game PAD Shortcuts` settings of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#xmbin-game-pad-shortcuts)
 
 webMAN MOD 1.47.48c introduced the web command `/ps3mapi.ps3?<PS3 MAPI COMMAND>` which performs PS3MAPI command through HTTP protocol and returns the response as JSON.
 ````Python
