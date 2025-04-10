@@ -638,7 +638,7 @@ TIP: Use L2+L3+R3 to set these visualizers or any movie as XMB background / dyna
 <b>/buzzer.ps3mapi</b> - ring the PS3 buzzer<br>
 <b>/beep.ps3?&lt;#></b> - ring the PS3 buzzer (0-9)<br>
 
-<b>/ps3mapi.ps3?&lt;PS3 MAPI COMMAND> - Execute PS3MAPI server command through HTTP protocol
+<b>/ps3mapi.ps3?&lt;PS3 MAPI COMMAND> - Executes a PS3MAPI server command and returns a JSON as response
 
 <b>/mappath.ps3mapi</b> - redirect path (GUI for /remap.ps3)<br>
 
