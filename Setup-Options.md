@@ -6,7 +6,8 @@ From a remote PC, smarphone or tablet access `http://ps3-ip-address/setup.ps3`
 
 This page can be accessed from XMB > Game > webMAN MOD Setup > PS3 webMAN [Setup] or from sLaunchMOD / VSH menu.
 
-![/setup.ps3](https://github.com/aldostools/webMAN-MOD/assets/974897/2915cf0e-c3cb-4f1c-9d72-c65af576e1bd)
+![/setup.ps3](https://github.com/user-attachments/assets/53f854eb-4e42-4d64-ade2-ff493e8de7e2)
+
 
 ## Scan for Content
 
@@ -49,7 +50,7 @@ For more information visit: [Fan Settings](https://github.com/aldostools/webMAN-
 [ This section is shown expanded by default ]
 
 ## webMAN MOD Setup
-![webMAN MOD Setup](https://github.com/user-attachments/assets/27fff40d-57c5-4f5b-bf39-29c605028815)
+![webMAN MOD Setup](https://github.com/user-attachments/assets/52e9301d-7f21-4fb8-8855-faeaf6e813cf)
 
 Expand `webMAN MOD Setup` section to configure various settings related to startup, notification sounds, startup notification, apply noBD patch, disable background services, FTP password, restrict remote access to certain IP address, etc.
 
@@ -57,10 +58,11 @@ Expand `webMAN MOD Setup` section to configure various settings related to start
 * Disable NET Service prevents the start of the internal PS3NETSRV in port 38008
 * Disable remote access to FTP/WWW services prevents the access from remote addresses except the IP specified. Pwd specifies the FTP/Admin password.
 
-Check QR to display current URL as QR code.
+* Check `Auto Fix Clock` to update the PS3 system date/time automatically from [aldostools.org](http://ps3.aldostools.org/date.php) if the year < 2025.
+* Check `QR` to display current URL as QR code.
 
 ## webMAN Games menu
-![webMAN Games menu](https://github.com/aldostools/webMAN-MOD/assets/974897/49002cfe-fc24-4e44-9fb7-f36f456446b5)
+![webMAN Games menu](https://github.com/user-attachments/assets/3b30d6a5-e891-4cbd-b2ca-123ea7fbfc42)
 
 This section configures the webMAN Games menu on XMB, the covers, game title, auto-play options, cheats using Artemis engine, etc.
 
@@ -73,6 +75,7 @@ This section configures the webMAN Games menu on XMB, the covers, game title, au
 * Mount Info: 1=Show initial popup when game is mounted, 2=Show a popup when a game is mounted and on web commands<br>
 * XMB Media: Music=Play music when plugin start, Video=Play video when plugin start<br>
 * sMAN GUI: Check for sMAN GUI (blue+gray). Uncheck for original webMAN GUI (black+white)<br>
+* ProDG: check this option to prevent conflict between ProDG and webMAN MOD remapping of /app_home/PS3_GAME
 * Artemis: Enable internal Artemis cheats engine<br>
 <br>
 [ This section is shown expanded by default ]
