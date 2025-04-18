@@ -216,7 +216,7 @@ The following tags when included the ISO filenames or game folders will be used 
 <tr><td>[bios]<td>Use external `/dev_hdd0/tmp/wm_res/ps1_bios.bin` on PS1 emulators</tr>
 <tr><td>[PAL]<td>Forces PAL video mode on PS1 games NTSC (requires Cobra 8.4 or later)</tr>
 <tr><td>[NTSC]<td>Forces NTSC video mode on PS1 games PAL (requires Cobra 8.4 or later)</tr>
-<tr><td>[RSX&lt;Mhz>-&lt;Mhz>]<td>Auto overclock when the game is successfully mounted. e.g. GT5 [RSX650-800].iso</tr>
+<tr><td>[RSX&lt;Mhz>-&lt;Mhz>]<td>Auto overclock when the game is successfully mounted. e.g. GT5 [RSX650-800].iso<br>First value is GPU Core Clock frequency. The second value (optional) is for GPU VRAM Clock frequency.</tr>
 </table>
 
 # Artemis Game Patching Engine
