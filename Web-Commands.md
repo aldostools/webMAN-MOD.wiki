@@ -220,6 +220,15 @@ Use ?cover=<mode> as the last parameter if other parameters are used.
 <b>/fixclock.ps3?2025-11-11 23:59:59</b> - sets specific date/time in ISO format
 <b>/fixclock.ps3?E2EA0BE8548000</b> - sets specific date in hex format (e.g. 2024-12-24)
 
+## Overclocking
+<b>/gpuclock.ps3</b> - show GPU Core and GPU VRAM Clock speeds<br>
+<b>/gpuclock.ps3?&lt;mhz>|&lt;mhz></b> - set GPU Core and GPU VRAM Clock speeds (Mhz range: 300-1200)<br>
+<b>/gpuclock.ps3?&lt;mhz></b> - set GPU Core Clock speed (Mhz range: 300-1200)<br>
+<b>/memclock.ps3?&lt;mhz></b> - set GPU VRAM Clock speed (Mhz range: 300-1200)<br>
+
+> [!TIP]
+> Use `/gpuclock.ps3?<mhz>|<mhz>` in autoexec.bat, onxmb.bat or ingame.bat to overclock the PS3 when the system starts, when a game start or when the system returns to XMB
+
 ## Mount & play
 <b>/mount.ps3/&lt;path></b> - mount path or ISO as /dev_bdvd<br>
 
@@ -913,6 +922,9 @@ PS3 PCHECKSYSCALL8
 PS3 DELHISTORY
 PS3 DELHISTORY+F
 PS3 REMOVEHOOK
+PS3 GETRSXCLOCK
+PS3 SETGPUCLOCK <mhz>
+PS3 SETVRAMCLOCK <mhz>
 PS3 GETIDPS
 PS3 SETIDPS <part1> <part2>
 PS3 GETPSID
