@@ -6,7 +6,7 @@ From a remote PC, smarphone or tablet access `http://ps3-ip-address/setup.ps3`
 
 This page can be accessed from XMB > Game > webMAN MOD Setup > PS3 webMAN [Setup] or from sLaunchMOD / VSH menu.
 
-![/setup.ps3](https://github.com/user-attachments/assets/53f854eb-4e42-4d64-ade2-ff493e8de7e2)
+![/setup.ps3](https://github.com/user-attachments/assets/ee285b8d-44f8-4d90-99d6-9fe9dd847479)
 
 
 ## Scan for Content
@@ -41,11 +41,13 @@ Next to each content type, there are additional options:
 Activate up to 5 remote servers and configure the IP address and port (default 38008). For more information on ps3netsrv visit [PS3 NET Server](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) section
 
 ## Dynamic Fan Control
-![Dynamic Fan Control](https://github.com/aldostools/webMAN-MOD/assets/974897/31331f58-485f-4447-b910-ae64ca33c910)
+![Dynamic Fan Control](https://github.com/user-attachments/assets/d584ea1b-5b2f-4b99-8eb0-047f8107b9d6)
 
 Configure fan controller mode, target temperature, fan speed range (%), manual fan speed, PS2 fan speed.
 
 For more information visit: [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings)
+
+The default GPU Core and VRAM Clock speed settings used when the plugin starts is available since 1.47.48f 
 
 [ This section is shown expanded by default ]
 
