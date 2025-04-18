@@ -108,6 +108,12 @@ Use the in-game settings to set a default GPU Core and VRAM Clock speed when a g
 
 Set the value to `Default` to keep the clock frequencies unchanged. The allowed values are between 300-1200 Mhz.
 
+> [!IMPORTANT]
+> Overclocking reduces the life of the PS3, use with caution.
+
+> [!WARNING]
+> If the system freezes or the screen shows garabe, reboot the PS3 inmediately and enter into Recovery menu (CFW) or put an empty boot_plugin.txt (HEN) to disable webMAN MOD. Delete `/dev_hdd0/tmp/wm_config.bin` through a File Manager and re-install webMAN MOD.
+
 ## XMB/In-Game PAD Shortcuts
 ![XMB/In-Game PAD Shortcuts](https://github.com/aldostools/webMAN-MOD/assets/974897/3ef660c6-c4d2-4848-83ed-ea96eea38101)
 
