@@ -106,6 +106,8 @@ The default GPU Core and VRAM Clock speed settings used when the plugin starts i
 Use the XMB settings to set a default GPU Core and VRAM Clock speed when the plugin starts or when the system returns to XMB.
 Use the in-game settings to set a default GPU Core and VRAM Clock speed when a game starts.
 
+Set the value to `Default` to keep the clock frequencies unchanged. The allowed values are between 300-1200 Mhz.
+
 ## XMB/In-Game PAD Shortcuts
 ![XMB/In-Game PAD Shortcuts](https://github.com/aldostools/webMAN-MOD/assets/974897/3ef660c6-c4d2-4848-83ed-ea96eea38101)
 
