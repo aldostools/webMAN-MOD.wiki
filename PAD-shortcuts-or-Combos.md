@@ -9,7 +9,7 @@
 <b>`SELECT` + `START`</b> = System information: Temperature, FW version, Payload, IP, Free HDD, Free RAM<br>
 &gt;&gt; _Press the buttons for few seconds to enable/disable persistent popup. You will hear 1 or 2 beeps._
 
-<b>`R2` + `◯`</b> = Show Game ID + version / Cancel copy / cancel fix game<br>
+<b>`R2` + `◯`</b> = Show GPU Core/VRAM Clock Speed + Game ID + version / Cancel copy / cancel fix game<br>
 
 ```
 It also shows idps/idps + enable in-game screenshot on CFW + backup/restore act.dat on HEN
