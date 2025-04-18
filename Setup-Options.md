@@ -6,7 +6,7 @@ From a remote PC, smarphone or tablet access `http://ps3-ip-address/setup.ps3`
 
 This page can be accessed from XMB > Game > webMAN MOD Setup > PS3 webMAN [Setup] or from sLaunchMOD / VSH menu.
 
-![/setup.ps3](https://github.com/user-attachments/assets/ee285b8d-44f8-4d90-99d6-9fe9dd847479)
+![/setup.ps3](https://github.com/user-attachments/assets/9f19e31c-bf45-4f2e-89ec-72f782ea7cea)
 
 
 ## Scan for Content
@@ -41,13 +41,11 @@ Next to each content type, there are additional options:
 Activate up to 5 remote servers and configure the IP address and port (default 38008). For more information on ps3netsrv visit [PS3 NET Server](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) section
 
 ## Dynamic Fan Control
-![Dynamic Fan Control](https://github.com/user-attachments/assets/d584ea1b-5b2f-4b99-8eb0-047f8107b9d6)
+![Dynamic Fan Control](https://github.com/user-attachments/assets/bec8ca3b-6550-4888-b6b4-12f229eb4e72)
 
 Configure fan controller mode, target temperature, fan speed range (%), manual fan speed, PS2 fan speed.
 
 For more information visit: [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings)
-
-The default GPU Core and VRAM Clock speed settings used when the plugin starts is available since 1.47.48f 
 
 [ This section is shown expanded by default ]
 
@@ -98,6 +96,15 @@ Home lets define the path of a default application to mount in app_home when a g
 Home path can be used also to define the default search in path used by the web command `/<folder-name>`<br>
 
 `R2`+`START` will open the application, the web command or the URL defined in the Home path
+
+## Overclocking Settings
+
+![Overclocking](https://github.com/user-attachments/assets/714b602e-0c7d-4535-8352-28fd2cac50ab)
+
+The default GPU Core and VRAM Clock speed settings used when the plugin starts is available since 1.47.48f 
+
+Use the XMB settings to set a default GPU Core and VRAM Clock speed when the plugin starts or when the system returns to XMB.
+Use the in-game settings to set a default GPU Core and VRAM Clock speed when a game starts.
 
 ## XMB/In-Game PAD Shortcuts
 ![XMB/In-Game PAD Shortcuts](https://github.com/aldostools/webMAN-MOD/assets/974897/3ef660c6-c4d2-4848-83ed-ea96eea38101)
