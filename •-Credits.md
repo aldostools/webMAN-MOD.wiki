@@ -4,6 +4,7 @@
 - [Estwald](https://github.com/Estwald) for NTFS library, rawseciso, fake iso, Mamba payload, Iris Manager, etc.
 - Aldo Vargas ([aldostools](https://github.com/aldostools)) for all his works on this project!
 - [Zar](https://github.com/zarh) & [m@tsumot0](https://github.com/matsumot0) for starting the modding project
+- [EvilNat](https://github.com/EvilNat) for Evilnat CFW, Cobra 8.5, xai_plugin, 3k3y/redump decryption, code to update clock and many other contributions to the scene.
 - NzV for PS3 Manager API (aka PS3MAPI), Mamba/PRX Loader & Mamba improvements
 - [bguerville](https://github.com/bguerville) for BGToolset, tools, web downloader & package installer modules and port of ntfslib
 - The team that ported [NTFS library](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/libntfs) from PSL1ght to PS3 SDK ([freddy38510](https://github.com/freddy38510), bguerville, [Zar](https://github.com/zarh), deank, [Joonie](https://github.com/joonie86))
@@ -26,6 +27,7 @@
 - PSX-SCENE, [PSX-PLACE](https://psx-place.com), PLAYSTATIONHAX, PS3HAX & all other scene websites/users who translated & helped in the testing process
 - [shawly](https://github.com/shawly) for the Docker container for ps3netsrv
 - [NvrBst](http://forum.redump.org/topic/14472) for his mod of ps3netsrv for encrypted (3k3y/redump) isos
+- [Chattrapat Sangmanee](https://github.com/aomsin2526) for the overclocking code & offsets. Additional thanks to 
 
 Special thanks to [Joonie](https://github.com/joonie86), Habib & Rebug Team, @flatz, user, @haxxxen, Rancid-O, @EvilNat, KW, [esc0rtd3w](http://github.com/ps3xploit), naehrwert, MiralaTijera, [zecoxao](https://github.com/zecoxao), DEX357, UFC3
 
