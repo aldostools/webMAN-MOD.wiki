@@ -89,6 +89,8 @@ Pressing the combo after the video is loaded, the XMB will be displayed with the
 <b>`SELECT` + `L2` + `UP`</b> = Increase GPU Core clock speed +50 Mhz<br>
 <b>`SELECT` + `L2` + `DOWN`</b> = Decrease GPU Core clock speed +50 Mhz<br>
 
+<b>`SELECT` + `◯`</b> = Restore RSX clock frequencies to the default values configured for XMB in [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#overclocking-settings)
+
 Hold `L2` or `R2` to skip auto-overclocking during system startup.
 
 <H2>Mount</H2>
