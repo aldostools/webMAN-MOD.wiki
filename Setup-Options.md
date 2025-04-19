@@ -114,6 +114,8 @@ When a game is unmounted, the GPU Core and VRAM Clock speeds are restored to the
 
 Overclocking can be set using `/gpuclock.ps3?<mhz>|<mhz>` in `autoexec.bat`, `onxmb.bat`, `ingame.bat` or `/dev_hdd0/tmp/wm_ingame/<TITLE_ID>.bat`
 
+Press `L2` or `R2` to skip the auto-overclicking when the system starts.
+
 [ This section is shown expanded by default ]
 
 > [!IMPORTANT]
