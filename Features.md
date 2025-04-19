@@ -57,6 +57,7 @@
 ### Extended mount of game
 - Automatic launch of game when mounted from XMB keeping pressed the X button
 - Automatic focus to category column & disc icon based on content type
+- Automatic overclocking support on start up, in-game and per-game using `[RSX<Mhz>-<Mhz>]` in the file name
 - Support for multiCD PSXISO games stored as ISO in HDD0 / USB FAT32. Eject/Insert a USB0 device to mount the next CD
 - It can mount PSX games with CD sector sizes: 2352, 2048, 2336, 2448, 2328, 2340, 2368
 - It can mount PSP games stored on exFAT/NTFS/ext2/3/4/NET devices without copy the file to the internal HDD (1.47.27) - Requires prepISO 1.27 or later
@@ -99,13 +100,14 @@
 - Update to latest release from XMB
 - PS3 Manager API Support (PS3MAPI) compatible with RTM tools
 - FTP server includes new SITE commands to allow copy/paste files locally, unmount game, toggle external gamedata, turn on/off dev_blind, change file attributes
-- Extended support up to 5 remote network servers
+- Extended support up to 5 remote network servers (ps3netsrv)
 - Auto configure remote IP address when /setup.ps3 is accessed from a remote client
 - Support navigation of remote network servers even if they are disabled for content scanning
-- NETISO server on PS3 (ISO only) lets share local games with other PS3 consoles in a LAN
+- NETISO server on PS3 (ISO only) lets share local games with other PS3 consoles in a LAN  (local ps3netsrv)
 - Download files & install PKG remotely or with pad shortcuts
 - /dev_blind and /dev_hdd1 are auto-mounted when accessed via FTP or http or from XMB
 - Support for local web chat (source code only)
+- Auto Fix Clock using real time clock from [aldostools.org](http://ps3.aldostools.org/date.php)
 
 ### Automation
 - Support for user defined combos (pad shortcuts)
@@ -114,7 +116,7 @@
 - Automatic remap to /dev_hdd0/packages on unmount (`SELECT`+O) allows to use Install All Packages on pkg files stored on HDD0
 - Support for auto-play on startup any supported ISO, game folder or auto-open an URL link. webMAN vanilla only can mount AUTOBOOT.ISO
 - Support for auto-fix games that require higher FW version (4.20 and later)
-- Support batch script automation at startup (dev_hdd0/boot_init.txt or dev_hdd0/autoexec.bat), when XMB is loaded (/dev_hdd0/onxmb.bat) or played at any time (/play.ps3/<script-file>.bat)
+- Support batch script automation at startup (dev_hdd0/boot_init.txt or dev_hdd0/autoexec.bat), when XMB is loaded (/dev_hdd0/onxmb.bat), when a game is loaded (per game or any) or played at any time (/play.ps3/<script-file>.bat)
 - Launch mounted games with /play.ps3 command. Once a game is mounted via html, click on the displayed icon to launch the game on the PS3.
 - Execute XMB functions with /play.ps3 command. (e.g: `/play.ps3?col=network&seg=seg_premo`) <- this will start Remote Play server from XMB.
 - Multiple Web Commands interfaces via HTTP, FTP, PS3MAPI, file polling (dev_hdd0/tmp/wm_request)
@@ -125,7 +127,8 @@
 - Support for enable/disable noBD patch needed to remarry BD drive
 - Support for relink identical files in `/dev_hdd0/GAMES` and `/dev_hdd0/game` using `/stat.ps3<path>&id=<title_id>?fast`
 - Support for auto-change of random or specific wallpaper and VSH resources like backgrounds, themes, impose, coldboot_*.ac3, lines.qrc, canyon.qrc, earth.qrc when system starts.
-- A comprehensive set of web commands and features for customization. Link in [Web Commands Documentation](https://www.psx-place.com/threads/webman-mod-web-commands.1508/)
+- A comprehensive set of web commands and features for customization. Link in [Web Commands Documentation](https://github.com/aldostools/webMAN-MOD/wiki/Web-Commands#list-of-web-commands)
+- Access web commands and scripts through HTTP, FTP or PS3MAPI server protocols.
 
 ### Stealth features
 - Support for dumping and spoofing IDPS/PSID/act.dat
@@ -146,6 +149,7 @@
 - All LV2 peek/pokes are done through syscalls 8/9 (CFW only) - syscalls 6/7 used only by PS3HEN
 - Web Debugger (remote peek/poke/find bytes, dump lv1 & lv2 memory)
 - PS3MAPI web GUI debuger (process view, memory browse/change, attach/unload plugins to the process, syscall managament)
+- Access PS3MAPI server commands through http protocol and return answer as JSON (use /ps3mapi.ps3?commmand)
 - MIN+ memory profile (same as MIN but uses 512K and 2.5X more buffer for PS3 games)
 - MAX+ memory profile (same as MAX 1280K for PS3 games, others buffer is reduced, eg: 2X less buffer for ftp and 4X for DVD etc...)
 - Support for up to 3MB from 4 available VSH memory containers [MC] (bg, fg, debug, app)
