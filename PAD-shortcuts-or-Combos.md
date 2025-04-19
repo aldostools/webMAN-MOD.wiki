@@ -81,6 +81,16 @@ Pressing the combo after the video is loaded, the XMB will be displayed with the
 <b>`SELECT` + `UP`</b> = Increase fan speed (switch to manual fan mode)<br>
 <b>`SELECT` + `DOWN`</b> = Decrease fan speed (switch to manual fan mode)<br>
 
+<H2>RSX Overclocking</H2>
+
+<b>`SELECT` + `L2` + `RIGHT`</b> = Increase GPU VRAM clock speed +25 Mhz<br>
+<b>`SELECT` + `L2` + `LEFT`</b> = Decrease GPU VRAM clock speed -25 Mhz<br>
+
+<b>`SELECT` + `L2` + `UP`</b> = Increase GPU Core clock speed +50 Mhz<br>
+<b>`SELECT` + `L2` + `DOWN`</b> = Decrease GPU Core clock speed +50 Mhz<br>
+
+Hold `L2` or `R2` to skip auto-overclocking during system startup.
+
 <H2>Mount</H2>
 
 Hold <b>` ✖ `</b> when a game is mounting to force auto-play (if Auto-Play setting is disabled)<BR>
