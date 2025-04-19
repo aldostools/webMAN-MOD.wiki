@@ -108,6 +108,14 @@ Use the in-game settings to set a default GPU Core and VRAM Clock speed when a g
 
 Set the value to `Default` to keep the clock frequencies unchanged. The allowed values are between 300-1200 Mhz.
 
+For per-game auto-overclocking add the tag `[RSX<Mhz>-<Mhz>]` to the file name or folder name of the game and leave in-game settings in 'Default'.
+
+When a game is unmounted, the GPU Core and VRAM Clock speeds are restored to the default values for XMB (if configured).
+
+Overclocking can be set using `/gpuclock.ps3?<mhz>|<mhz>` in `autoexec.bat`, `onxmb.bat`, `ingame.bat` or `/dev_hdd0/tmp/wm_ingame/<TITLE_ID>.bat`
+
+[ This section is shown expanded by default ]
+
 > [!IMPORTANT]
 > Overclocking reduces the life of the PS3, use with caution.
 
