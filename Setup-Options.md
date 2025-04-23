@@ -6,7 +6,7 @@ From a remote PC, smarphone or tablet access `http://ps3-ip-address/setup.ps3`
 
 This page can be accessed from XMB > Game > webMAN MOD Setup > PS3 webMAN [Setup] or from sLaunchMOD / VSH menu.
 
-![/setup.ps3](https://github.com/user-attachments/assets/9f19e31c-bf45-4f2e-89ec-72f782ea7cea)
+![/setup.ps3](https://github.com/user-attachments/assets/a0f6b6d8-f2de-4a5e-962f-eff97d886f5b)
 
 
 ## Scan for Content
@@ -41,9 +41,11 @@ Next to each content type, there are additional options:
 Activate up to 5 remote servers and configure the IP address and port (default 38008). For more information on ps3netsrv visit [PS3 NET Server](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) section
 
 ## Dynamic Fan Control
-![Dynamic Fan Control](https://github.com/user-attachments/assets/bec8ca3b-6550-4888-b6b4-12f229eb4e72)
+![Dynamic Fan Control](https://github.com/user-attachments/assets/c8b1c09a-2774-43ff-8a49-ec89c432a7e8)
 
 Configure fan controller mode, target temperature, fan speed range (%), manual fan speed, PS2 fan speed.
+
+Manual fan speed uses a fan speed (%) for XMB and an increment (%) for in-game. The manual fan speed is used to reset the fan when the system returns to XMB.
 
 For more information visit: [Fan Settings](https://github.com/aldostools/webMAN-MOD/wiki/~-Fan-Settings)
 
