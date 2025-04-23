@@ -710,7 +710,7 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 <b>/poke.lv2?&lt;address>^=&lt;hex value></b> - apply 'xor' value into lv2 memory address<br>
 
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find></b> - find a value in lv2 memory starting from an address<br>
-<b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>#</b> - find a value in aligned lv2 memory starting from an address (4X faster)<br>
+<b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>!</b> - find a value in aligned lv2 memory starting from an address (4X faster)<br>
 
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&align<br>
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>&stop=&lt;stop-address><br>
@@ -726,7 +726,7 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/poke.lv1?&lt;address>^=&lt;hex value></b> - apply 'xor' value into lv1 memory address<br>
 
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find></b> - find a value in lv1 memory starting from an address<br>
-<b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>#</b> - find a value in aligned lv1 memory starting from an address (4X faster)<br>
+<b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>!</b> - find a value in aligned lv1 memory starting from an address (4X faster)<br>
 
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&align<br>
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>&stop=&lt;stop-address><br>
