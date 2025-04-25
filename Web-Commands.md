@@ -143,6 +143,8 @@ Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /
 ```
 <b>/setup.ps3</b> - [webMAN MOD settings](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)<br>
 <b>/setup.ps3?</b> - reset settings<br>
+<b>/setup.ps3!</b> - reload settings from /dev_hdd0/tmp/wm_config.bin<br>
+<b>/setup.ps3@&lt;offset>=&lt;value>|&lt;offset>:&lt;text>|...</b> - update settings in memory & file ([settings offsets](https://github.com/aldostools/webMAN-MOD/blob/master/include/init/wm_config.h))<br>
 
 <b>/index.ps3</b> - list games in an HTML grid<br>
 <b>/index.ps3?&lt;text></b> - list games containing the text<br>
@@ -462,7 +464,14 @@ IMPORTANT: if the file contains too many special characters, the file could be t
 <b>/write.ps3/&lt;path>&t=</b>&lt;text><b>&line=</b>&lt;num> - overwrite specific line in a text file, use | (pipe character) for line break<br>
 <b>/write_ps3/&lt;path>&t=</b>&lt;text><b>&line=</b>&lt;num> - insert line(s) to text file in a line position, use | (pipe character) for line break<br>
 <b>/write.ps3/&lt;path>&t=</b>&lt;text><b>&find=</b>&lt;code> - insert &lt;text> before &lt;code> if &lt;text> is not found<br>
-<b>/write.ps3/&lt;path>&t=</b>&lt;hex><b>&pos=</b>&lt;offset> - patch a file with binary data (you must know the offsets)<br>
+<b>/write.ps3/&lt;path>&pos=</b>&lt;offset>&t=</b>&lt;hex> - patch a file with binary data (you must know the offsets)<br>
+
+<b>/write.ps3/&lt;path>&b=</b>&lt;file2> - creates a text file with the data from file2<br>
+<b>/write_ps3/&lt;path>&b=</b>&lt;file2> - adds data from file2 to file or create a new one<br>
+<b>/write.ps3/&lt;path>&b=</b>&lt;file2><b>&line=</b>&lt;num> - overwrite specific line in a text file with data from file2<br>
+<b>/write_ps3/&lt;path>&b=</b>&lt;file2><b>&line=</b>&lt;num> - insert data from file2 to text file in a line position<br>
+<b>/write.ps3/&lt;path>&b=</b>&lt;file2><b>&find=</b>&lt;code> - insert data from file2 before &lt;code> if &lt;text> is not found<br>
+<b>/write.ps3/&lt;path>&pos=</b>&lt;offset>&b=</b>&lt;file2> - patch a file with the data from file2<br>
 
 <b>/dozip.ps3/&lt;folder-path></b> - creates a zip file of a folder<br>
 <b>/dozip.ps3/&lt;folder-path>&to=&lt;folder-path></b> - creates a zip file of a folder in a specific path<br>
