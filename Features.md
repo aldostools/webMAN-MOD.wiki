@@ -57,7 +57,7 @@
 ### Extended mount of game
 - Automatic launch of game when mounted from XMB keeping pressed the X button
 - Automatic focus to category column & disc icon based on content type
-- Automatic overclocking support on start up, in-game and per-game using `[RSX<Mhz>-<Mhz>]` in the file name
+- Automatic overclocking support on start up, xmb & in-game gpu frequencies, and per-game using `[RSX<Mhz>-<Mhz>]` in the file name
 - Support for multiCD PSXISO games stored as ISO in HDD0 / USB FAT32. Eject/Insert a USB0 device to mount the next CD
 - It can mount PSX games with CD sector sizes: 2352, 2048, 2336, 2448, 2328, 2340, 2368
 - It can mount PSP games stored on exFAT/NTFS/ext2/3/4/NET devices without copy the file to the internal HDD (1.47.27) - Requires prepISO 1.27 or later
@@ -137,7 +137,7 @@
 - Scan for games on the stealth folder "/video"
 
 ### Safety & security features
-- Improved temperature monitoring (max & min fan speed, auto#2 mode, improved algorithm for dynamic fan control)
+- Improved temperature monitoring (max & min fan speed, auto#2 mode, improved algorithm for dynamic fan control, manual fan speed for xmb & in-game)
 - Increased security: ADMIN mode blocks access to critical functions like /setup.ps3, /delete.ps3; Password for FTP server access; limit remote access to specific IP
 - /dev_bdvd/PS3_UPDATE is redirected to prevent an accidental update if a game disc is inserted in the drive
 - Extended Content Profile Grouping (v1.33.07) - common files + individual content (4 profiles)
