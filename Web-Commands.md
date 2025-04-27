@@ -217,10 +217,10 @@ Use ?cover=<mode> as the last parameter if other parameters are used.
 <b>/tempc.html</b> - Web GUI for monitor temperatures in Celcius on smartphones / tablets<br>
 <b>/tempf.html</b> - Web GUI for monitor temperatures in Fahrenheit on smartphones / tablets<br>
 
-<b>/fixclock.ps3</b> - fix PS3 date/time using real time clock from [aldostools.org](http://aldostools.org/date.php)
-<b>/fixclock.ps3?2025-11-11</b> - sets specific date in ISO format
-<b>/fixclock.ps3?2025-11-11 23:59:59</b> - sets specific date/time in ISO format
-<b>/fixclock.ps3?E2EA0BE8548000</b> - sets specific date in hex format (e.g. 2024-12-24)
+<b>/fixclock.ps3</b> - fix PS3 date/time using real time clock from [aldostools.org](http://aldostools.org/date.php)<br>
+<b>/fixclock.ps3?2025-11-11</b> - sets specific date in ISO format<br>
+<b>/fixclock.ps3?2025-11-11 23:59:59</b> - sets specific date/time in ISO format<br>
+<b>/fixclock.ps3?E2EA0BE8548000</b> - sets specific date in hex format (e.g. 2024-12-24)<br>
 
 ## Overclocking
 <b>/gpuclock.ps3</b> - show GPU Core and GPU VRAM Clock speeds<br>
