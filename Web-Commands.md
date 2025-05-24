@@ -556,6 +556,9 @@ NOTE: These commands require PKGLAUNCH installed (version 20210217 or later) and
 <b>/browser.ps3/&lt;path></b> - open local path on ps3 web browser (e.g. /browser.ps3/dev_hdd0)<br>
 <b>/browser.ps3/&lt;cmd></b> - open web command on ps3 web browser (e.g. /browser.ps3/cpursx.ps3)<br>
 
+<b>/silk.ps3?&lt;url></b> - open url on PS3 web browser (using Silk/Multimedia engine)<br>
+<b>/webkit.ps3?&lt;url></b> - open url on PS3 web browser (using Webkit/Javascript engine)<br>
+
 <b>/play.ps3&lt;script-file></b> - Execute script file. Must have .txt or .bat extension<br>
 <b>/play.ps3?col=&lt;col-name>&seg=&lt;xmb-item-id></b> - Go to an XMB item and open it.<br>
 ```
