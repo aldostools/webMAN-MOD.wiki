@@ -260,7 +260,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 <tr><td>[bios]<td>Use external `/dev_hdd0/tmp/wm_res/ps1_bios.bin` on PS1 emulators</tr>
 <tr><td>[PAL]<td>Forces PAL video mode on PS1 games NTSC (requires Cobra 8.4 or later)</tr>
 <tr><td>[NTSC]<td>Forces NTSC video mode on PS1 games PAL (requires Cobra 8.4 or later)</tr>
-<tr><td>[RSX&lt;gpu-mhz>|&lt;mem-mhz>|]<td>Sets GPU frequencies for the mounted game</tr>
+<tr><td>[RSX&lt;mhz>|&lt;mhz>]<td>Set GPU Core and GPU VRAM Clock speeds for the mounted game (Mhz range: 300-1200)</tr>
 </table>
 <b>/mount.ps3/&lt;dev-name>&name=CELL_FS_&lt;device>&fs=CELL_FS_&lt;file_system></b> - mounts new device<br>
 
