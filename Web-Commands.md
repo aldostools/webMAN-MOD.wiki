@@ -145,6 +145,7 @@ Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /
 <b>/setup.ps3?</b> - reset settings<br>
 <b>/setup.ps3!</b> - reload settings from /dev_hdd0/tmp/wm_config.bin<br>
 <b>/setup.ps3@&lt;offset>=&lt;value>|&lt;offset>:&lt;text>|...</b> - update settings in memory & file ([settings offsets](https://github.com/aldostools/webMAN-MOD/blob/master/include/init/wm_config.h))<br>
+Use `^=` xor, `&=` and, `|=` or, `+=` add, `-=` substract, `@=` max cycle (add 1; reset to 0 if exceeds the max value)
 
 <b>/index.ps3</b> - list games in an HTML grid<br>
 <b>/index.ps3?&lt;text></b> - list games containing the text<br>
@@ -259,6 +260,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 <tr><td>[bios]<td>Use external `/dev_hdd0/tmp/wm_res/ps1_bios.bin` on PS1 emulators</tr>
 <tr><td>[PAL]<td>Forces PAL video mode on PS1 games NTSC (requires Cobra 8.4 or later)</tr>
 <tr><td>[NTSC]<td>Forces NTSC video mode on PS1 games PAL (requires Cobra 8.4 or later)</tr>
+<tr><td>[RSX&lt;gpu-mhz>|&lt;mem-mhz>|]<td>Sets GPU frequencies for the mounted game</tr>
 </table>
 <b>/mount.ps3/&lt;dev-name>&name=CELL_FS_&lt;device>&fs=CELL_FS_&lt;file_system></b> - mounts new device<br>
 
@@ -449,10 +451,13 @@ IMPORTANT: if the file contains too many special characters, the file could be t
 <b>/artemis.ps3?detach</b> - start artermis & detach game process<br>
 
 <b>/view.ps3/&lt;file-path></b> - View the content of SFO files. View other files in binary format (hex viewer)<br>
-<b>/view.ps3/&lt;file-path>?&lt;field>=&lt;value></b> - Change the value of a field in SFO files.<br>
-<b>/view.ps3/&lt;file-path>?&lt;field>&=&lt;hex value></b> - Apply 'and' value to a field in SFO files.<br>
-<b>/view.ps3/&lt;file-path>?&lt;field>|=&lt;hex value></b> - Apply 'or' value to a field in SFO files.<br>
-<b>/view.ps3/&lt;file-path>?&lt;field>^=&lt;hex value></b> - Apply 'xor' value to a field in SFO files.<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>=&lt;value></b> - Change the value of a field in SFO file.<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>&=&lt;hex value></b> - Apply 'and' value to a field in SFO file.<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>|=&lt;hex value></b> - Apply 'or' value to a field in SFO file.<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>^=&lt;hex value></b> - Apply 'xor' value to a field in SFO file.<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>+=&lt;hex value></b> - add value to field value in SFO file<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>-=&lt;hex value></b> - substract value from field value in SFO file<br>
+<b>/view.ps3/&lt;file-path>?&lt;field>@=&lt;max value></b> - add 1 to field value in SFO file. reset to 0 if exceed max value<br>
 
 <b>/hexview.ps3/&lt;file-path></b> - view file in binary format (hex viewer)<br>
 <b>/hexview.ps3/&lt;file-path>&offset=</b>&lt;offset> - view file starting from offset<br>
@@ -720,6 +725,9 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 <b>/poke.lv2?&lt;address>&=&lt;hex value></b> - apply 'and' value into lv2 memory address<br>
 <b>/poke.lv2?&lt;address>|=&lt;hex value></b> - apply 'or' value into lv2 memory address<br>
 <b>/poke.lv2?&lt;address>^=&lt;hex value></b> - apply 'xor' value into lv2 memory address<br>
+<b>/poke.lv2?&lt;address>+=&lt;hex value></b> - add value to 64bit value in lv2 memory address<br>
+<b>/poke.lv2?&lt;address>-=&lt;hex value></b> - substract value from 64bit value in lv2 memory address<br>
+<b>/poke.lv2?&lt;address>@=&lt;max value></b> - add 1 to 64bit value in lv2 memory address. reset to 0 if exceed max value<br>
 
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find></b> - find a value in lv2 memory starting from an address<br>
 <b>/find.lv2?&lt;start-address>=&lt;hex or text value-to-find>!</b> - find a value in aligned lv2 memory starting from an address (4X faster)<br>
@@ -736,6 +744,9 @@ NOTE: The search value supports wild card bytes in hex or text formats. e.g. P**
 <b>/poke.lv1?&lt;address>&=&lt;hex value></b> - apply 'and' value into lv1 memory address<br>
 <b>/poke.lv1?&lt;address>|=&lt;hex value></b> - apply 'or' value into lv1 memory address<br>
 <b>/poke.lv1?&lt;address>^=&lt;hex value></b> - apply 'xor' value into lv1 memory address<br>
+<b>/poke.lv1?&lt;address>+=&lt;hex value></b> - add value to 64bit value in lv1 memory address<br>
+<b>/poke.lv1?&lt;address>-=&lt;hex value></b> - substract value from 64bit value in lv1 memory address<br>
+<b>/poke.lv1?&lt;address>@=&lt;max value></b> - add 1 to 64bit value in lv1 memory address. reset to 0 if exceed max value<br>
 
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find></b> - find a value in lv1 memory starting from an address<br>
 <b>/find.lv1?&lt;start-address>=&lt;hex or text value-to-find>!</b> - find a value in aligned lv1 memory starting from an address (4X faster)<br>
