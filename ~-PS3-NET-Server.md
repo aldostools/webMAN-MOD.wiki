@@ -95,7 +95,7 @@ ps3netsrv supports listing files from other folder locations and devices attache
 * PSXISO.INI
 * DVDISO.INI
 * BDISO.INI
-* ROMS.INI
+* ROMS.INI <= NOT Supported due /ROMS is mounted as a Virtual ISO (vISO) which doesn't have implemented the Virtual Linked Directories (.INI)
 
 A folder listing can include the content of sub-folders if the path contains or ends with `//`.
 
