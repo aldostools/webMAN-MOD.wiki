@@ -65,9 +65,8 @@ Script commands:
 ```
 # remmark
 
-if / elseif / else / end 🢤 block of commands for conditional execution
+if / else if / else / end if 🢤 block of commands for conditional execution
   if exist <path>
-  if not exist <path>
   if L1
   if R1
   if titleid <titleid / pattern>
@@ -77,6 +76,7 @@ if / elseif / else / end 🢤 block of commands for conditional execution
   if xmb / ingame
   if count <value>
   if copying/mounting
+  if not <condition>
   abort if exist <path>
   abort if not exist <path>
 
@@ -105,6 +105,7 @@ wait <path> 🢤 wait for path. e.g. wait until file USB drive is mounted (timeo
 lwait <path> 🢤 long wait (timeout 30 secs)
 
 logfile <path> 🢤 Sets the file name for the log file
+log debug  🢤 enable logging of script code execution to log file
 log <text> 🢤 Writes a text to the log file (use with @info tag)
 
 popup <text> 🢤 show popup notification
