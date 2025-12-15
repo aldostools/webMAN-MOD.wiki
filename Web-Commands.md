@@ -137,10 +137,10 @@ The script requires a blank line at the end of the file. Otherwise the last line
 <b>/&lt;folder-name></b> - Shortcut to /dev_hdd0/game/&lt;folder> or /dev_hdd0/&lt;folder><br>
 (first search in path of current page, "home url" found in [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options#idps--mem-setup) and in /dev_hdd0/xmlhost/game_plugin)<br>
 ```
-Both ftp and web services and many web commands support short path aliases. e.g:<br>
-Use ftp://192.168.xx.xx/res to mount /dev_blind & access /dev_blind/vsh/resource<br>
-Use ftp://192.168.xx.xx/tmp to go to folder /dev_hdd0/tmp<br>
-Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /BLES80608, etc.<br>
+Both ftp and web services and many web commands support short path aliases. e.g:
+Use ftp://192.168.xx.xx/res to mount /dev_blind & access /dev_blind/vsh/resource
+Use ftp://192.168.xx.xx/tmp to go to folder /dev_hdd0/tmp
+Other aliases are: /cov, /cvr, /mod, /pkg, /xmb, /xml, /PS3ISO, /GAMES, /ROMS, /BLES80608, etc.
 ```
 <b>/setup.ps3</b> - [webMAN MOD settings](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)<br>
 <b>/setup.ps3?</b> - reset settings<br>
@@ -327,9 +327,9 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 
 <b>/syscall.ps3?&lt;[syscall-number](https://www.psdevwiki.com/ps3/LV2_Functions_and_Syscalls)>|0x&lt;hex-value>|&lt;decimal-value>|&lt;string-value><br>
 ```
-http://localhost/syscall.ps3?392|0x1004|0x07|0x036 </b> - example of beep
+http://localhost/syscall.ps3?392|0x1004|0x07|0x036 - example of beep
 http://localhost/syscall.ps3?837|CELL_FS_UTILITY:HDD1|CELL_FS_FAT|/dev_hdd1|0|0|0|0
-http://localhost/syscall.ps3?838|/dev_hdd1|0|1 </b> - example of unmount hdd1
+http://localhost/syscall.ps3?838|/dev_hdd1|0|1 - example of unmount hdd1
 ```
 <b>/xmb.ps3$disable_syscalls</b> - disable CFW syscalls<br>
 <b>/xmb.ps3$disable_syscalls?ccapi</b> - disable CFW syscalls (keeping ccapi syscalls)<br>
