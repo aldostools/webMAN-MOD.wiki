@@ -1,4 +1,4 @@
-# webMAN MOD ![Current](https://img.shields.io/github/v/release/aldostools/webMAN-MOD?label=Current%20Release)
+# webMAN MOD ![Current](https://img.shields.io/github/v/release/aldostools/webMAN-MOD?label=Latest%20Release)
 
 webMAN MOD is a homebrew plugin for PlayStation®3 forked from the original webMAN/sMAN by DeanK with many features added.
 
@@ -20,7 +20,7 @@ What sets webMAN MOD apart from the original webMAN is the extensive work by dev
 
 Compared to other PS3 backup managers like multiMAN or IRISMAN, webMAN MOD stands out for its speed and convenience. It runs in the background, so you don’t have to leave the XMB to load games, and it’s lightweight enough to coexist with other tools. That said, it’s more geared toward mounting and launching games rather than offering the detailed file management or disc-ripping options you’d get with multiMAN. It’s also unique in its ability to stream games over a local network, a feature that’s pretty rare in the PS3 scene.
 
-The plugin has been around for over a decade, evolving with input from a dedicated community. It supports all PS3 models— Fats, Slims, and Super Slims— as long as they’re on compatible firmware, typically 4.46 to 4.92 with Cobra or Mamba payloads enabled. For non-CFW users, it works with PS3HEN on hybrid firmware (HFW) versions like 4.84 to 4.88. Installation is straightforward: you drop a .PKG file onto your PS3, install it, and it’s ready to go, often pre-configured with sensible defaults.
+The plugin has been around for over a decade, evolving with input from a dedicated community. It supports all PS3 models— Fats, Slims, and Super Slims— as long as they’re on compatible firmware, typically 4.46 to 4.93 with Cobra or Mamba payloads enabled. For non-CFW users, it works with PS3HEN on hybrid firmware (HFW) versions like 4.84 to 4.88. Installation is straightforward: you drop a .PKG file onto your PS3, install it, and it’s ready to go, often pre-configured with sensible defaults.
 
 In short, webMAN MOD is a powerful, versatile tool that turns a jailbroken PS3 into a more flexible gaming machine. It’s not just about playing backups— it’s about giving you control over your console in a way Sony never intended, all while keeping things fast and user-friendly.
 
@@ -74,11 +74,11 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 * [XMB Randomizers](https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers) - Change XMB style (lines, themes, sounds, etc)
 
 # Supported FW versions
-- Support on all custom firmwares with [Cobra](https://github.com/Evilnat/Cobra-PS3/tree/master/8.5) feature enabled (ver 4.46-[4.92 CEX](https://www.brewology.com/?p=4831), DEX & DECR)
-- Support on [Evilnat firmware](https://www.brewology.com/?p=4831) (ver 4.87.2-4.92 CEX, DEX, PEX, D-PEX)
+- Support on all custom firmwares with [Cobra](https://github.com/Evilnat/Cobra-PS3/tree/master/8.5) feature enabled (ver 4.46-[4.93 CEX](https://www.brewology.com/?p=4840), DEX & DECR)
+- Support on [Evilnat firmware](https://www.brewology.com/?p=4840) (ver 4.87.2-4.93 CEX, DEX, PEX, D-PEX)
 - Support on [REBUG firmware](https://mega.nz/folder/BVkghApB#A1D4MvJinaOCLoqUfxsFGw) with Cobra feature disabled (ver 4.84.2-4.86.1 CEX, DEX & DECR) 
 - Support on REBUG firmware with [Mamba](https://github.com/aldostools/mamba) loaded via boot_plugins_nocobra_kernel.txt (ver 4.86.1 CEX & 4.84.2 DEX) 
-- Support on [PS3HEN](https://www.brewology.com/?p=4838) on 4.82-4.84 OFW CEX & DEX and 4.84-4.92 HFW
+- Support on [PS3HEN](https://www.brewology.com/?p=4843) on 4.82-4.84 OFW CEX & DEX and 4.84-4.93 HFW
 - Support on classic custom firmware with [Mamba](https://github.com/aldostools/mamba) loaded via [IRISMAN](https://github.com/aldostools/IRISMAN/releases) (ver 3.41-4.92 CEX, DEX & DECR)
 - Support on classic custom firmware with Mamba/PRXLoader (ver 3.41-4.92 CEX, DEX & DECR)
 - Support on classic custom firmware with PRXLoader (ver 3.41-4.92 CEX, DEX & DECR)
@@ -86,7 +86,7 @@ Other developers like [M@tsumot0](https://github.com/matsumot0) and [zar](https:
 ⚠️**IMPORTANT**: To support firmware 4.70 and lower, must recompile the project without LAST_FIRMWARE_ONLY in flags.h.
 
 - All PS3 Models (including all fat, Slim 20xx, 21xx, 25xx, 3xxx & SuperSlims 4xxx) are supported via [PS3HEN payload](http://ps3xploit.me)
-- All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3toolset.com) or PS3Xploit Flash Writer [[4.85](https://github.com/ps3xploit/flash-writer)] | [[4.90-4.91](https://aldostools.github.io/flashwriter)]<br>
+- All PS3 Models capable to downgrade to 3.56 or lower are supported via [BGToolset](http://ps3toolset.com) or PS3Xploit Flash Writer [[4.85](https://github.com/ps3xploit/flash-writer)] | [[4.82, 4.84, 4.85, 4.90, 4.91, 4.93](https://aldostools.github.io/flashwriter)] | [4.93](https://xxevilnatxx.github.io/flash-writer/)<br>
   These include all fat, Slim 20xx, 21xx and certain 25xx models (which require [Minimum Version Checker](https://www.psx-place.com/resources/minverchk-minimum-version-checker.610/) or [BGToolset](http://ps3toolset.com) to confirm).<br>
   See *[http://www.psdevwiki.com/ps3/SKU_Models](http://www.psdevwiki.com/ps3/SKU_Models)* for CFW compatibility.
 
