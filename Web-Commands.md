@@ -703,8 +703,11 @@ Example (patch explore_plugin.sprx of 4.86.1 Rebug Lite to view PNG and JPG in X
 
 <b>/gameplugin.ps3mapi</b> - list, load & unload in-game plugins from memory<br>
 
-<b>/loadprx.ps3/&lt;path></b> - load prx in slot 6<br>
+<b>/loadprx.ps3/&lt;path></b> - load prx in slot 6. Unloads the VSH plugin if it's already loaded.<br>
 <b>/loadprx.ps3?slot=&lt;n>&prx=&lt;path></b> - load sprx in the specifed slot (default slot 6)<br>
+
+<b>/loadprx_ps3/&lt;path></b> - load prx in slot 6. Ignores the command if the VSH plugin is already loaded.<br>
+<b>/loadprx_ps3?slot=&lt;n>&prx=&lt;path></b> -load sprx in the specifed slot. Ignores the command if the VSH plugin is already loaded.<br>
 
 <b>/unloadprx.ps3?slot=&lt;n></b> - unload prx from slot number<br>
 <b>/unloadprx.ps3?prx=&lt;name></b> - unload prx by process name<br>
