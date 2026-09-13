@@ -1,4 +1,4 @@
-[ps3netsrv](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) is a server application used to stream content from a remote server to the PS3.
+[ps3netsrv](https://github.com/aldostools/ps3netsrv/releases) is a server application used to stream content from a remote server to the PS3.
 
 Supports automatic decryption of encrypted PS3 ISO and folder conversion to PS3 ISO or standard ISO.
 
@@ -6,7 +6,7 @@ It can work on wired and wireless LAN. For better results, it is recommended to 
 
 >NOTE: The communication to ps3netsrv is always started from the PS3. The server mounts the ISO images directly; the folders are converted in memory to a virtual ISO. An ISO image is always streamed to the PS3 as /dev_bdvd.
 
-Download: [ps3netsrv](https://github.com/aldostools/ps3netsrv/releases) / [Other platforms](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins)
+Download: [ps3netsrv](https://github.com/aldostools/ps3netsrv/releases)
 <hr>
 
 Command line syntax:
@@ -142,7 +142,9 @@ Each server is mapped to the virtual paths `/net0`, `/net1`, `/net2`, `/net3` an
 The ps3netsrv has been ported to multiple platforms (Windows, linux, FreeBSD, MacOS, PS3, Android, Java)<br>
 
 ps3netsrv (webMAN MOD):<br>
-https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv
+https://github.com/aldostools/ps3netsrv/releases
+
+Google Go: https://github.com/xakep666/ps3netsrv-go
 
 Docker container: https://github.com/shawly/docker-ps3netsrv
 
@@ -161,8 +163,6 @@ https://www.myqnap.org/product/ps3netsrv-ng <br>
 Xcode (macOS / Linux / FreeBSD 10):<br>
 https://github.com/klahjn/ps3netsrvXCODE <br>
 https://github.com/klahjn/macOSPS3NetServerGUI
-
-Google Go: https://github.com/xakep666/ps3netsrv-go
 
 ps3netsrv modified for encrypted (3k3y/redump) isos: http://forum.redump.org/topic/14472
 
