@@ -101,6 +101,9 @@ A folder listing can include the content of sub-folders if the path contains or 
 
 >⚠️NOTE: "Scan remote directories" may cause scanning issues on some platforms. The option can be disabled in [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
 
+👉**VERY IMPORTANT**: Virtual Linked Directories (ROMS.INI or GAMES.INI) are not supported by Virtual ISO (mounting remote folders)<br>
+A workaround is using Directory Symbolic Links: `MKLINK /D dir_name dir_path`   (Windows Only)
+
 # MakeISO
 
 This is a tool based on ps3netsrv that lets create PS3ISO or DATA ISO by dragging the folders onto the application tool.
