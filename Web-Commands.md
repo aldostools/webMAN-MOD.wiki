@@ -225,13 +225,15 @@ Use ?cover=<mode> as the last parameter if other parameters are used.
 <b>/fixclock.ps3?E2EA0BE8548000</b> - sets specific date in hex format (e.g. 2024-12-24)<br>
 
 ## Overclocking
-<b>/gpuclock.ps3</b> - show GPU Core and GPU VRAM Clock speeds<br>
-<b>/gpuclock.ps3?&lt;mhz>|&lt;mhz></b> - set GPU Core and GPU VRAM Clock speeds (Mhz range: 300-1200)<br>
+<b>/gpuclock.ps3</b> - show GPU Core and GPU VRAM Clock 1 & 2 speeds<br>
+<b>/gpuclock.ps3?&lt;mhz>|&lt;mhz></b> - set GPU Core and GPU VRAM Clock 1 speeds (Mhz range: 300-1200)<br>
+<b>/gpuclock.ps3?&lt;mhz>|&lt;mhz>|&lt;mhz></b> - set GPU Core and GPU VRAM Clock 1 & 2 speeds (Mhz range: 300-1200)<br>
 <b>/gpuclock.ps3?&lt;mhz></b> - set GPU Core Clock speed (Mhz range: 300-1200)<br>
-<b>/memclock.ps3?&lt;mhz></b> - set GPU VRAM Clock speed (Mhz range: 300-1200)<br>
+<b>/memclock.ps3?&lt;mhz></b> - set GPU VRAM Clock 1 speed (Mhz range: 300-1200)<br>
+<b>/memclock2.ps3?&lt;mhz></b> - set GPU VRAM Clock 2 speed (Mhz range: 300-1200)<br>
 
 > [!TIP]
-> Use `/gpuclock.ps3?<mhz>|<mhz>` in autoexec.bat, onxmb.bat or ingame.bat to overclock the PS3 when the system starts, when a game start or when the system returns to XMB
+> Use `/gpuclock.ps3?<mhz>|<mhz>|<mhz>` in autoexec.bat, onxmb.bat or ingame.bat to overclock the PS3 when the system starts, when a game start or when the system returns to XMB
 
 ## Mount & play
 <b>/mount.ps3/&lt;path></b> - mount path or ISO as /dev_bdvd<br>
@@ -261,7 +263,7 @@ Hold `✖` to force auto-play the game mounted from XMB / Hold `◯` to cancel a
 <tr><td>[bios]<td>Use external `/dev_hdd0/tmp/wm_res/ps1_bios.bin` on PS1 emulators</tr>
 <tr><td>[PAL]<td>Forces PAL video mode on PS1 games NTSC (requires Cobra 8.4 or later)</tr>
 <tr><td>[NTSC]<td>Forces NTSC video mode on PS1 games PAL (requires Cobra 8.4 or later)</tr>
-<tr><td>[RSX&lt;mhz>|&lt;mhz>]<td>Set GPU Core and GPU VRAM Clock speeds for the mounted game (Mhz range: 300-1200)</tr>
+<tr><td>[RSX&lt;mhz>|&lt;mhz>]<td>Set GPU Core and GPU VRAM Clock 1 & 2 speeds for the mounted game (Mhz range: 300-1200)</tr>
 </table>
 <b>/mount.ps3/&lt;dev-name>&name=CELL_FS_&lt;device>&fs=CELL_FS_&lt;file_system></b> - mounts new device<br>
 
@@ -831,7 +833,8 @@ This command refreshes the text persistently every 3 seconds. Use the `@info` ta
 <tr><td>@info24<td>Current version of webMAN MOD</tr>
 <tr><td>@info25<td>Blu-ray drive vendor and product identification</tr>
 <tr><td>@info26<td>GPU Core Clock speed</tr>
-<tr><td>@info27<td>GPU VRAM Clock speed</tr>
+<tr><td>@info27<td>GPU VRAM Clock 1 speed</tr>
+<tr><td>@info27<td>GPU VRAM Clock 2 speed</tr>
 </table>
 
 Tags with ids from 100-125 returns the same information without a label prefix<br>
@@ -954,6 +957,7 @@ PS3 REMOVEHOOK
 PS3 GETRSXCLOCK
 PS3 SETGPUCLOCK <mhz>
 PS3 SETVRAMCLOCK <mhz>
+PS3 SETVRAMCLOCK2 <mhz>
 PS3 GETIDPS
 PS3 SETIDPS <part1> <part2>
 PS3 GETPSID
