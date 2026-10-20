@@ -1,5 +1,6 @@
 # Configuration
-ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed. PKGLAUNCHER is installed automatically in the recent versions.
+ROMS require [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152) and [PKGLAUNCHER](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) installed. PKGLAUNCHER is installed automatically in the recent versions.<br>
+For N64 roms, the emulator [salsa64 0.2.9](https://github.com/ricowp81/Salsa64/releases) or later must be installed.
 
 The ROMS setting must be check-marked in the section "Scan for Content" of [/setup.ps3](https://github.com/aldostools/webMAN-MOD/wiki/Setup-Options)
 ![image](https://github.com/aldostools/webMAN-MOD/assets/974897/65069396-9852-4437-b2ec-735700ddb388)
@@ -18,6 +19,7 @@ _Notes:_
 # ROMS Paths
 <table>
 <tr><th>PATH<th>EMULATOR (Libretro Core)<th>REMARKS</tr>
+<tr><td>/ROMS/N64/<br>/salsa64<td>/dev_hdd0/game/SLSA00064<td>Nintendo 64 (N64)</tr>
 <tr><td>/ROMS/SNES/<td>snes9x2010_libretro_ps3.SELF<br>
 snes9x_next_libretro_ps3.SELF<br>
 snes9x2005_plus_libretro_ps3.SELF<br>
