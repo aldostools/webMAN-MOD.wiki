@@ -11,7 +11,7 @@ ROMS are supported on internal hdd0, FAT32 USB devices, on ps3netsrv & using pre
 
 
 _Notes:_
-- Some cores are only available on [RetroArch CE](https://store.brewology.com/ahomebrew.php?brewid=152).
+- Some cores are only available on [RetroArch CE](https://store.brewology.com/ahomebrew.php?brewid=152). N64 roms require [salsa 0.2.9](https://github.com/ricowp81/Salsa64/releases) or later.
 - NOT all cores play well on the PS3 (large majority play at full speed)
 - ROMS subfolders can be all uppercase, lowercase or first letter capitalized. i.e. `/ROMS/SNES`, `/ROMS/snes` or `/ROMS/Snes`
 - Since build 1.47.47, `/dev_hdd0/tmp/wm_res/roms_path.txt` can be used to specify which ROMS paths are allowed
@@ -19,7 +19,7 @@ _Notes:_
 # ROMS Paths
 <table>
 <tr><th>PATH<th>EMULATOR (Libretro Core)<th>REMARKS</tr>
-<tr><td>/ROMS/N64/<br>/salsa64<td>[/dev_hdd0/game/SLSA00064](https://github.com/ricowp81/Salsa64/releases)<td>Nintendo 64 (N64)</tr>
+<tr><td>/ROMS/N64/<br>/salsa64<td><a href="https://github.com/ricowp81/Salsa64/releases">/dev_hdd0/game/SLSA00064</a><td>Nintendo 64 (N64)</tr>
 <tr><td>/ROMS/SNES/<td>snes9x2010_libretro_ps3.SELF<br>
 snes9x_next_libretro_ps3.SELF<br>
 snes9x2005_plus_libretro_ps3.SELF<br>
