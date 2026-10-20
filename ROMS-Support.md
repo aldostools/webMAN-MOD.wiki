@@ -19,7 +19,7 @@ _Notes:_
 # ROMS Paths
 <table>
 <tr><th>PATH<th>EMULATOR (Libretro Core)<th>REMARKS</tr>
-<tr><td>/ROMS/N64/<br>/salsa64<td>/dev_hdd0/game/SLSA00064<td>Nintendo 64 (N64)</tr>
+<tr><td>/ROMS/N64/<br>/salsa64<td>[/dev_hdd0/game/SLSA00064](https://github.com/ricowp81/Salsa64/releases)<td>Nintendo 64 (N64)</tr>
 <tr><td>/ROMS/SNES/<td>snes9x2010_libretro_ps3.SELF<br>
 snes9x_next_libretro_ps3.SELF<br>
 snes9x2005_plus_libretro_ps3.SELF<br>
