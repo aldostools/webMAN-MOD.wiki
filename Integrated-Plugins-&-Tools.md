@@ -7,20 +7,29 @@
 - [Video REC plugin](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/video_rec) : Standalone plugin that records video from games. When used, webMAN MOD is unloaded to free memory.
 - [VshFpsCounter](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/VshFpsCounter) : FPS counter + system info OSD overlay by @[TheRouLetteBoi](https://github.com/TheRouletteBoi/RouLetteVshMenu/releases/tag/fps-counter-2.7)
 - [ps3mon](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3mon) - PS3 Monitoring project by @[kostirez1](https://github.com/kostirez1) (WIP)
+
 # Addons Components
 
 ## Covers Packs
-- [Covers Pack for PS3 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg) - Over 9700 covers for PS3 retail games, PKG & homebrews
-- [Covers Pack for PSX/PS2 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg) - Over 9500 covers for PSX and +10,100 covers for PS2 games
+- [Covers Pack for PS3 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg) - Over 10,300 covers for PS3 retail games, PKG & homebrews
+- [Covers Pack for PSX/PS2 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg) - Over 9800 covers for PSX and +10,300 covers for PS2 games
+- [Covers Pack 3D for PSX/PS2 games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS000000003D.pkg) - includes 9,553 covers for PSX and PS2 in 3D perspective.
+- [Covers Pack for PSP games](https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000PSP.pkg) - includes 4,369 covers for PSP.
 
 ## Addons
 - [prepISO](https://store.brewology.com/get/homebrew.php?id=310&fid=2188) : tool that scans content stored in exFAT/NTFS/ext2/3/4 devices and prepares the settings files needed by RAWSECISO plugin
-- [ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) : Remote content distribution server for [Windows/linux](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.48/ps3netsrv_20250126.zip) and [other platforms](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) that uses Cobra's NETISO protocol for streaming of content
+- [ps3netsrv](https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server) : Remote content distribution server for [Windows/linux](https://github.com/aldostools/ps3netsrv/releases) and [other platforms](https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv/bins) that uses Cobra's NETISO protocol for streaming of content
 - [PKG/ROM Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2183) : Executes PS3 applications and ROMS via [RetroArch](https://store.brewology.com/ahomebrew.php?brewid=152). Requires that the debug icon "★ app_home/PS3_GAME" be present on XMB
 - [PS2CONFIG](https://github.com/aldostools/webMAN-MOD/releases/download/1.47.48/PS2CONFIG.pkg) : Database of PS2 CONFIG files needed to improve the compatibility of certain PS2 games
 - [WM Themes](https://github.com/aldostools/Resources/releases/tag/Themes) : Set of packages that customize the look of the XMB icons used by webMAN MOD
+- [Web Apps](https://github.com/aldostools/Resources/releases/tag/WebApps) : Set of packages that customize the look of the XMB icons used by webMAN MOD
 - [Reload XMB](https://store.brewology.com/get/homebrew.php?id=310&fid=2184) : PS3 application that forces the reload of XMB icons
-- [Boot MAMBA](https://github.com/aldostools/Resources/releases/tag/Addons) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86 or Evilnat CFW 4.87/4.88/4.89/4.90 with Cobra disabled
+- [Boot MAMBA](https://github.com/aldostools/Resources/releases/tag/Addons) : Package that installs MAMBA payload for use on Rebug 4.84/4.85/4.86 or Evilnat CFW 4.87-4.93 with Cobra disabled
+- `install_ps3-updatelist.txt.pkg` - Installs /dev_hdd0/ps3-updatelist.txt to block PUP updates and let access to PSN on previous firmware versions.
+- `install_full_boot_plugins.txt.pkg` - Installs /dev_hdd0/boot_plugins.txt to load webMAN MOD Full Edition at startup.
+- `install_lite_boot_plugins.txt.pkg` - Installs /dev_hdd0/boot_plugins.txt to load webMAN MOD Lite Edition at startup.
+- [Install RAP licenses](https://github.com/aldostools/Resources/releases/download/Addons/install_ps2_psp_launchers_licenses.pkg) - Install PS2 & PSP Launchers licenses in /dev_hdd0/exdata
+- [License_Pack_Bin.pkg](https://raw.githubusercontent.com/aldostools/Resources/refs/heads/main/License_Pack_Bin.pkg) - Installs rap.bin in /dev_hdd0/exdata
 
 ## Launchers
 - [PS2 Classics Launcher](https://store.brewology.com/get/homebrew.php?id=310&fid=2187) : PS3 application required to launch PS2 Classics games in .BIN.ENC format
@@ -50,7 +59,7 @@
 # Online Tools
 
 - Home : [http://ps3.aldostools.org](http://ps3.aldostools.org) - Useful links for PS3 and webMAN MOD
-- webPAD : [http://pad.aldostools.org](http://pad.aldostools.org) - Online virtual game pad
+- webPAD : [http://pad.aldostools.org](http://pad.aldostools.org) - Online virtual game pad. Or use `<ps3-ip-address>/pad.html`.
 - Resources : [https://github.com/aldostools/resources](https://github.com/aldostools/resources) - Online resources for webMAN MOD
 
 ## Online Databases
