@@ -19,7 +19,7 @@ _Notes:_
 # ROMS Paths
 <table>
 <tr><th>PATH<th>EMULATOR (Libretro Core)<th>REMARKS</tr>
-<tr><td>/ROMS/PSX/<br>/ROMS/PCSX/<td><a href="https://github.com/HunterBowTen/retroarch-ps3/releases">pcsx_rearmed_libreatro_psl1ght.SELF</a><td>PS1<br>.bin/.cue</tr>
+<tr><td>/ROMS/PSX/<br>/ROMS/PCSX/<td><a href="https://github.com/HunterBowTen/retroarch-ps3/releases">pcsx_rearmed_libretro_psl1ght.SELF</a><td>PS1<br>.bin/.cue</tr>
 
 <tr><td>/ROMS/N64/<br>/salsa64<td><a href="https://github.com/ricowp81/Salsa64/releases">/dev_hdd0/game/SLSA00064</a><td>Nintendo 64 (N64)<br>.z64 .n64 .v64</tr>
 <tr><td>/ROMS/SNES/<td>snes9x2010_libretro_ps3.SELF<br>
